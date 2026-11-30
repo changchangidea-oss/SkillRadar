@@ -1,69 +1,40 @@
 [
   {
-    "id": "Michael-Obele/skill-dump/conversion-psychology",
-    "name": "conversion-psychology",
-    "source": "Michael-Obele/skill-dump",
-    "summary": "Applies UX psychology principles (Smart Defaults, Goal Gradient, Reciprocity, IKEA Effect, Loss Aversion, Contrast Effect) to design high-converting UI across any page type. Use when building or reviewing landing pages, onboarding flows, pricing tables, checkout, signup/login forms, CTAs, modals, or any conversion-focu",
+    "id": "Syncrobotic/SyncAI-Lib-DesignSystem/ui-ux-pro-max",
+    "name": "ui-ux-pro-max",
+    "source": "Syncrobotic/SyncAI-Lib-DesignSystem",
+    "summary": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data:",
     "security": "C",
-    "signalScore": 72,
+    "signalScore": 74,
     "installs": 0,
-    "repoStars": 1,
+    "repoStars": 0,
     "tags": [
-      "experience",
       "design",
+      "ui",
+      "design-system",
+      "layout",
+      "typography",
+      "interaction",
+      "accessibility",
+      "experience",
       "ux",
       "product",
-      "research",
-      "interaction",
-      "mobile",
-      "ui",
-      "layout",
-      "architecture",
-      "rendering"
+      "usability",
+      "mobile"
     ],
-    "installUrl": "https://github.com/Michael-Obele/skill-dump",
-    "skillsUrl": "https://github.com/Michael-Obele/skill-dump/blob/main/skills/conversion-psychology/SKILL.md",
+    "installUrl": "https://github.com/Syncrobotic/SyncAI-Lib-DesignSystem",
+    "skillsUrl": "https://github.com/Syncrobotic/SyncAI-Lib-DesignSystem/blob/main/.claude/skills/ui-ux-pro-max/SKILL.md",
     "discovery": "github-radar",
     "domains": [
-      "experience-design",
       "ui-design",
-      "environmental-design",
-      "architecture-design"
-    ],
-    "qualityScore": 88,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:28.857Z",
-    "lastSeenAt": "2026-11-28T10:32:28.858Z"
-  },
-  {
-    "id": "garrytan/gstack/gstack-openclaw-office-hours",
-    "name": "gstack-openclaw-office-hours",
-    "source": "garrytan/gstack",
-    "summary": "Use when asked to brainstorm, evaluate whether an idea is worth building, run office hours, or think through a new product idea or design direction before any code is written.",
-    "security": "A",
-    "signalScore": 71,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "product",
-      "research",
-      "prototype",
-      "ui"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/openclaw/skills/gstack-openclaw-office-hours/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
       "experience-design",
-      "ui-design",
-      "operations-design",
-      "industrial-design"
+      "visual-communication",
+      "operations-design"
     ],
-    "qualityScore": 81,
+    "qualityScore": 92,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:16.898Z",
-    "lastSeenAt": "2026-11-28T10:32:16.898Z"
+    "firstSeenAt": "2026-11-30T11:44:12.196Z",
+    "lastSeenAt": "2026-11-30T11:44:12.196Z"
   },
   {
     "id": "nightly-labs/openbot/principle-exhaust-the-design-space",
@@ -71,9 +42,9 @@
     "source": "nightly-labs/openbot",
     "summary": "Apply when facing a novel UI interaction or architectural decision with no precedent in the codebase. Build 2-3 competing prototypes and compare side by side before committing.",
     "security": "A",
-    "signalScore": 71,
+    "signalScore": 72,
     "installs": 0,
-    "repoStars": 11983,
+    "repoStars": 12789,
     "tags": [
       "experience",
       "design",
@@ -94,236 +65,44 @@
     "qualityScore": 59,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-11-28T10:32:22.268Z",
-    "lastSeenAt": "2026-11-28T10:32:22.268Z"
+    "lastSeenAt": "2026-11-30T11:43:58.260Z"
   },
   {
-    "id": "garrytan/gstack/write-skill",
-    "name": "write-skill",
-    "source": "garrytan/gstack",
-    "summary": "Write a new agent skill or improve one without bloat: the edit ladder, levels, drift and size checks, full diets. Use for: write a skill, improve this skill. (gstack)",
-    "security": "A",
-    "signalScore": 70,
+    "id": "YuqingNicole/variant-design-skill/variant-design-skill",
+    "name": "variant-design",
+    "source": "YuqingNicole/variant-design-skill",
+    "summary": "Create, vary, review, or extend product interfaces. Routes design generation, design systems, components, existing-site analysis, UX review, presentations, WeChat layouts, brand color, and anti-AI copywriting to focused references while preserving project context and producing runnable code when requested.",
+    "security": "C",
+    "signalScore": 72,
     "installs": 0,
-    "repoStars": 142846,
+    "repoStars": 49,
     "tags": [
-      "design",
-      "ui"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/write-skill/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "operations-design",
-      "video-design",
-      "industrial-design"
-    ],
-    "qualityScore": 88,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:21.732Z",
-    "lastSeenAt": "2026-11-28T10:32:21.732Z"
-  },
-  {
-    "id": "Michael-Obele/skill-dump/mobile-product-page-ui",
-    "name": "mobile-product-page-ui",
-    "source": "Michael-Obele/skill-dump",
-    "summary": "Apply proven mobile e-commerce product page UI principles drawn from real redesigns. Use when designing, reviewing, redesigning, or critiquing product detail pages, PDP screens, or mobile shopping experiences. Triggers include product page, PDP, e-commerce UI, mobile product, shopping screen, add to cart, quantity sele",
-    "security": "A",
-    "signalScore": 70,
-    "installs": 0,
-    "repoStars": 1,
-    "tags": [
-      "experience",
       "design",
       "ux",
       "product",
+      "research",
       "mobile",
-      "visual",
-      "typography",
+      "accessibility",
+      "ui",
+      "design-system",
       "layout",
-      "color",
-      "ui"
+      "brand",
+      "visual",
+      "motion"
     ],
-    "installUrl": "https://github.com/Michael-Obele/skill-dump",
-    "skillsUrl": "https://github.com/Michael-Obele/skill-dump/blob/main/skills/mobile-product-page-ui/SKILL.md",
+    "installUrl": "https://github.com/YuqingNicole/variant-design-skill",
+    "skillsUrl": "https://github.com/YuqingNicole/variant-design-skill/blob/master/SKILL.md",
     "discovery": "github-radar",
     "domains": [
       "experience-design",
-      "visual-communication",
-      "ui-design",
-      "operations-design"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:29.367Z",
-    "lastSeenAt": "2026-11-28T10:32:29.367Z"
-  },
-  {
-    "id": "garrytan/gstack/document-release",
-    "name": "document-release",
-    "source": "garrytan/gstack",
-    "summary": "Release documentation audit. Use for: update docs after ship, document what changed. (gstack)",
-    "security": "A",
-    "signalScore": 69,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "ui"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/document-release/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
       "ui-design",
       "operations-design",
-      "video-design",
-      "industrial-design"
+      "visual-communication"
     ],
-    "qualityScore": 81,
+    "qualityScore": 92,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:12.407Z",
-    "lastSeenAt": "2026-11-28T10:32:12.407Z"
-  },
-  {
-    "id": "garrytan/gstack/gstack-openclaw-retro",
-    "name": "gstack-openclaw-retro",
-    "source": "garrytan/gstack",
-    "summary": "Weekly engineering retrospective. Analyzes commit history, work patterns, and code quality metrics with persistent history and trend tracking. Team-aware with per-person contributions, praise, and growth areas. Use when asked for weekly retro, what shipped this week, or engineering retrospective.",
-    "security": "A",
-    "signalScore": 69,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "ui",
-      "product"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/openclaw/skills/gstack-openclaw-retro/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "operations-design",
-      "industrial-design",
-      "experience-design"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:17.097Z",
-    "lastSeenAt": "2026-11-28T10:32:17.097Z"
-  },
-  {
-    "id": "garrytan/gstack/qa-only",
-    "name": "qa-only",
-    "source": "garrytan/gstack",
-    "summary": "Report browser/API/CLI/job/worker/webhook bugs. Use for: qa report only, just report bugs, test but dont fix. (gstack)",
-    "security": "A",
-    "signalScore": 69,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "ui",
-      "art",
-      "pattern"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/qa-only/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "folk-art",
-      "operations-design",
-      "video-design"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:18.371Z",
-    "lastSeenAt": "2026-11-28T10:32:18.371Z"
-  },
-  {
-    "id": "garrytan/gstack/gstack-plan",
-    "name": "gstack-plan",
-    "source": "garrytan/gstack",
-    "summary": "Use before building a feature: challenge the scope, then review architecture, code quality, tests and performance, and end with a plan to build. (gstack)",
-    "security": "A",
-    "signalScore": 69,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "ui",
-      "architecture",
-      "diagram"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/qm/sandbox/skills/gstack-plan/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "architecture-design",
-      "environmental-design",
-      "operations-design"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:18.742Z",
-    "lastSeenAt": "2026-11-28T10:32:18.742Z"
-  },
-  {
-    "id": "garrytan/gstack/test-audit",
-    "name": "test-audit",
-    "source": "garrytan/gstack",
-    "summary": "Find low-value or duplicate tests and the test-only code they keep alive. Use for: audit the test suite, find low-value tests. (gstack)",
-    "security": "A",
-    "signalScore": 69,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "ui"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/test-audit/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "operations-design",
-      "video-design",
-      "industrial-design"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:20.876Z",
-    "lastSeenAt": "2026-11-28T10:32:20.876Z"
-  },
-  {
-    "id": "garrytan/gstack/unfreeze",
-    "name": "unfreeze",
-    "source": "garrytan/gstack",
-    "summary": "Clear the freeze boundary set by /freeze, allowing edits to all directories again. Use for: unfreeze edits, unlock all directories. (gstack)",
-    "security": "A",
-    "signalScore": 69,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "ui"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/unfreeze/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "operations-design",
-      "video-design",
-      "industrial-design"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:21.543Z",
-    "lastSeenAt": "2026-11-28T10:32:21.543Z"
+    "firstSeenAt": "2026-11-30T11:44:05.527Z",
+    "lastSeenAt": "2026-11-30T11:44:05.527Z"
   },
   {
     "id": "nightly-labs/openbot/agent-designer",
@@ -331,9 +110,9 @@
     "source": "nightly-labs/openbot",
     "summary": "Design and create a new OpenBot agent. Ask a few preference questions, write a tight profile, call create_agent, then verify it with read_agent. Coding agents use pstack poteto-mode as the quality bar. On a fresh install, run Eggbot Getting Started first.",
     "security": "A",
-    "signalScore": 69,
+    "signalScore": 70,
     "installs": 0,
-    "repoStars": 11983,
+    "repoStars": 12789,
     "tags": [
       "design",
       "ui",
@@ -351,117 +130,144 @@
     "qualityScore": 81,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-11-28T10:32:22.604Z",
-    "lastSeenAt": "2026-11-28T10:32:22.604Z"
+    "lastSeenAt": "2026-11-30T11:43:58.586Z"
   },
   {
-    "id": "garrytan/gstack/qa",
-    "name": "qa",
-    "source": "garrytan/gstack",
-    "summary": "Use when you test the site, API or CLI and fix bugs. Use for: qa test this, find bugs on site, test the site. (gstack)",
-    "security": "B",
-    "signalScore": 68,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "ui",
-      "art",
-      "pattern"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/qa/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "folk-art",
-      "operations-design",
-      "video-design"
-    ],
-    "qualityScore": 88,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:18.571Z",
-    "lastSeenAt": "2026-11-28T10:32:18.571Z"
-  },
-  {
-    "id": "garrytan/gstack/freeze",
-    "name": "freeze",
-    "source": "garrytan/gstack",
-    "summary": "Restrict file edits to a specific directory for the session. Use for: freeze edits to directory, lock editing scope. (gstack)",
+    "id": "opencrabs/opencrabs/rebuild",
+    "name": "rebuild",
+    "source": "opencrabs/opencrabs",
+    "summary": "Rebuild OpenCrabs from source and hot-swap the running binary in place. Maintainer-only template (source checkout required) replacing the built-in /rebuild removed by #1929 — spec in #1958. Detached build, .bak + 3-second insta-death rollback, setsid restart with session continuity, self-report on completion. Not compi",
     "security": "A",
-    "signalScore": 67,
+    "signalScore": 70,
     "installs": 0,
-    "repoStars": 142846,
+    "repoStars": 1035,
     "tags": [
-      "design",
-      "editing"
+      "ux",
+      "research",
+      "mobile",
+      "art",
+      "pattern",
+      "environment"
     ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/freeze/SKILL.md",
+    "installUrl": "https://github.com/opencrabs/opencrabs",
+    "skillsUrl": "https://github.com/opencrabs/opencrabs/blob/main/src/docs/reference/templates/maintainer-skills/rebuild/SKILL.md",
     "discovery": "github-radar",
     "domains": [
-      "ui-design",
-      "video-design",
-      "operations-design",
-      "industrial-design"
+      "experience-design",
+      "folk-art",
+      "environmental-design",
+      "architecture-design"
     ],
     "qualityScore": 81,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:12.730Z",
-    "lastSeenAt": "2026-11-28T10:32:12.730Z"
+    "firstSeenAt": "2026-11-30T11:44:02.241Z",
+    "lastSeenAt": "2026-11-30T11:44:02.241Z"
   },
   {
-    "id": "garrytan/gstack/landing-report",
-    "name": "landing-report",
-    "source": "garrytan/gstack",
-    "summary": "Read-only queue dashboard for workspace-aware ship. Use for: landing report, version queue, ship queue. (gstack)",
+    "id": "Luaz2021/Nova-Agent-Core-Demo/build-awwwards-quality-sites",
+    "name": "build-awwwards-quality-sites",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Direccion de arte e implementacion de webs nivel Awwwards con heroes distintivos, coreografia GSAP, Lenis y Three.js.",
     "security": "A",
-    "signalScore": 67,
+    "signalScore": 70,
     "installs": 0,
-    "repoStars": 142846,
+    "repoStars": 0,
     "tags": [
       "design",
-      "ui"
+      "ui",
+      "layout",
+      "typography",
+      "interaction",
+      "brand",
+      "product",
+      "visual",
+      "photo",
+      "video",
+      "motion",
+      "illustration"
     ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/landing-report/SKILL.md",
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/build-awwwards-quality-sites/SKILL.md",
     "discovery": "github-radar",
     "domains": [
       "ui-design",
       "operations-design",
-      "video-design",
-      "industrial-design"
+      "visual-communication",
+      "fashion-design"
     ],
     "qualityScore": 73,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:15.229Z",
-    "lastSeenAt": "2026-11-28T10:32:15.229Z"
+    "firstSeenAt": "2026-11-30T11:44:18.107Z",
+    "lastSeenAt": "2026-11-30T11:44:18.107Z"
   },
   {
-    "id": "garrytan/gstack/learn",
-    "name": "learn",
-    "source": "garrytan/gstack",
-    "summary": "Manage project learnings. Use for: show learnings, what have we learned.",
-    "security": "A",
-    "signalScore": 67,
+    "id": "Luaz2021/Nova-Agent-Core-Demo/frontend-design-direction",
+    "name": "frontend-design-direction",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Define direccion visual y criterio de producto especifico para interfaces web, dashboards y landing pages.",
+    "security": "C",
+    "signalScore": 70,
     "installs": 0,
-    "repoStars": 142846,
+    "repoStars": 0,
+    "tags": [
+      "experience",
+      "design",
+      "ux",
+      "product",
+      "research",
+      "interaction",
+      "mobile",
+      "accessibility",
+      "ui",
+      "layout",
+      "typography",
+      "visual"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/frontend-design-direction/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "experience-design",
+      "ui-design",
+      "visual-communication",
+      "operations-design"
+    ],
+    "qualityScore": 89,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:24.282Z",
+    "lastSeenAt": "2026-11-30T11:44:24.282Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/brand-guidelines",
+    "name": "brand-guidelines",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Redacta manuales de marca: personalidad, principios de voz, matriz de tono, reglas de estilo y ejemplos do/don't.",
+    "security": "A",
+    "signalScore": 69,
+    "installs": 0,
+    "repoStars": 0,
     "tags": [
       "design",
-      "ui"
+      "ui",
+      "typography",
+      "accessibility",
+      "visual",
+      "brand",
+      "color"
     ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/learn/SKILL.md",
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/brand-guidelines/SKILL.md",
     "discovery": "github-radar",
     "domains": [
       "ui-design",
-      "operations-design",
-      "video-design",
-      "industrial-design"
+      "visual-communication",
+      "fashion-design",
+      "folk-art"
     ],
-    "qualityScore": 73,
+    "qualityScore": 81,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:15.383Z",
-    "lastSeenAt": "2026-11-28T10:32:15.384Z"
+    "firstSeenAt": "2026-11-30T11:44:17.049Z",
+    "lastSeenAt": "2026-11-30T11:44:17.049Z"
   },
   {
     "id": "nightly-labs/openbot/build-spec",
@@ -469,9 +275,9 @@
     "source": "nightly-labs/openbot",
     "summary": "Turn a design frame into a spec a developer can build from: components, layout and spacing, tokens and where values drift from the design system, states, motion, content rules and open questions. Works from an installed Figma plugin, a signed-in Figma tab, or a screenshot.",
     "security": "C",
-    "signalScore": 67,
+    "signalScore": 68,
     "installs": 0,
-    "repoStars": 11983,
+    "repoStars": 12789,
     "tags": [
       "design",
       "ui",
@@ -493,156 +299,109 @@
     "qualityScore": 81,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-11-28T10:32:22.933Z",
-    "lastSeenAt": "2026-11-28T10:32:22.933Z"
+    "lastSeenAt": "2026-11-30T11:43:59.026Z"
   },
   {
-    "id": "koraybaysoy/app-teardown-research/teardown-frameworks",
-    "name": "teardown-frameworks",
-    "source": "koraybaysoy/app-teardown-research",
-    "summary": "Structured product teardown rubrics for mobile games and non-game apps covering UI/UX layout, core loop and game feel, HEX color systems, standout hooks, IAP/paywall and ad placement architecture, D1/D7/D30 retention strategy, revenue models, tech stack selection, free CC0/MIT UI/model/SFX kit curation, and zero-AI-slo",
+    "id": "Luaz2021/Nova-Agent-Core-Demo/android-migrar-xml-a-compose",
+    "name": "migrate-xml-views-to-jetpack-compose",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Provides a structured workflow for migrating an Android XML View to Jetpack",
     "security": "A",
-    "signalScore": 67,
+    "signalScore": 68,
     "installs": 0,
-    "repoStars": 1,
+    "repoStars": 0,
     "tags": [
       "design",
-      "ux",
-      "product",
-      "research",
-      "prototype",
-      "mobile",
       "ui",
       "layout",
-      "3d",
-      "cad"
-    ],
-    "installUrl": "https://github.com/koraybaysoy/app-teardown-research",
-    "skillsUrl": "https://github.com/koraybaysoy/app-teardown-research/blob/main/.agents/skills/teardown-frameworks/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "experience-design",
-      "ui-design",
-      "industrial-design",
-      "environmental-design"
-    ],
-    "qualityScore": 74,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:26.814Z",
-    "lastSeenAt": "2026-11-28T10:32:26.814Z"
-  },
-  {
-    "id": "garrytan/gstack/gstack-openclaw-ceo-review",
-    "name": "gstack-openclaw-ceo-review",
-    "source": "garrytan/gstack",
-    "summary": "Use when asked to review a plan, challenge a proposal, run a CEO review, poke holes in an approach, think bigger about scope, or decide whether to expand or reduce the plan.",
-    "security": "C",
-    "signalScore": 66,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "ui",
       "interaction",
-      "architecture",
-      "diagram",
-      "map",
-      "product"
+      "ux",
+      "arts",
+      "pattern",
+      "visual"
     ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/openclaw/skills/gstack-openclaw-ceo-review/SKILL.md",
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/android-migrar-xml-a-compose/SKILL.md",
     "discovery": "github-radar",
     "domains": [
       "ui-design",
-      "architecture-design",
       "experience-design",
-      "environmental-design"
+      "arts-crafts",
+      "folk-art"
     ],
-    "qualityScore": 81,
+    "qualityScore": 82,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:16.681Z",
-    "lastSeenAt": "2026-11-28T10:32:16.681Z"
+    "firstSeenAt": "2026-11-30T11:44:14.760Z",
+    "lastSeenAt": "2026-11-30T11:44:14.760Z"
   },
   {
-    "id": "garrytan/gstack/plan-tune",
-    "name": "plan-tune",
-    "source": "garrytan/gstack",
-    "summary": "Self-tuning question sensitivity + developer psychographic for gstack (v1: observational). Use for: tune questions, stop asking me that. (gstack)",
-    "security": "B",
-    "signalScore": 66,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "ui"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/plan-tune/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "operations-design",
-      "video-design",
-      "industrial-design"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:18.186Z",
-    "lastSeenAt": "2026-11-28T10:32:18.186Z"
-  },
-  {
-    "id": "garrytan/gstack/skillify",
-    "name": "skillify",
-    "source": "garrytan/gstack",
-    "summary": "Codify the most recent successful /scrape flow into a permanent browser-skill on disk. Use for: skillify, codify this scrape, save this scrape. (gstack)",
-    "security": "B",
-    "signalScore": 66,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "ui",
-      "product"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/skillify/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "operations-design",
-      "industrial-design",
-      "experience-design"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:20.339Z",
-    "lastSeenAt": "2026-11-28T10:32:20.339Z"
-  },
-  {
-    "id": "garrytan/gstack/alpha",
-    "name": "alpha",
-    "source": "garrytan/gstack",
-    "summary": "Fixture dispatcher with a mode table and forced-read references.",
+    "id": "Luaz2021/Nova-Agent-Core-Demo/brand-identity",
+    "name": "brand-identity",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Crea briefs de identidad visual: direccion de logo, paleta de color, tipografia, estilo fotografico y design system.",
     "security": "A",
-    "signalScore": 66,
+    "signalScore": 68,
     "installs": 0,
-    "repoStars": 142846,
+    "repoStars": 0,
     "tags": [
       "design",
-      "ui"
+      "color",
+      "photo",
+      "brand",
+      "visual",
+      "illustration",
+      "product",
+      "motion",
+      "typography"
     ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/test/fixtures/context-bill/tree-a/alpha/SKILL.md",
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/brand-identity/SKILL.md",
     "discovery": "github-radar",
     "domains": [
-      "ui-design",
+      "fashion-design",
       "operations-design",
-      "video-design",
-      "industrial-design"
+      "visual-communication",
+      "folk-art"
     ],
-    "qualityScore": 66,
+    "qualityScore": 81,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:21.037Z",
-    "lastSeenAt": "2026-11-28T10:32:21.037Z"
+    "firstSeenAt": "2026-11-30T11:44:17.232Z",
+    "lastSeenAt": "2026-11-30T11:44:17.232Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/brand-to-design-md",
+    "name": "brand-to-design-md",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Extrae y compila un archivo DESIGN.md ejecutable y demo HTML desde cualquier URL publica o web de marca.",
+    "security": "C",
+    "signalScore": 68,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "visual",
+      "brand",
+      "typography",
+      "layout",
+      "editorial",
+      "illustration",
+      "color",
+      "design",
+      "photo",
+      "ui"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/brand-to-design-md/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "visual-communication",
+      "fashion-design",
+      "ui-design",
+      "operations-design"
+    ],
+    "qualityScore": 92,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:17.893Z",
+    "lastSeenAt": "2026-11-30T11:44:17.893Z"
   },
   {
     "id": "nightly-labs/openbot/principle-redesign-from-first-principles",
@@ -650,9 +409,9 @@
     "source": "nightly-labs/openbot",
     "summary": "Apply when integrating a new requirement into an existing design.",
     "security": "A",
-    "signalScore": 66,
+    "signalScore": 67,
     "installs": 0,
-    "repoStars": 11983,
+    "repoStars": 12789,
     "tags": [
       "design",
       "ui",
@@ -670,7 +429,7 @@
     "qualityScore": 67,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-11-28T10:32:22.440Z",
-    "lastSeenAt": "2026-11-28T10:32:22.440Z"
+    "lastSeenAt": "2026-11-30T11:43:58.423Z"
   },
   {
     "id": "nightly-labs/openbot/distinctive-frontend-design",
@@ -678,9 +437,9 @@
     "source": "nightly-labs/openbot",
     "summary": "Give new or substantially redesigned interfaces a deliberate visual direction grounded in their subject, audience, content, and purpose. Do not use for minor styling fixes.",
     "security": "C",
-    "signalScore": 66,
+    "signalScore": 67,
     "installs": 0,
-    "repoStars": 11983,
+    "repoStars": 12789,
     "tags": [
       "design",
       "ui",
@@ -702,34 +461,7 @@
     "qualityScore": 67,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-11-28T10:32:23.133Z",
-    "lastSeenAt": "2026-11-28T10:32:23.133Z"
-  },
-  {
-    "id": "garrytan/gstack/guard",
-    "name": "guard",
-    "source": "garrytan/gstack",
-    "summary": "Full safety mode: destructive command warnings + directory-scoped edits. Use for: full safety mode, guard against mistakes. (gstack)",
-    "security": "B",
-    "signalScore": 65,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "editing"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/guard/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "video-design",
-      "operations-design",
-      "industrial-design"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:13.108Z",
-    "lastSeenAt": "2026-11-28T10:32:13.108Z"
+    "lastSeenAt": "2026-11-30T11:43:59.226Z"
   },
   {
     "id": "nightly-labs/openbot/prototype-build",
@@ -737,9 +469,9 @@
     "source": "nightly-labs/openbot",
     "summary": "Turn an idea into the smallest clickable static prototype, click through it in the browser, and return screenshots of the click path and a short video. Publishes to a public site only after the user says publish. Can open a draft pull request instead when the user asks.",
     "security": "C",
-    "signalScore": 65,
+    "signalScore": 66,
     "installs": 0,
-    "repoStars": 11983,
+    "repoStars": 12789,
     "tags": [
       "design",
       "brand",
@@ -763,320 +495,1180 @@
     "qualityScore": 81,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-11-28T10:32:23.315Z",
-    "lastSeenAt": "2026-11-28T10:32:23.315Z"
+    "lastSeenAt": "2026-11-30T11:43:59.404Z"
   },
   {
-    "id": "Michael-Obele/skill-dump/discretion",
-    "name": "discretion",
-    "source": "Michael-Obele/skill-dump",
-    "summary": "Use when a decision arises mid-task and it is unclear whether to ask the user or proceed, or when choosing an approach, library, default, naming, or tradeoff. Also use before asking the user any question or reporting back a decision, to keep it easy to answer. Triggers on \"just decide\", \"stop asking\", \"too many questio",
-    "security": "A",
-    "signalScore": 65,
+    "id": "opencrabs/opencrabs/browser-cdp",
+    "name": "browser-cdp",
+    "source": "opencrabs/opencrabs",
+    "summary": "Native CDP browser automation reference. Headless/headed Chrome control, screenshots, JS evaluation. (/browser-cdp, browser automation, cdp, scraping)",
+    "security": "B",
+    "signalScore": 66,
     "installs": 0,
-    "repoStars": 1,
+    "repoStars": 1035,
     "tags": [
-      "design",
       "research",
-      "ui"
+      "mobile",
+      "pattern"
     ],
-    "installUrl": "https://github.com/Michael-Obele/skill-dump",
-    "skillsUrl": "https://github.com/Michael-Obele/skill-dump/blob/main/skills/discretion/SKILL.md",
+    "installUrl": "https://github.com/opencrabs/opencrabs",
+    "skillsUrl": "https://github.com/opencrabs/opencrabs/blob/main/src/docs/reference/templates/skills/browser-cdp/SKILL.md",
     "discovery": "github-radar",
     "domains": [
       "experience-design",
+      "arts-crafts",
+      "folk-art",
+      "ui-design"
+    ],
+    "qualityScore": 81,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:02.909Z",
+    "lastSeenAt": "2026-11-30T11:44:02.909Z"
+  },
+  {
+    "id": "awesome-aeco/Awesome-AECO/awesome-aeco",
+    "name": "awesome-aeco",
+    "source": "awesome-aeco/Awesome-AECO",
+    "summary": "Check existing open-source AECO tools before building from scratch, and help developers list new AECO tools in Awesome AECO. Trigger whenever the user starts building a BIM/IFC, CAD/DWG/DXF, Revit, Rhino/Grasshopper, EnergyPlus, structural/geotechnical, GIS/3D Tiles, BACnet/Modbus/OPC UA, construction robotics, or AEC ",
+    "security": "B",
+    "signalScore": 66,
+    "installs": 0,
+    "repoStars": 49,
+    "tags": [
+      "design",
+      "architecture",
+      "3d",
+      "cad",
+      "parametric"
+    ],
+    "installUrl": "https://github.com/awesome-aeco/Awesome-AECO",
+    "skillsUrl": "https://github.com/awesome-aeco/Awesome-AECO/blob/main/skills/awesome-aeco/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "environmental-design",
+      "industrial-design",
+      "architecture-design",
+      "arts-crafts"
+    ],
+    "qualityScore": 85,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:04.570Z",
+    "lastSeenAt": "2026-11-30T11:44:04.570Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/brand-md",
+    "name": "brand-md",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Estandar abierto brand.md para identidad de marca ejecutable por IA (capas de precision, semantica y relacion).",
+    "security": "C",
+    "signalScore": 66,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "layout",
+      "typography",
+      "accessibility",
+      "visual",
+      "brand",
+      "color",
+      "photo",
+      "motion"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/brand-md/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
       "ui-design",
+      "visual-communication",
+      "operations-design",
+      "fashion-design"
+    ],
+    "qualityScore": 88,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:17.412Z",
+    "lastSeenAt": "2026-11-30T11:44:17.412Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/figma-nova-bridge",
+    "name": "figma-nova-bridge",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Puente operativo entre el plugin oficial de Figma MCP (17 skills) y los flujos de Nova: Estudio Web + Qwen, HTML-to-Figma para redisenos limpios, reglas de Design System por repo y Figma a Motion/Video (Remotion/Hyperframes). Leer antes de cualquier tarea con Figma.",
+    "security": "C",
+    "signalScore": 66,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "design-system",
+      "layout",
+      "typography",
+      "figma",
+      "video",
+      "motion",
+      "storyboard",
+      "visual",
+      "brand",
+      "color"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/figma-nova-bridge/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "video-design",
+      "visual-communication",
+      "operations-design"
+    ],
+    "qualityScore": 75,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:22.806Z",
+    "lastSeenAt": "2026-11-30T11:44:22.806Z"
+  },
+  {
+    "id": "opencrabs/opencrabs/cost-estimate",
+    "name": "cost-estimate",
+    "source": "opencrabs/opencrabs",
+    "summary": "Estimate codebase cost-to-build, AI-assisted ROI, and fair-market valuation",
+    "security": "C",
+    "signalScore": 65,
+    "installs": 0,
+    "repoStars": 1035,
+    "tags": [
+      "ux",
+      "product",
+      "research",
+      "mobile"
+    ],
+    "installUrl": "https://github.com/opencrabs/opencrabs",
+    "skillsUrl": "https://github.com/opencrabs/opencrabs/blob/main/src/docs/reference/templates/skills/cost-estimate/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "experience-design",
+      "operations-design",
+      "industrial-design",
+      "ui-design"
+    ],
+    "qualityScore": 73,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:03.094Z",
+    "lastSeenAt": "2026-11-30T11:44:03.094Z"
+  },
+  {
+    "id": "opencrabs/opencrabs/multi-agent",
+    "name": "multi-agent",
+    "source": "opencrabs/opencrabs",
+    "summary": "Orchestrate a task across multiple AI models/providers. Define a team of agents with different roles, providers, and models. Each agent handles a phase (planning, execution, auditing, etc.) and results are combined. (/multi-agent, orchestrate, multi-model, team)",
+    "security": "C",
+    "signalScore": 65,
+    "installs": 0,
+    "repoStars": 1035,
+    "tags": [
+      "design",
+      "research",
+      "mobile",
+      "architecture"
+    ],
+    "installUrl": "https://github.com/opencrabs/opencrabs",
+    "skillsUrl": "https://github.com/opencrabs/opencrabs/blob/main/src/docs/reference/templates/skills/multi-agent/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "experience-design",
+      "environmental-design",
+      "architecture-design",
+      "arts-crafts"
+    ],
+    "qualityScore": 85,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:03.810Z",
+    "lastSeenAt": "2026-11-30T11:44:03.810Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/design-system",
+    "name": "design-system",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Extrae o audita design systems: design-tokens.json, variables CSS, DESIGN.md, preview HTML y deteccion AI-slop.",
+    "security": "C",
+    "signalScore": 65,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "design-system",
+      "typography",
+      "accessibility",
+      "ux",
+      "research",
+      "art",
+      "color",
+      "pattern",
+      "visual"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/design-system/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "experience-design",
+      "folk-art",
+      "visual-communication"
+    ],
+    "qualityScore": 79,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:21.709Z",
+    "lastSeenAt": "2026-11-30T11:44:21.709Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-webperf",
+    "name": "gemini-webperf",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Optimizacion de Core Web Vitals (LCP <2.5s, INP <200ms, CLS <0.1), presupuestos de JS (<100KB) y cero waterfalls.",
+    "security": "A",
+    "signalScore": 65,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "layout",
+      "interaction",
+      "product",
+      "visual",
+      "video",
+      "ux"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-webperf/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "operations-design",
+      "experience-design",
+      "digital-media-film"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:33.856Z",
+    "lastSeenAt": "2026-11-30T11:44:33.856Z"
+  },
+  {
+    "id": "hashgraph-online/awesome-ai-plugins/list-my-plugin",
+    "name": "list-my-plugin",
+    "source": "hashgraph-online/awesome-ai-plugins",
+    "summary": "Add a plugin, skill, MCP server or other agent extension to the awesome-ai-plugins README as one correctly placed line, check it locally, and finish with the owner's next steps. Use when someone asks to list, submit or add their plugin to this directory.",
+    "security": "B",
+    "signalScore": 64,
+    "installs": 0,
+    "repoStars": 1104,
+    "tags": [
+      "campaign",
+      "ui"
+    ],
+    "installUrl": "https://github.com/hashgraph-online/awesome-ai-plugins",
+    "skillsUrl": "https://github.com/hashgraph-online/awesome-ai-plugins/blob/main/.agents/skills/list-my-plugin/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "fashion-design",
+      "operations-design",
+      "ui-design",
+      "folk-art"
+    ],
+    "qualityScore": 85,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:01.991Z",
+    "lastSeenAt": "2026-11-30T11:44:01.991Z"
+  },
+  {
+    "id": "awesome-aeco/Awesome-AECO/add-after-you-build",
+    "name": "add-after-you-build",
+    "source": "awesome-aeco/Awesome-AECO",
+    "summary": "Publish and list a newly built or released AECO tool, library, plugin, or MCP server in Awesome AECO. Trigger when the user finishes building an AECO project, prepares a release, asks how to share or promote their BIM/CAD/Revit/GIS/simulation/smart-building repo, or asks to submit their project to Awesome AECO.",
+    "security": "B",
+    "signalScore": 64,
+    "installs": 0,
+    "repoStars": 49,
+    "tags": [
+      "design",
+      "architecture",
+      "cad",
+      "parametric",
+      "map"
+    ],
+    "installUrl": "https://github.com/awesome-aeco/Awesome-AECO",
+    "skillsUrl": "https://github.com/awesome-aeco/Awesome-AECO/blob/main/skills/add-after-you-build/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "environmental-design",
+      "industrial-design",
+      "architecture-design",
+      "operations-design"
+    ],
+    "qualityScore": 85,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:04.387Z",
+    "lastSeenAt": "2026-11-30T11:44:04.387Z"
+  },
+  {
+    "id": "Syncrobotic/SyncAI-Lib-DesignSystem/skill",
+    "name": "syncrobotic-ui",
+    "source": "Syncrobotic/SyncAI-Lib-DesignSystem",
+    "summary": "Build SYNCROBOTIC interfaces (robot control apps, internal engineering tools, the marketing site) with the SYNCROBOTIC design system's shadcn registry. Use whenever you create or change UI in a project that has @syncrobotic in components.json, or when asked for a screen, page, form, table, dashboard, app shell or any c",
+    "security": "C",
+    "signalScore": 64,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "design-system",
+      "accessibility",
+      "motion"
+    ],
+    "installUrl": "https://github.com/Syncrobotic/SyncAI-Lib-DesignSystem",
+    "skillsUrl": "https://github.com/Syncrobotic/SyncAI-Lib-DesignSystem/blob/main/registry/syncrobotic/skill/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "experience-design",
+      "operations-design",
+      "video-design"
+    ],
+    "qualityScore": 92,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:12.393Z",
+    "lastSeenAt": "2026-11-30T11:44:12.393Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gsap-performance",
+    "name": "gsap-performance",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Rendimiento en GSAP a 60fps: uso de transforms, prevencion de layout thrashing, will-change y batching.",
+    "security": "A",
+    "signalScore": 64,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "layout",
+      "3d"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gsap-performance/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "industrial-design",
+      "environmental-design",
+      "experience-design"
+    ],
+    "qualityScore": 81,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:34.763Z",
+    "lastSeenAt": "2026-11-30T11:44:34.763Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/android-agp-9-upgrade",
+    "name": "agp-9-upgrade",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Upgrades, or migrates, an Android project to use Android Gradle Plugin",
+    "security": "A",
+    "signalScore": 63,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "ux"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/android-agp-9-upgrade/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "experience-design",
       "operations-design",
       "video-design"
     ],
     "qualityScore": 88,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:29.025Z",
-    "lastSeenAt": "2026-11-28T10:32:29.025Z"
+    "firstSeenAt": "2026-11-30T11:44:13.507Z",
+    "lastSeenAt": "2026-11-30T11:44:13.507Z"
   },
   {
-    "id": "Michael-Obele/skill-dump/polya-how-to-solve-it",
-    "name": "polya-how-to-solve-it",
-    "source": "Michael-Obele/skill-dump",
-    "summary": "Apply George Pólya's four-phase problem-solving framework from How to Solve It (1945). Use when tackling math problems, coding challenges, debugging, design decisions, algorithms, or any non-trivial problem that needs structured thinking. Triggers include problem solving, how to solve it, Polya method, understand the p",
-    "security": "A",
-    "signalScore": 65,
-    "installs": 0,
-    "repoStars": 1,
-    "tags": [
-      "design",
-      "ux",
-      "research",
-      "architecture",
-      "diagram"
-    ],
-    "installUrl": "https://github.com/Michael-Obele/skill-dump",
-    "skillsUrl": "https://github.com/Michael-Obele/skill-dump/blob/main/skills/polya-how-to-solve-it/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "experience-design",
-      "architecture-design",
-      "environmental-design",
-      "ui-design"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:29.695Z",
-    "lastSeenAt": "2026-11-28T10:32:29.695Z"
-  },
-  {
-    "id": "jatinbansal1998/siyahi/siyahi",
-    "name": "siyahi",
-    "source": "jatinbansal1998/siyahi",
-    "summary": "Build coherent React UI and self-contained pages with @siyahi/ui. Use when using Siyahi, asking for house style, building data-heavy pages in a project that uses the package, or publishing such a page as a Claude artifact.",
-    "security": "C",
-    "signalScore": 65,
-    "installs": 0,
-    "repoStars": 0,
-    "tags": [
-      "design",
-      "ui",
-      "layout",
-      "typography",
-      "interaction",
-      "color",
-      "motion"
-    ],
-    "installUrl": "https://github.com/jatinbansal1998/siyahi",
-    "skillsUrl": "https://github.com/jatinbansal1998/siyahi/blob/main/skills/siyahi/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "visual-communication",
-      "video-design",
-      "experience-design"
-    ],
-    "qualityScore": 85,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:30.811Z",
-    "lastSeenAt": "2026-11-28T10:32:30.812Z"
-  },
-  {
-    "id": "garrytan/gstack/diagram",
-    "name": "diagram",
-    "source": "garrytan/gstack",
-    "summary": "Turn an English description (or mermaid source) into a diagram triplet: the source, an editable .excalidraw file you can open on excalidraw.com, and rendered SVG + PNG. Use for: make a diagram, draw a diagram. (gstack)",
-    "security": "C",
-    "signalScore": 64,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "architecture",
-      "design",
-      "diagram",
-      "environment",
-      "ui"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/diagram/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "architecture-design",
-      "ui-design",
-      "environmental-design",
-      "operations-design"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:11.927Z",
-    "lastSeenAt": "2026-11-28T10:32:11.927Z"
-  },
-  {
-    "id": "garrytan/gstack/ios-design-review",
-    "name": "ios-design-review",
-    "source": "garrytan/gstack",
-    "summary": "Visual design audit for iOS apps on real hardware. Use for: review the ios design, audit the iphone app visuals. (gstack)",
-    "security": "C",
-    "signalScore": 64,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "ui",
-      "accessibility",
-      "art",
-      "pattern",
-      "visual"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/ios-design-review/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "folk-art",
-      "experience-design",
-      "operations-design"
-    ],
-    "qualityScore": 73,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:13.696Z",
-    "lastSeenAt": "2026-11-28T10:32:13.697Z"
-  },
-  {
-    "id": "garrytan/gstack/ios-fix",
-    "name": "ios-fix",
-    "source": "garrytan/gstack",
-    "summary": "Autonomous iOS bug fixer. Use for: fix this ios bug, patch the iphone app. (gstack)",
-    "security": "C",
-    "signalScore": 64,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "ui",
-      "accessibility",
-      "editing"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/ios-fix/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "experience-design",
-      "video-design",
-      "operations-design"
-    ],
-    "qualityScore": 73,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:13.899Z",
-    "lastSeenAt": "2026-11-28T10:32:13.899Z"
-  },
-  {
-    "id": "msewell/agent-stuff/applying-practical-typography",
-    "name": "applying-practical-typography",
-    "source": "msewell/agent-stuff",
-    "summary": "Applies and reviews professional typography rules based on Butterick's Practical Typography. Covers characters and symbols (curly quotes, dashes, ellipses, nonbreaking spaces), text formatting (bold/italic, caps, kerning, letterspacing, color), body text settings (point size, line spacing, line length, indents, hyphena",
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-vision-to-code",
+    "name": "gemini-vision-to-code",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Convierte capturas, bocetos o diseños de Figma en codigo frontend limpio y responsivo (React, Tailwind, HTML/CSS).",
     "security": "B",
-    "signalScore": 64,
+    "signalScore": 63,
     "installs": 0,
     "repoStars": 0,
     "tags": [
-      "typography",
-      "layout",
-      "color",
       "design",
       "ui",
-      "editing"
+      "layout",
+      "figma",
+      "visual",
+      "color"
     ],
-    "installUrl": "https://github.com/msewell/agent-stuff",
-    "skillsUrl": "https://github.com/msewell/agent-stuff/blob/main/skills/applying-practical-typography/SKILL.md",
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-vision-to-code/SKILL.md",
     "discovery": "github-radar",
     "domains": [
-      "visual-communication",
       "ui-design",
-      "video-design",
+      "visual-communication",
+      "fashion-design",
       "experience-design"
     ],
-    "qualityScore": 82,
+    "qualityScore": 71,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:31.606Z",
-    "lastSeenAt": "2026-11-28T10:32:31.606Z"
+    "firstSeenAt": "2026-11-30T11:44:33.670Z",
+    "lastSeenAt": "2026-11-30T11:44:33.670Z"
   },
   {
-    "id": "garrytan/gstack/gstack",
-    "name": "gstack",
-    "source": "garrytan/gstack",
-    "summary": "Picks the gstack skill that fits a request: planning, review, QA, shipping, docs, security or design. Use for: gstack, which gstack skill, route this with gstack. (gstack)",
+    "id": "Luaz2021/Nova-Agent-Core-Demo/generative-media-director",
+    "name": "generative-media-director",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Direccion y generacion de imagenes, videos, style frames y anuncios sociales con flujos multi-proveedor e IA.",
     "security": "C",
     "signalScore": 63,
     "installs": 0,
-    "repoStars": 142846,
+    "repoStars": 0,
+    "tags": [
+      "video",
+      "design",
+      "motion",
+      "editing",
+      "typography",
+      "audio",
+      "ui",
+      "layout",
+      "brand",
+      "product",
+      "visual"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/generative-media-director/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "video-design",
+      "ui-design",
+      "operations-design",
+      "visual-communication"
+    ],
+    "qualityScore": 88,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:34.231Z",
+    "lastSeenAt": "2026-11-30T11:44:34.231Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gsap-core",
+    "name": "gsap-core",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "API base oficial de GSAP: gsap.to/from/fromTo, easing, stagger y gsap.matchMedia() con soporte reduced-motion.",
+    "security": "B",
+    "signalScore": 63,
+    "installs": 0,
+    "repoStars": 0,
     "tags": [
       "design",
       "ui",
-      "operations",
+      "interaction",
+      "3d",
+      "rendering",
+      "map",
       "environment"
     ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/SKILL.md",
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gsap-core/SKILL.md",
     "discovery": "github-radar",
     "domains": [
       "ui-design",
+      "architecture-design",
+      "environmental-design",
+      "digital-media-film"
+    ],
+    "qualityScore": 85,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:34.402Z",
+    "lastSeenAt": "2026-11-30T11:44:34.402Z"
+  },
+  {
+    "id": "opencrabs/opencrabs/github",
+    "name": "github",
+    "source": "opencrabs/opencrabs",
+    "summary": "Full GitHub CLI control — issues, PRs, code reviews, repo management. Uses gh CLI with auth detection, rate limiting, and templates. Triggers on: github, issue, pull request, PR, code review, repo, branch, label, assignee, milestone, release, workflow, actions.",
+    "security": "C",
+    "signalScore": 62,
+    "installs": 0,
+    "repoStars": 1035,
+    "tags": [
+      "research",
+      "mobile",
+      "operations",
+      "environment"
+    ],
+    "installUrl": "https://github.com/opencrabs/opencrabs",
+    "skillsUrl": "https://github.com/opencrabs/opencrabs/blob/main/src/docs/reference/templates/skills/github/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "experience-design",
       "operations-design",
       "environmental-design",
       "architecture-design"
     ],
-    "qualityScore": 85,
+    "qualityScore": 81,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:06.964Z",
-    "lastSeenAt": "2026-11-28T10:32:06.965Z"
+    "firstSeenAt": "2026-11-30T11:44:03.612Z",
+    "lastSeenAt": "2026-11-30T11:44:03.612Z"
   },
   {
-    "id": "garrytan/gstack/autoplan",
-    "name": "autoplan",
-    "source": "garrytan/gstack",
-    "summary": "Auto-review pipeline — runs the CEO, design, eng and DX reviews in order (lean run: one reviewer), auto-deciding. Use for: run all reviews, automatic review pipeline. (gstack)",
+    "id": "opencrabs/opencrabs/repo-audit",
+    "name": "repo-audit",
+    "source": "opencrabs/opencrabs",
+    "summary": "Run a comprehensive language-agnostic repository health audit, scored 0-100. Detects language, runs native tooling, never assumes JS/Python.",
     "security": "C",
-    "signalScore": 63,
+    "signalScore": 62,
     "installs": 0,
-    "repoStars": 142846,
+    "repoStars": 1035,
+    "tags": [
+      "research",
+      "mobile",
+      "art",
+      "pattern"
+    ],
+    "installUrl": "https://github.com/opencrabs/opencrabs",
+    "skillsUrl": "https://github.com/opencrabs/opencrabs/blob/main/src/docs/reference/templates/skills/repo-audit/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "experience-design",
+      "folk-art",
+      "arts-crafts",
+      "ui-design"
+    ],
+    "qualityScore": 81,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:03.994Z",
+    "lastSeenAt": "2026-11-30T11:44:03.994Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/brand-naming",
+    "name": "brand-naming",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Genera y puntua +20 candidatos de nombres de marca/producto en 5 arquetipos con chequeo linguistico y de memoria.",
+    "security": "A",
+    "signalScore": 62,
+    "installs": 0,
+    "repoStars": 0,
     "tags": [
       "design",
+      "brand",
+      "product",
+      "visual",
       "ui"
     ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/autoplan/SKILL.md",
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/brand-naming/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "operations-design",
+      "ui-design",
+      "fashion-design",
+      "experience-design"
+    ],
+    "qualityScore": 81,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:17.682Z",
+    "lastSeenAt": "2026-11-30T11:44:17.683Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/color-palette-builder",
+    "name": "color-palette-builder",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Construye paletas de color accesibles: color ancla, escalas tonales de 9 pasos, regla 60-30-10 y tokens de uso.",
+    "security": "C",
+    "signalScore": 62,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "typography",
+      "accessibility",
+      "visual",
+      "brand",
+      "color",
+      "product"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/color-palette-builder/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "visual-communication",
+      "operations-design",
+      "fashion-design"
+    ],
+    "qualityScore": 81,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:19.178Z",
+    "lastSeenAt": "2026-11-30T11:44:19.178Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gsap-plugins",
+    "name": "gsap-plugins",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Plugins oficiales de GSAP: ScrollTo, ScrollSmoother, Flip, Draggable, SplitText, SVG, CustomEase y registro.",
+    "security": "C",
+    "signalScore": 62,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "layout",
+      "interaction",
+      "ux",
+      "motion"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gsap-plugins/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "experience-design",
+      "digital-media-film",
+      "operations-design"
+    ],
+    "qualityScore": 85,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:34.937Z",
+    "lastSeenAt": "2026-11-30T11:44:34.937Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/android-anr-audit",
+    "name": "anr-audit-and-fix",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Audits Android codebases for ANR risks and diagnoses ANR stack dumps.",
+    "security": "A",
+    "signalScore": 61,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "operations",
+      "ux"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/android-anr-audit/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "operations-design",
+      "experience-design",
+      "video-design"
+    ],
+    "qualityScore": 80,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:13.688Z",
+    "lastSeenAt": "2026-11-30T11:44:13.688Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/android-edge-to-edge",
+    "name": "edge-to-edge",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Use this skill to migrate your Jetpack Compose app to add adaptive edge-to-edge",
+    "security": "A",
+    "signalScore": 61,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "ux",
+      "map"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/android-edge-to-edge/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "experience-design",
+      "architecture-design",
+      "operations-design"
+    ],
+    "qualityScore": 81,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:14.354Z",
+    "lastSeenAt": "2026-11-30T11:44:14.354Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/android-views-xml",
+    "name": "android-views-xml",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Android clasico con Views: Activities, layouts XML (ConstraintLayout/LinearLayout), ViewBinding o findViewById, listeners, Intents, RecyclerView y SQLite/Room basico. La de las PRACTICAS de clase del usuario. Usar cuando el proyecto tiene res/layout/*.xml.",
+    "security": "A",
+    "signalScore": 61,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "layout",
+      "color"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/android-views-xml/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "visual-communication",
+      "fashion-design",
+      "industrial-design"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:15.347Z",
+    "lastSeenAt": "2026-11-30T11:44:15.347Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/council",
+    "name": "council",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Consejo de 4 voces para decisiones ambiguas, trade-offs arquitectonicos y llamadas go/no-go con desacuerdo estructurado.",
+    "security": "A",
+    "signalScore": 61,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "architecture"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/council/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "environmental-design",
+      "architecture-design",
+      "experience-design"
+    ],
+    "qualityScore": 81,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:20.031Z",
+    "lastSeenAt": "2026-11-30T11:44:20.031Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/database-migrations",
+    "name": "database-migrations",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Migraciones seguras sin caida (zero-downtime): expand-contract, indices concurrentes y backfills en Postgres/Prisma/Drizzle.",
+    "security": "A",
+    "signalScore": 61,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "operations",
+      "product",
+      "ux"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/database-migrations/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "operations-design",
+      "experience-design",
+      "industrial-design"
+    ],
+    "qualityScore": 81,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:20.479Z",
+    "lastSeenAt": "2026-11-30T11:44:20.479Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/design-critique",
+    "name": "design-critique",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Revision hostil de diseno UI/UX con tabla priorizada de hallazgos de jerarquia, estados, espaciado y anti-slop.",
+    "security": "A",
+    "signalScore": 61,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "ux",
+      "mobile"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/design-critique/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "experience-design",
+      "operations-design",
+      "video-design"
+    ],
+    "qualityScore": 80,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:21.055Z",
+    "lastSeenAt": "2026-11-30T11:44:21.055Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-brand-tokens",
+    "name": "gemini-brand-tokens",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Catalogo de Design Systems de 156 marcas lideres (Stripe, Linear, Apple, Airbnb, Vercel, Supabase) via DESIGN.md.",
+    "security": "C",
+    "signalScore": 61,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "layout",
+      "typography",
+      "figma",
+      "visual",
+      "brand",
+      "color",
+      "product"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-brand-tokens/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "visual-communication",
+      "operations-design",
+      "fashion-design"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:24.923Z",
+    "lastSeenAt": "2026-11-30T11:44:24.923Z"
+  },
+  {
+    "id": "opencrabs/opencrabs/a2a-gateway",
+    "name": "a2a-gateway",
+    "source": "opencrabs/opencrabs",
+    "summary": "Agent-to-Agent (A2A) protocol gateway reference. JSON-RPC 2.0 peer-to-peer agent communication. (/a2a-gateway, a2a, agent protocol)",
+    "security": "C",
+    "signalScore": 60,
+    "installs": 0,
+    "repoStars": 1035,
+    "tags": [
+      "research",
+      "mobile",
+      "communication",
+      "ui"
+    ],
+    "installUrl": "https://github.com/opencrabs/opencrabs",
+    "skillsUrl": "https://github.com/opencrabs/opencrabs/blob/main/src/docs/reference/templates/skills/a2a-gateway/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "experience-design",
+      "visual-communication",
+      "ui-design",
+      "operations-design"
+    ],
+    "qualityScore": 71,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:02.687Z",
+    "lastSeenAt": "2026-11-30T11:44:02.687Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/benchmark-optimization-loop",
+    "name": "benchmark-optimization-loop",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Bucle de optimizacion medible: linea base, variantes de una hipotesis, benchmark y gate de correccion.",
+    "security": "A",
+    "signalScore": 60,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "motion"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/benchmark-optimization-loop/SKILL.md",
     "discovery": "github-radar",
     "domains": [
       "ui-design",
       "operations-design",
       "video-design",
-      "industrial-design"
+      "experience-design"
     ],
-    "qualityScore": 85,
+    "qualityScore": 73,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:07.218Z",
-    "lastSeenAt": "2026-11-28T10:32:07.218Z"
+    "firstSeenAt": "2026-11-30T11:44:16.465Z",
+    "lastSeenAt": "2026-11-30T11:44:16.465Z"
   },
   {
-    "id": "garrytan/gstack/codex",
-    "name": "codex",
-    "source": "garrytan/gstack",
-    "summary": "OpenAI Codex CLI wrapper — three modes. Use for: codex review, second opinion, outside voice challenge. (gstack)",
-    "security": "C",
-    "signalScore": 63,
+    "id": "Luaz2021/Nova-Agent-Core-Demo/cursorrules-advisor",
+    "name": "cursorrules-advisor",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Catalogo y adaptador de +250 reglas (.cursorrules / .mdc) para React Native, Expo, Supabase, Next.js, Spring y FastAPI.",
+    "security": "B",
+    "signalScore": 60,
     "installs": 0,
-    "repoStars": 142846,
+    "repoStars": 0,
     "tags": [
       "design",
       "ui",
-      "art",
-      "pattern"
+      "ux"
     ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/codex/SKILL.md",
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/cursorrules-advisor/SKILL.md",
     "discovery": "github-radar",
     "domains": [
       "ui-design",
-      "folk-art",
+      "experience-design",
       "operations-design",
       "video-design"
     ],
     "qualityScore": 85,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:09.891Z",
-    "lastSeenAt": "2026-11-28T10:32:09.891Z"
+    "firstSeenAt": "2026-11-30T11:44:20.247Z",
+    "lastSeenAt": "2026-11-30T11:44:20.247Z"
   },
   {
-    "id": "garrytan/gstack/land-and-deploy",
-    "name": "land-and-deploy",
-    "source": "garrytan/gstack",
-    "summary": "Land and deploy workflow. Use for: merge and deploy, land the pr, ship to production. (gstack)",
-    "security": "C",
-    "signalScore": 63,
+    "id": "Luaz2021/Nova-Agent-Core-Demo/estructura-proyectos",
+    "name": "estructura-proyectos",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Como estructurar un proyecto KISS segun su tipo y tamano (Java consola, Java Swing MVC, Java+JDBC, Android XML, Spring Boot, web), como arreglar sin romper (AGENTS.md, cambio minimo, contrato) y, si es de CLIENTE o de TRABAJO, la organizacion profesional (plantilla, fechas en Trello, mapa de zonas, specs, ADR, desplieg",
+    "security": "A",
+    "signalScore": 60,
     "installs": 0,
-    "repoStars": 142846,
+    "repoStars": 0,
     "tags": [
       "design",
       "ui",
-      "product"
+      "architecture",
+      "map"
     ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/land-and-deploy/SKILL.md",
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/estructura-proyectos/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "architecture-design",
+      "environmental-design",
+      "fashion-design"
+    ],
+    "qualityScore": 73,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:22.275Z",
+    "lastSeenAt": "2026-11-30T11:44:22.275Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-motion-artifacts",
+    "name": "gemini-motion-artifacts",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Artefactos HTML interactivos autocontenidos, dashboards en iframe sandbox y animaciones en Canvas/SVG.",
+    "security": "B",
+    "signalScore": 60,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "color",
+      "visual",
+      "illustration",
+      "video",
+      "motion",
+      "arts"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-motion-artifacts/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "fashion-design",
+      "operations-design",
+      "arts-crafts",
+      "folk-art"
+    ],
+    "qualityScore": 78,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:28.815Z",
+    "lastSeenAt": "2026-11-30T11:44:28.815Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-supabase-security",
+    "name": "gemini-supabase-security",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Bastionado de Supabase y PostgreSQL: politicas RLS atomicas, permisos de Storage Buckets y aislamiento de service_role.",
+    "security": "A",
+    "signalScore": 60,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "cad",
+      "ux"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-supabase-security/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "industrial-design",
+      "experience-design",
+      "operations-design"
+    ],
+    "qualityScore": 73,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:31.352Z",
+    "lastSeenAt": "2026-11-30T11:44:31.352Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gsap-frameworks",
+    "name": "gsap-frameworks",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Integracion de GSAP en Vue, Nuxt, Svelte y SvelteKit: ciclo de vida, selectores con scope y limpieza al desmontar.",
+    "security": "A",
+    "signalScore": 60,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "motion"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gsap-frameworks/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "operations-design",
+      "video-design",
+      "experience-design"
+    ],
+    "qualityScore": 75,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:34.573Z",
+    "lastSeenAt": "2026-11-30T11:44:34.573Z"
+  },
+  {
+    "id": "Syncrobotic/SyncAI-Lib-DesignSystem/stageshow",
+    "name": "stageshow",
+    "source": "Syncrobotic/SyncAI-Lib-DesignSystem",
+    "summary": "Build faux product UI that looks like a real product, as a still illustration or an animated demo with a cursor. Browser and app windows, dashboards, phones, notifications, terminals, bento grids and cursor walkthroughs, framed, masked and cropped the way a marketing page, feature card or docs hero needs them. Use when",
+    "security": "C",
+    "signalScore": 59,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "layout",
+      "arts",
+      "craft",
+      "illustration",
+      "color",
+      "art"
+    ],
+    "installUrl": "https://github.com/Syncrobotic/SyncAI-Lib-DesignSystem",
+    "skillsUrl": "https://github.com/Syncrobotic/SyncAI-Lib-DesignSystem/blob/main/.claude/skills/stageshow/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "arts-crafts",
+      "folk-art",
+      "visual-communication"
+    ],
+    "qualityScore": 92,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:11.038Z",
+    "lastSeenAt": "2026-11-30T11:44:11.038Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/android-compose",
+    "name": "android-compose",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "SOLO proyectos que YA usan Jetpack Compose (no practicas con XML: ver android-views-xml). Estandar Android: Kotlin 2.0+, Jetpack Compose, Coroutines/Flow, KSP, UDF, Material 3, R8 y JetBrains Agent Skills.",
+    "security": "A",
+    "signalScore": 59,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "architecture",
+      "map"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/android-compose/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "architecture-design",
+      "environmental-design",
+      "operations-design"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:14.102Z",
+    "lastSeenAt": "2026-11-30T11:44:14.103Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/android-testing-setup",
+    "name": "testing-setup",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Analyze and create a testing strategy for Android apps - install testing",
+    "security": "C",
+    "signalScore": 59,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "layout",
+      "ux",
+      "map"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/android-testing-setup/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "experience-design",
+      "architecture-design",
+      "visual-communication"
+    ],
+    "qualityScore": 92,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:15.143Z",
+    "lastSeenAt": "2026-11-30T11:44:15.143Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/business-operations-coo",
+    "name": "business-operations-coo",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Administracion de operaciones, SOPs ejecutivos, OKRs y matrices RACI para coordinacion de equipos agiles.",
+    "security": "A",
+    "signalScore": 59,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "operations",
+      "cad"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/business-operations-coo/SKILL.md",
     "discovery": "github-radar",
     "domains": [
       "ui-design",
@@ -1084,862 +1676,1997 @@
       "industrial-design",
       "experience-design"
     ],
-    "qualityScore": 85,
+    "qualityScore": 67,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:14.929Z",
-    "lastSeenAt": "2026-11-28T10:32:14.929Z"
+    "firstSeenAt": "2026-11-30T11:44:18.288Z",
+    "lastSeenAt": "2026-11-30T11:44:18.288Z"
   },
   {
-    "id": "garrytan/gstack/open-gstack-browser",
-    "name": "open-gstack-browser",
-    "source": "garrytan/gstack",
-    "summary": "Launch GStack Browser — AI-controlled Chromium with the sidebar extension baked in. Use for: open gstack browser, launch chromium.",
-    "security": "C",
-    "signalScore": 63,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "ui",
-      "operations",
-      "environment"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/open-gstack-browser/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "operations-design",
-      "environmental-design",
-      "architecture-design"
-    ],
-    "qualityScore": 85,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:16.202Z",
-    "lastSeenAt": "2026-11-28T10:32:16.202Z"
-  },
-  {
-    "id": "garrytan/gstack/pair-agent",
-    "name": "pair-agent",
-    "source": "garrytan/gstack",
-    "summary": "Pair a remote AI agent with your browser. Use for: pair with agent, connect remote agent. (gstack)",
-    "security": "C",
-    "signalScore": 63,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "ui"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/pair-agent/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "operations-design",
-      "video-design",
-      "industrial-design"
-    ],
-    "qualityScore": 85,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:17.266Z",
-    "lastSeenAt": "2026-11-28T10:32:17.266Z"
-  },
-  {
-    "id": "garrytan/gstack/beta",
-    "name": "beta",
-    "source": "garrytan/gstack",
-    "summary": "Clean fixture tool skill with no forced reads and no mode table.",
+    "id": "Luaz2021/Nova-Agent-Core-Demo/commercial-legal-counsel",
+    "name": "commercial-legal-counsel",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Auditoria y redaccion de contratos mercantiles: MSA, SLA, NDA, leasing de software y deteccion de clausulas trampa.",
     "security": "A",
-    "signalScore": 63,
+    "signalScore": 59,
     "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/test/fixtures/context-bill/tree-a/beta/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "operations-design",
-      "video-design",
-      "industrial-design"
-    ],
-    "qualityScore": 59,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:21.204Z",
-    "lastSeenAt": "2026-11-28T10:32:21.204Z"
-  },
-  {
-    "id": "garrytan/gstack/benchmark-models",
-    "name": "benchmark-models",
-    "source": "garrytan/gstack",
-    "summary": "Cross-model benchmark for gstack skills. Use for: cross model benchmark, compare claude gpt gemini. (gstack)",
-    "security": "C",
-    "signalScore": 62,
-    "installs": 0,
-    "repoStars": 142846,
+    "repoStars": 0,
     "tags": [
       "design",
       "ui",
-      "operations",
-      "environment"
+      "ux"
     ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/benchmark-models/SKILL.md",
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/commercial-legal-counsel/SKILL.md",
     "discovery": "github-radar",
     "domains": [
       "ui-design",
+      "experience-design",
       "operations-design",
-      "environmental-design",
-      "architecture-design"
+      "video-design"
     ],
-    "qualityScore": 81,
+    "qualityScore": 67,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:07.419Z",
-    "lastSeenAt": "2026-11-28T10:32:07.419Z"
+    "firstSeenAt": "2026-11-30T11:44:19.407Z",
+    "lastSeenAt": "2026-11-30T11:44:19.407Z"
   },
   {
-    "id": "garrytan/gstack/build-check",
-    "name": "build-check",
-    "source": "garrytan/gstack",
-    "summary": "Use when coding: run the checks and tests /gstack-ship picks until green. Use for: run the checks, make the tests pass, make it green. (gstack)",
-    "security": "C",
-    "signalScore": 62,
+    "id": "Luaz2021/Nova-Agent-Core-Demo/embedded-robotics-maker",
+    "name": "embedded-robotics-maker",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Ingenieria de robotica, Arduino, ESP32 e IoT: esquematicos, PWM/Puente H, sensores I2C/SPI, MQTT y firmware con millis().",
+    "security": "A",
+    "signalScore": 59,
     "installs": 0,
-    "repoStars": 142846,
+    "repoStars": 0,
     "tags": [
       "design",
       "ui",
-      "operations",
-      "environment"
+      "audio",
+      "digital",
+      "media"
     ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/build-check/SKILL.md",
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/embedded-robotics-maker/SKILL.md",
     "discovery": "github-radar",
     "domains": [
       "ui-design",
-      "operations-design",
-      "environmental-design",
-      "architecture-design"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:08.518Z",
-    "lastSeenAt": "2026-11-28T10:32:08.518Z"
-  },
-  {
-    "id": "garrytan/gstack/captain",
-    "name": "captain",
-    "source": "garrytan/gstack",
-    "summary": "Run a crew of coding agents from one controller (also /crew): lanes send READY blocks and never merge; the controller merges through trains, keeps the digest, relays approvals, fixes flakes daily. Use for: captain, crew. (gstack)",
-    "security": "C",
-    "signalScore": 62,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "ui"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/captain/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "operations-design",
       "video-design",
-      "industrial-design"
+      "digital-media-film",
+      "experience-design"
     ],
-    "qualityScore": 81,
+    "qualityScore": 67,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:09.087Z",
-    "lastSeenAt": "2026-11-28T10:32:09.087Z"
+    "firstSeenAt": "2026-11-30T11:44:22.056Z",
+    "lastSeenAt": "2026-11-30T11:44:22.056Z"
   },
   {
-    "id": "garrytan/gstack/deslop-shared-libs",
-    "name": "deslop-shared-libs",
-    "source": "garrytan/gstack",
-    "summary": "Find worthwhile shared-code extractions in recent work. Use for: find code worth sharing. (gstack)",
-    "security": "C",
-    "signalScore": 62,
+    "id": "Luaz2021/Nova-Agent-Core-Demo/flagship-saas-experimental-patterns",
+    "name": "flagship-saas-experimental-patterns",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Patrones de interaccion insignia estilo Linear, Raycast, Vercel y estudios experimentales: Command Palette Cmd+K, bordes conicos reactivos, Bento de precision, Dock/Spotlight tactile surfaces y los 6 estados UI obligatorios.",
+    "security": "B",
+    "signalScore": 59,
     "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "ui"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/deslop-shared-libs/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "operations-design",
-      "video-design",
-      "industrial-design"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:11.477Z",
-    "lastSeenAt": "2026-11-28T10:32:11.477Z"
-  },
-  {
-    "id": "garrytan/gstack/document-generate",
-    "name": "document-generate",
-    "source": "garrytan/gstack",
-    "summary": "Generate missing documentation from scratch for a feature, module, or entire project. Use for: write docs for this, generate documentation. (gstack)",
-    "security": "C",
-    "signalScore": 62,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "ui"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/document-generate/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "operations-design",
-      "video-design",
-      "industrial-design"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:12.241Z",
-    "lastSeenAt": "2026-11-28T10:32:12.241Z"
-  },
-  {
-    "id": "garrytan/gstack/health",
-    "name": "health",
-    "source": "garrytan/gstack",
-    "summary": "Code quality dashboard. Use for: code health check, quality dashboard. (gstack)",
-    "security": "C",
-    "signalScore": 62,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "ui"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/health/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "operations-design",
-      "video-design",
-      "industrial-design"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:13.322Z",
-    "lastSeenAt": "2026-11-28T10:32:13.322Z"
-  },
-  {
-    "id": "garrytan/gstack/retro",
-    "name": "retro",
-    "source": "garrytan/gstack",
-    "summary": "Weekly engineering retrospective. Use for: weekly retro, what did we ship. (gstack)",
-    "security": "C",
-    "signalScore": 62,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "ui"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/retro/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "operations-design",
-      "video-design",
-      "industrial-design"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:18.922Z",
-    "lastSeenAt": "2026-11-28T10:32:18.922Z"
-  },
-  {
-    "id": "garrytan/gstack/runaway-stopper",
-    "name": "runaway-stopper",
-    "source": "garrytan/gstack",
-    "summary": "Find runaway Capy threads and subagents, stop or rotate them safely, and prevent repeats. Use for: find runaway threads, stop runaway jobs. (gstack)",
-    "security": "C",
-    "signalScore": 62,
-    "installs": 0,
-    "repoStars": 142846,
+    "repoStars": 0,
     "tags": [
       "design",
       "ui",
-      "operations",
-      "environment"
+      "layout",
+      "visual",
+      "editorial",
+      "product"
     ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/runaway-stopper/SKILL.md",
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/flagship-saas-experimental-patterns/SKILL.md",
     "discovery": "github-radar",
     "domains": [
       "ui-design",
+      "visual-communication",
       "operations-design",
-      "environmental-design",
-      "architecture-design"
+      "industrial-design"
     ],
-    "qualityScore": 81,
+    "qualityScore": 67,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:19.258Z",
-    "lastSeenAt": "2026-11-28T10:32:19.258Z"
+    "firstSeenAt": "2026-11-30T11:44:23.397Z",
+    "lastSeenAt": "2026-11-30T11:44:23.397Z"
   },
   {
-    "id": "garrytan/gstack/setup-browser-cookies",
-    "name": "setup-browser-cookies",
-    "source": "garrytan/gstack",
-    "summary": "Import cookies from your real Chromium browser into the headless browse session. Use for: import browser cookies, login to test site. (gstack)",
-    "security": "C",
-    "signalScore": 62,
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-clean-architecture",
+    "name": "gemini-clean-architecture",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Reglas de arquitectura limpia (Domain, Service, Repository, Controller), KISS y patrones backend en Java/Kotlin/Node.",
+    "security": "A",
+    "signalScore": 59,
     "installs": 0,
-    "repoStars": 142846,
+    "repoStars": 0,
     "tags": [
       "design",
       "ui",
-      "operations",
-      "environment"
+      "architecture",
+      "map"
     ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/setup-browser-cookies/SKILL.md",
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-clean-architecture/SKILL.md",
     "discovery": "github-radar",
     "domains": [
       "ui-design",
-      "operations-design",
+      "architecture-design",
       "environmental-design",
-      "architecture-design"
+      "experience-design"
     ],
-    "qualityScore": 81,
+    "qualityScore": 67,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:19.606Z",
-    "lastSeenAt": "2026-11-28T10:32:19.606Z"
+    "firstSeenAt": "2026-11-30T11:44:25.577Z",
+    "lastSeenAt": "2026-11-30T11:44:25.577Z"
   },
   {
-    "id": "garrytan/gstack/sync-gbrain",
-    "name": "sync-gbrain",
-    "source": "garrytan/gstack",
-    "summary": "Keep gbrain current with this repo's code and refresh agent search guidance in CLAUDE.md. Use for: sync gbrain, refresh gbrain, reindex repo. (gstack)",
-    "security": "C",
-    "signalScore": 62,
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-concise-clean-code",
+    "name": "gemini-concise-clean-code",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Codigo corto, directo y auto-documentado (KISS, YAGNI, Early Returns) con el minimo de lineas y maxima legibilidad.",
+    "security": "A",
+    "signalScore": 59,
     "installs": 0,
-    "repoStars": 142846,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "ux",
+      "map"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-concise-clean-code/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "experience-design",
+      "architecture-design",
+      "operations-design"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:25.778Z",
+    "lastSeenAt": "2026-11-30T11:44:25.778Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-continuous-learner",
+    "name": "gemini-continuous-learner",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Auto-aprendizaje de patrones de trabajo y correcciones del usuario para actualizar reglas y evitar repetir errores.",
+    "security": "A",
+    "signalScore": 59,
+    "installs": 0,
+    "repoStars": 0,
     "tags": [
       "design",
       "ui",
       "architecture"
     ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/sync-gbrain/SKILL.md",
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-continuous-learner/SKILL.md",
     "discovery": "github-radar",
     "domains": [
       "ui-design",
       "environmental-design",
       "architecture-design",
-      "operations-design"
+      "industrial-design"
     ],
-    "qualityScore": 81,
+    "qualityScore": 67,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:20.707Z",
-    "lastSeenAt": "2026-11-28T10:32:20.707Z"
+    "firstSeenAt": "2026-11-30T11:44:26.207Z",
+    "lastSeenAt": "2026-11-30T11:44:26.207Z"
   },
   {
-    "id": "Michael-Obele/skill-dump/write-plainly",
-    "name": "write-plainly",
-    "source": "Michael-Obele/skill-dump",
-    "summary": "Write in plain, human words. Use for any prose a person will read: emails, messages, READMEs, docs, commit bodies, blog posts, announcements, chat replies, or when a draft reads wrong and you cannot say why. Covers voice, the imagined reader, openings, specificity, the shared-context rule, the AI-writing tells to strip",
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-database-mastery",
+    "name": "gemini-database-mastery",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Estandares SQL de alto rendimiento (Postgres, MySQL, Supabase): cero N+1, indices B-Tree/GIN, ACID y zero-downtime.",
     "security": "A",
-    "signalScore": 62,
-    "installs": 0,
-    "repoStars": 1,
-    "tags": [
-      "research",
-      "art",
-      "pattern",
-      "brand"
-    ],
-    "installUrl": "https://github.com/Michael-Obele/skill-dump",
-    "skillsUrl": "https://github.com/Michael-Obele/skill-dump/blob/main/skills/write-plainly/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "experience-design",
-      "folk-art",
-      "visual-communication",
-      "operations-design"
-    ],
-    "qualityScore": 88,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:30.057Z",
-    "lastSeenAt": "2026-11-28T10:32:30.057Z"
-  },
-  {
-    "id": "msewell/agent-stuff/writing-checklist-communications",
-    "name": "writing-checklist-communications",
-    "source": "msewell/agent-stuff",
-    "summary": "Writes and improves checklist-based professional communications -- requests for action, handoffs, meeting agendas/follow-ups, and process runbooks. Applies structured templates, item-writing rules (verb + object + criteria), and anti-pattern checks to produce clear, actionable checklists. Use when drafting a request fo",
-    "security": "A",
-    "signalScore": 62,
+    "signalScore": 59,
     "installs": 0,
     "repoStars": 0,
     "tags": [
-      "communication",
-      "experience",
       "design",
-      "product"
-    ],
-    "installUrl": "https://github.com/msewell/agent-stuff",
-    "skillsUrl": "https://github.com/msewell/agent-stuff/blob/main/skills/writing-checklist-communications/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "visual-communication",
-      "experience-design",
-      "operations-design",
-      "industrial-design"
-    ],
-    "qualityScore": 88,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:31.779Z",
-    "lastSeenAt": "2026-11-28T10:32:31.780Z"
-  },
-  {
-    "id": "garrytan/gstack/modernize",
-    "name": "modernize",
-    "source": "garrytan/gstack",
-    "summary": "Bring an aging PR onto its current base and decide: MODERNIZE, REWORK or CLOSE. Use for: modernize this pr, rebase this old pr. (gstack)",
-    "security": "C",
-    "signalScore": 61,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "ui"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/modernize/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "operations-design",
-      "video-design",
-      "industrial-design"
-    ],
-    "qualityScore": 77,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:15.837Z",
-    "lastSeenAt": "2026-11-28T10:32:15.837Z"
-  },
-  {
-    "id": "koraybaysoy/app-teardown-research/app-teardown",
-    "name": "app-teardown",
-    "source": "koraybaysoy/app-teardown-research",
-    "summary": "End-to-end Idea-to-Build mobile app and game pre-production & competitor teardown workflow: collect the user's app/game idea, propose and ask them to pick a technology stack (e.g. Godot, Unity, Flutter, React Native), split research into mechanic-based top-5 App Store & Google Play competitor teardown (with YouTube gam",
-    "security": "C",
-    "signalScore": 61,
-    "installs": 0,
-    "repoStars": 1,
-    "tags": [
-      "design",
+      "ui",
       "ux",
-      "product",
-      "research",
-      "prototype",
-      "mobile",
-      "brand",
-      "visual",
-      "photo",
-      "video",
-      "color"
+      "map"
     ],
-    "installUrl": "https://github.com/koraybaysoy/app-teardown-research",
-    "skillsUrl": "https://github.com/koraybaysoy/app-teardown-research/blob/main/.agents/skills/app-teardown/SKILL.md",
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-database-mastery/SKILL.md",
     "discovery": "github-radar",
     "domains": [
+      "ui-design",
       "experience-design",
-      "operations-design",
-      "fashion-design",
-      "ui-design"
+      "architecture-design",
+      "operations-design"
     ],
-    "qualityScore": 79,
+    "qualityScore": 67,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:26.621Z",
-    "lastSeenAt": "2026-11-28T10:32:26.621Z"
+    "firstSeenAt": "2026-11-30T11:44:26.617Z",
+    "lastSeenAt": "2026-11-30T11:44:26.617Z"
   },
   {
-    "id": "vezril/claude-toolkit/learning-vector-quantization",
-    "name": "learning-vector-quantization",
-    "source": "vezril/claude-toolkit",
-    "summary": "Learning Vector Quantization (LVQ) — Kohonen's supervised, prototype-based classifier, where the model is a small set of labelled vectors in the input space that you can print, plot and hand to a domain expert. Covers the supervision distinction everyone gets wrong (VQ / LBG / k-means / SOM are unsupervised and minimis",
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-mem",
+    "name": "gemini-mem",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Memoria persistente entre sesiones para consultar decisiones arquitectonicas, errores resueltos y progreso en curso.",
     "security": "A",
-    "signalScore": 61,
+    "signalScore": 59,
     "installs": 0,
-    "repoStars": 1,
+    "repoStars": 0,
     "tags": [
-      "vector",
-      "interaction",
-      "prototype",
-      "art"
+      "design",
+      "ui",
+      "cad",
+      "ux"
     ],
-    "installUrl": "https://github.com/vezril/claude-toolkit",
-    "skillsUrl": "https://github.com/vezril/claude-toolkit/blob/main/skills/learning-vector-quantization/SKILL.md",
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-mem/SKILL.md",
     "discovery": "github-radar",
     "domains": [
-      "arts-crafts",
+      "ui-design",
+      "industrial-design",
       "experience-design",
+      "operations-design"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:28.427Z",
+    "lastSeenAt": "2026-11-30T11:44:28.427Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-safe-refactor",
+    "name": "gemini-safe-refactor",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Refactorizacion segura y diagnostico read-only de proyectos con plan de accion previo a tocar codigo.",
+    "security": "A",
+    "signalScore": 59,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "cad",
+      "ux"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-safe-refactor/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "industrial-design",
+      "experience-design",
+      "operations-design"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:30.333Z",
+    "lastSeenAt": "2026-11-30T11:44:30.333Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-superpowers-engine",
+    "name": "gemini-superpowers-engine",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Ingenieria metodica: planificacion previa (Grill-Me), subagentes paralelos, TDD estricto y revision de codigo.",
+    "security": "A",
+    "signalScore": 59,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "cad",
+      "ux"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-superpowers-engine/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "industrial-design",
+      "experience-design",
+      "operations-design"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:31.553Z",
+    "lastSeenAt": "2026-11-30T11:44:31.553Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-systematic-debugger",
+    "name": "gemini-systematic-debugger",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Depuracion rigurosa sin parches a ciegas: aislamiento de causa raiz, lectura de logs y test reproducible.",
+    "security": "A",
+    "signalScore": 59,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "ux"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-systematic-debugger/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "experience-design",
+      "operations-design",
+      "video-design"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:31.901Z",
+    "lastSeenAt": "2026-11-30T11:44:31.901Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-tdd-enforcer",
+    "name": "gemini-tdd-enforcer",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Desarrollo guiado por pruebas (Ciclo Rojo-Verde-Refactor), patron AAA y piramide Unit/Integration/E2E.",
+    "security": "A",
+    "signalScore": 59,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "cad",
+      "ux"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-tdd-enforcer/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "industrial-design",
+      "experience-design",
+      "operations-design"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:32.087Z",
+    "lastSeenAt": "2026-11-30T11:44:32.087Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-video-intelligence",
+    "name": "gemini-video-intelligence",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Analisis multimodal de videos locales y YouTube: extraccion de frames clave, transcripcion Whisper y OCR.",
+    "security": "A",
+    "signalScore": 59,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "video",
+      "audio"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-video-intelligence/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "video-design",
+      "operations-design",
+      "digital-media-film"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:33.480Z",
+    "lastSeenAt": "2026-11-30T11:44:33.480Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-xlsx-mastery",
+    "name": "gemini-xlsx-mastery",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Generacion y analisis profesional de hojas Excel (.xlsx/CSV) y modelos financieros (DCF, TIR, VAN) con openpyxl/pandas.",
+    "security": "A",
+    "signalScore": 59,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "art",
+      "color",
+      "pattern",
+      "visual"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-xlsx-mastery/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
       "folk-art",
-      "ui-design"
+      "fashion-design",
+      "arts-crafts"
     ],
-    "qualityScore": 88,
-    "maintenanceScore": 99,
-    "firstSeenAt": "2026-11-28T10:32:30.245Z",
-    "lastSeenAt": "2026-11-28T10:32:30.245Z"
-  },
-  {
-    "id": "garrytan/gstack/hackernews-frontpage",
-    "name": "hackernews-frontpage",
-    "source": "garrytan/gstack",
-    "summary": "Scrape the Hacker News front page (titles, points, comment counts).",
-    "security": "C",
-    "signalScore": 60,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/browser-skills/hackernews-frontpage/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "operations-design",
-      "video-design",
-      "industrial-design"
-    ],
-    "qualityScore": 79,
+    "qualityScore": 67,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:08.319Z",
-    "lastSeenAt": "2026-11-28T10:32:08.320Z"
+    "firstSeenAt": "2026-11-30T11:44:34.057Z",
+    "lastSeenAt": "2026-11-30T11:44:34.057Z"
   },
   {
-    "id": "garrytan/gstack/context-restore",
-    "name": "context-restore",
-    "source": "garrytan/gstack",
-    "summary": "Restore working context saved earlier by /context-save. Use for: resume where i left off, restore context, where was i. (gstack)",
-    "security": "C",
-    "signalScore": 60,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "ui"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/context-restore/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "operations-design",
-      "video-design",
-      "industrial-design"
-    ],
-    "qualityScore": 73,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:10.121Z",
-    "lastSeenAt": "2026-11-28T10:32:10.121Z"
-  },
-  {
-    "id": "garrytan/gstack/ios-clean",
-    "name": "ios-clean",
-    "source": "garrytan/gstack",
-    "summary": "Remove the DebugBridge SPM package and all #if DEBUG wiring from an iOS app. Use for: clean the ios debug bridge, remove debugbridge. (gstack)",
-    "security": "C",
-    "signalScore": 60,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "ui"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/ios-clean/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "operations-design",
-      "video-design",
-      "industrial-design"
-    ],
-    "qualityScore": 73,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:13.523Z",
-    "lastSeenAt": "2026-11-28T10:32:13.523Z"
-  },
-  {
-    "id": "garrytan/gstack/ios-sync",
-    "name": "ios-sync",
-    "source": "garrytan/gstack",
-    "summary": "Regenerate the iOS debug bridge against the latest upstream gstack templates. Use for: resync the ios debug bridge, regenerate ios accessors. (gstack)",
-    "security": "C",
-    "signalScore": 60,
-    "installs": 0,
-    "repoStars": 142846,
-    "tags": [
-      "design",
-      "ui"
-    ],
-    "installUrl": "https://github.com/garrytan/gstack",
-    "skillsUrl": "https://github.com/garrytan/gstack/blob/main/ios-sync/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "ui-design",
-      "operations-design",
-      "video-design",
-      "industrial-design"
-    ],
-    "qualityScore": 73,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:14.757Z",
-    "lastSeenAt": "2026-11-28T10:32:14.757Z"
-  },
-  {
-    "id": "byteuser1977/ColaMD-themes/colamd-themes",
-    "name": "ColaMD Themes",
-    "source": "byteuser1977/ColaMD-themes",
-    "summary": "Generate, validate, export, and manage ColaMD 2.8 contract CSS themes (2.8.0 anchor, slide layouts stable). Extract from URLs/DOCX/PDF; one-shot ppt command: Markdown → slide deck → validated 16:9 PDF; document HTML/PDF export; batch export.",
-    "security": "C",
-    "signalScore": 60,
+    "id": "f0rgent/claude-skills-catalog/x-reach",
+    "name": "x-reach",
+    "source": "f0rgent/claude-skills-catalog",
+    "summary": "Write and review X (Twitter) posts for maximum reach. Use when drafting a post, thread, quote post or reply for X, or when asked why a post didn't get views.",
+    "security": "B",
+    "signalScore": 58,
     "installs": 0,
     "repoStars": 1,
     "tags": [
-      "typography",
-      "layout",
-      "color",
+      "visual",
       "design",
-      "ui"
+      "video"
     ],
-    "installUrl": "https://github.com/byteuser1977/ColaMD-themes",
-    "skillsUrl": "https://github.com/byteuser1977/ColaMD-themes/blob/main/.openclaw/skills/colamd-themes/SKILL.md",
+    "installUrl": "https://github.com/f0rgent/claude-skills-catalog",
+    "skillsUrl": "https://github.com/f0rgent/claude-skills-catalog/blob/main/skills/x-reach/SKILL.md",
     "discovery": "github-radar",
     "domains": [
-      "visual-communication",
-      "ui-design",
+      "folk-art",
+      "operations-design",
       "video-design",
       "fashion-design"
     ],
     "qualityScore": 85,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:28.078Z",
-    "lastSeenAt": "2026-11-28T10:32:28.078Z"
+    "firstSeenAt": "2026-11-30T11:44:07.226Z",
+    "lastSeenAt": "2026-11-30T11:44:07.226Z"
   },
   {
-    "id": "Michael-Obele/skill-dump/naming-psychology",
-    "name": "naming-psychology",
-    "source": "Michael-Obele/skill-dump",
-    "summary": "Name anything — products, packages, MCP servers, features — using cognitive science. Use when the user asks to name something, rename something, brainstorm names, check if a name is good, or wants naming criteria.",
-    "security": "B",
-    "signalScore": 60,
+    "id": "Luaz2021/Nova-Agent-Core-Demo/android-permissions-security",
+    "name": "android-permissions-security",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Audits, detects gaps, and remediates Android permissions and IPC component",
+    "security": "C",
+    "signalScore": 58,
     "installs": 0,
-    "repoStars": 1,
+    "repoStars": 0,
     "tags": [
-      "brand",
-      "product",
+      "operations",
+      "design",
       "visual",
-      "motion",
-      "ux",
-      "art",
-      "pattern"
+      "photo",
+      "ui"
     ],
-    "installUrl": "https://github.com/Michael-Obele/skill-dump",
-    "skillsUrl": "https://github.com/Michael-Obele/skill-dump/blob/main/skills/naming-psychology/SKILL.md",
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/android-permissions-security/SKILL.md",
     "discovery": "github-radar",
     "domains": [
       "operations-design",
-      "experience-design",
-      "folk-art",
-      "visual-communication"
+      "ui-design",
+      "fashion-design",
+      "experience-design"
     ],
-    "qualityScore": 85,
+    "qualityScore": 92,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:29.530Z",
-    "lastSeenAt": "2026-11-28T10:32:29.530Z"
+    "firstSeenAt": "2026-11-30T11:44:14.956Z",
+    "lastSeenAt": "2026-11-30T11:44:14.956Z"
   },
   {
-    "id": "Michael-Obele/skill-dump/ultrathink",
-    "name": "ultrathink",
-    "source": "Michael-Obele/skill-dump",
-    "summary": "Deep thinking mode - approach problems like a craftsman, obsess over details, and create elegant solutions",
-    "security": "A",
-    "signalScore": 59,
-    "installs": 0,
-    "repoStars": 1,
-    "tags": [
-      "crafts",
-      "craft",
-      "pattern"
-    ],
-    "installUrl": "https://github.com/Michael-Obele/skill-dump",
-    "skillsUrl": "https://github.com/Michael-Obele/skill-dump/blob/main/skills/ultrathink/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "arts-crafts",
-      "experience-design",
-      "folk-art",
-      "environmental-design"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:29.877Z",
-    "lastSeenAt": "2026-11-28T10:32:29.877Z"
-  },
-  {
-    "id": "opendle/opendle-ui/design-system",
-    "name": "design-system",
-    "source": "opendle/opendle-ui",
-    "summary": "Add or update shared OpenDLE React design tokens, accessible primitives, and composition patterns without duplicating host-app behavior. Use for frontend consistency work.",
+    "id": "Luaz2021/Nova-Agent-Core-Demo/cinematic-gsap-lenis-motion-system",
+    "name": "cinematic-gsap-lenis-motion-system",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Sistemas de movimiento web cinematico con GSAP, ScrollTrigger, Lenis, parallax, secciones fijadas y cursores.",
     "security": "C",
-    "signalScore": 59,
+    "signalScore": 58,
     "installs": 0,
     "repoStars": 0,
     "tags": [
       "design",
-      "design-system",
-      "layout",
-      "color",
+      "ui",
+      "interaction",
+      "digital",
+      "media",
+      "3d",
+      "motion",
+      "ux",
       "product"
     ],
-    "installUrl": "https://github.com/opendle/opendle-ui",
-    "skillsUrl": "https://github.com/opendle/opendle-ui/blob/main/.claude/skills/design-system/SKILL.md",
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/cinematic-gsap-lenis-motion-system/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "digital-media-film",
+      "experience-design",
+      "operations-design"
+    ],
+    "qualityScore": 81,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:18.773Z",
+    "lastSeenAt": "2026-11-30T11:44:18.773Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/frontend-a11y",
+    "name": "frontend-a11y",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Accesibilidad web para React/Next.js: HTML semantico, ARIA, labels de formularios, navegacion por teclado y lector de pantalla.",
+    "security": "C",
+    "signalScore": 58,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "accessibility",
+      "ux",
+      "visual"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/frontend-a11y/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "experience-design",
+      "operations-design",
+      "fashion-design"
+    ],
+    "qualityScore": 79,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:23.851Z",
+    "lastSeenAt": "2026-11-30T11:44:23.851Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/frontend-patterns",
+    "name": "frontend-patterns",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Patrones de desarrollo frontend para React y Next.js: gestion de estado, composicion de componentes y rendimiento.",
+    "security": "B",
+    "signalScore": 58,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "rendering"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/frontend-patterns/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "industrial-design",
+      "environmental-design",
+      "architecture-design"
+    ],
+    "qualityScore": 75,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:24.513Z",
+    "lastSeenAt": "2026-11-30T11:44:24.513Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/blockchain-security-foundry",
+    "name": "blockchain-security-foundry",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Estandar oficial de desarrollo, seguridad ofensiva, pruebas de invariantes y auditoria de Smart Contracts con Foundry (Forge, Anvil, Cast) y estandares Cyfrin.",
+    "security": "C",
+    "signalScore": 57,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "interaction",
+      "ux",
+      "map"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/blockchain-security-foundry/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "experience-design",
+      "architecture-design",
+      "digital-media-film"
+    ],
+    "qualityScore": 73,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:16.673Z",
+    "lastSeenAt": "2026-11-30T11:44:16.673Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/dependency-time-traveler",
+    "name": "dependency-time-traveler",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Inspecciona .d.ts y package.json en node_modules antes de picar codigo para evitar metodos deprecados o inventados.",
+    "security": "A",
+    "signalScore": 57,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "cad",
+      "ux"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/dependency-time-traveler/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "industrial-design",
+      "experience-design",
+      "operations-design"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:20.662Z",
+    "lastSeenAt": "2026-11-30T11:44:20.662Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/ffmpeg-toolkit",
+    "name": "ffmpeg-toolkit",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Comandos CLI de FFmpeg: corte rapido sin recodificar, compresion web/WhatsApp, subtitulos y extraccion de audio.",
+    "security": "A",
+    "signalScore": 57,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "visual",
+      "video",
+      "audio"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/ffmpeg-toolkit/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "operations-design",
+      "video-design",
+      "fashion-design"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:22.635Z",
+    "lastSeenAt": "2026-11-30T11:44:22.636Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/frontend-slides",
+    "name": "frontend-slides",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Generacion de presentaciones web en un solo archivo HTML sin dependencias (Single-File Deck). Escenario rigido 16:9 (1920x1080), estetica Anti-AI-Slop, tipografias con caracter y micro-interacciones CSS.",
+    "security": "B",
+    "signalScore": 57,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "product",
+      "cad",
+      "ux"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/frontend-slides/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "industrial-design",
+      "experience-design",
+      "operations-design"
+    ],
+    "qualityScore": 71,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:24.735Z",
+    "lastSeenAt": "2026-11-30T11:44:24.736Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-brave-sentinel",
+    "name": "gemini-brave-sentinel",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Control completo del Brave del usuario (sus sesiones) con raton y teclado REALES: ver, leer, clic, escribir, clic por coordenadas (iframes, Meet/Zoom), subir archivos, pestañas, YouTube y WhatsApp Web. Pagos bloqueados salvo 'autorizo el pago' (un solo pago). Contraseñas y tarjetas: siempre el usuario.",
+    "security": "B",
+    "signalScore": 57,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "product",
+      "video",
+      "cad"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-brave-sentinel/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "operations-design",
+      "industrial-design",
+      "experience-design"
+    ],
+    "qualityScore": 71,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:25.153Z",
+    "lastSeenAt": "2026-11-30T11:44:25.153Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-daily-briefing",
+    "name": "gemini-daily-briefing",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Protocolo de inicio de sesion y gestor de tareas al vuelo al decir hola, buenos dias o apuntar pendientes.",
+    "security": "A",
+    "signalScore": 57,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ux"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-daily-briefing/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "experience-design",
+      "operations-design",
+      "video-design"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:26.380Z",
+    "lastSeenAt": "2026-11-30T11:44:26.380Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-playwright-tester",
+    "name": "gemini-playwright-tester",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Automatizacion e inspeccion E2E de aplicaciones web con tests de Playwright.",
+    "security": "C",
+    "signalScore": 57,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "product",
+      "video",
+      "motion",
+      "ui"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-playwright-tester/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "operations-design",
+      "ui-design",
+      "video-design",
+      "digital-media-film"
+    ],
+    "qualityScore": 92,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:29.526Z",
+    "lastSeenAt": "2026-11-30T11:44:29.526Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-stack-advisor",
+    "name": "gemini-stack-advisor",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Analiza el stack de un proyecto y recomienda servidores MCP, reglas locales, hooks y mejoras de librerias.",
+    "security": "C",
+    "signalScore": 57,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "design-system",
+      "architecture"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-stack-advisor/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "environmental-design",
+      "architecture-design",
+      "operations-design"
+    ],
+    "qualityScore": 73,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:30.899Z",
+    "lastSeenAt": "2026-11-30T11:44:30.899Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/brand-design",
+    "name": "brand-design",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Director conversacional de identidad visual (VI): preguntas socraticas, generacion de logos IA y manual HTML de 21 capitulos.",
+    "security": "C",
+    "signalScore": 56,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "brand",
+      "product",
+      "visual",
+      "ui",
+      "rendering"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/brand-design/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "operations-design",
+      "ui-design",
+      "industrial-design",
+      "fashion-design"
+    ],
+    "qualityScore": 88,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:16.870Z",
+    "lastSeenAt": "2026-11-30T11:44:16.870Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/design-doctrine",
+    "name": "design-doctrine",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Dogmas de diseno UI: protocolo de verificacion, cirugia visual Impeccable (polish/critique), cero emojis, tokens por intencion, 8 estados y foco unico.",
+    "security": "C",
+    "signalScore": 56,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "layout",
+      "visual",
+      "editorial",
+      "color",
+      "art",
+      "pattern"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/design-doctrine/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "visual-communication",
+      "folk-art",
+      "operations-design"
+    ],
+    "qualityScore": 73,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:21.304Z",
+    "lastSeenAt": "2026-11-30T11:44:21.304Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/fastapi-patterns",
+    "name": "fastapi-patterns",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Buenas practicas FastAPI: estructura, Pydantic v2, inyeccion de dependencias, handlers async, auth y pytest/httpx.",
+    "security": "C",
+    "signalScore": 56,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "layout",
+      "ux",
+      "product",
+      "environment"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/fastapi-patterns/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "experience-design",
+      "environmental-design",
+      "architecture-design"
+    ],
+    "qualityScore": 85,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:22.456Z",
+    "lastSeenAt": "2026-11-30T11:44:22.456Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/find-skills",
+    "name": "find-skills",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Buscador e instalador de skills para agentes desde repositorios de Vercel Labs y skills.sh por tecnologia.",
+    "security": "B",
+    "signalScore": 56,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "cad",
+      "ux"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/find-skills/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "industrial-design",
+      "experience-design",
+      "operations-design"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:22.987Z",
+    "lastSeenAt": "2026-11-30T11:44:22.987Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gsap-react",
+    "name": "gsap-react",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "GSAP oficial para React y Next.js: hook useGSAP, refs, gsap.context() y limpieza segura al desmontar.",
+    "security": "C",
+    "signalScore": 56,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "layout",
+      "rendering"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gsap-react/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "industrial-design",
+      "environmental-design",
+      "architecture-design"
+    ],
+    "qualityScore": 85,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:35.113Z",
+    "lastSeenAt": "2026-11-30T11:44:35.113Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/council-multi-model",
+    "name": "council-multi-model",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Critica externa multi-modelo opcional sobre borradores de decision del consejo tras consentimiento explicito.",
+    "security": "C",
+    "signalScore": 55,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "environment",
+      "architecture"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/council-multi-model/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "environmental-design",
+      "architecture-design",
+      "experience-design"
+    ],
+    "qualityScore": 85,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:19.857Z",
+    "lastSeenAt": "2026-11-30T11:44:19.857Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/deployment-patterns",
+    "name": "deployment-patterns",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Pipelines CI/CD, Dockerizacion, health checks, estrategias de rollback y checklist de produccion para apps web.",
+    "security": "C",
+    "signalScore": 55,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "ux",
+      "product",
+      "environment"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/deployment-patterns/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "experience-design",
+      "environmental-design",
+      "architecture-design"
+    ],
+    "qualityScore": 85,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:20.835Z",
+    "lastSeenAt": "2026-11-30T11:44:20.836Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/docker-patterns",
+    "name": "docker-patterns",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Patrones de Docker y Docker Compose para desarrollo local, seguridad de contenedores, redes, volumenes y multi-servicio.",
+    "security": "C",
+    "signalScore": 55,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "map",
+      "environment",
+      "ux",
+      "product"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/docker-patterns/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "architecture-design",
+      "experience-design",
+      "environmental-design"
+    ],
+    "qualityScore": 85,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:21.888Z",
+    "lastSeenAt": "2026-11-30T11:44:21.888Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-chaos-qa",
+    "name": "gemini-chaos-qa",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Tester QA destructivo (Chaos Monkey): busca casos limite, nulos, desbordamientos, race conditions e inyecciones.",
+    "security": "C",
+    "signalScore": 55,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "layout",
+      "visual",
+      "vector"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-chaos-qa/SKILL.md",
     "discovery": "github-radar",
     "domains": [
       "ui-design",
       "visual-communication",
       "operations-design",
-      "industrial-design"
+      "fashion-design"
     ],
-    "qualityScore": 81,
+    "qualityScore": 71,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:30.996Z",
-    "lastSeenAt": "2026-11-28T10:32:30.996Z"
+    "firstSeenAt": "2026-11-30T11:44:25.359Z",
+    "lastSeenAt": "2026-11-30T11:44:25.359Z"
   },
   {
-    "id": "dogokit/dogokit-akita/write-design-docs",
-    "name": "write-design-docs",
-    "source": "dogokit/dogokit-akita",
-    "summary": "Use when creating or revising a TDD, spike, plan or integration doc in docs/technical-design/, docs/spikes/, docs/plans/ or docs/integrations/, or when an implementation PR changes a feature that has a TDD.",
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-git-guardian",
+    "name": "gemini-git-guardian",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Guardian Git y Pre-Commit Hooks: bloquea commits con API keys expuestas, archivos .env o SQL DELETE sin WHERE.",
     "security": "C",
-    "signalScore": 58,
+    "signalScore": 55,
     "installs": 0,
-    "repoStars": 38,
+    "repoStars": 0,
     "tags": [
       "design",
-      "product",
       "ui",
-      "layout",
-      "diagram",
-      "map"
+      "cad",
+      "ux"
     ],
-    "installUrl": "https://github.com/dogokit/dogokit-akita",
-    "skillsUrl": "https://github.com/dogokit/dogokit-akita/blob/main/.claude/skills/write-design-docs/SKILL.md",
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-git-guardian/SKILL.md",
     "discovery": "github-radar",
     "domains": [
-      "experience-design",
       "ui-design",
-      "architecture-design",
+      "industrial-design",
+      "experience-design",
       "operations-design"
     ],
-    "qualityScore": 81,
+    "qualityScore": 85,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:26.416Z",
-    "lastSeenAt": "2026-11-28T10:32:26.416Z"
+    "firstSeenAt": "2026-11-30T11:44:27.026Z",
+    "lastSeenAt": "2026-11-30T11:44:27.026Z"
   },
   {
-    "id": "Michael-Obele/skill-dump/executive-loop",
-    "name": "executive-loop",
-    "source": "Michael-Obele/skill-dump",
-    "summary": "Use when a task needs judgment instead of step-by-step instruction: underspecified or ambiguous asks, multi-step agent work, long-horizon builds, \"figure it out\", \"do the needful\", \"just handle it\", or any moment where a model is about to guess, overthink, skip verification, spin without progress, or grill the user wit",
-    "security": "C",
-    "signalScore": 58,
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-lecture-transcriber",
+    "name": "gemini-lecture-transcriber",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Transcriptor y resumidor de clases, videos de YouTube y grabaciones a texto plano y esquemas de estudio en Drive.",
+    "security": "B",
+    "signalScore": 55,
     "installs": 0,
-    "repoStars": 1,
+    "repoStars": 0,
     "tags": [
       "design",
-      "research",
-      "environment"
+      "video",
+      "audio"
     ],
-    "installUrl": "https://github.com/Michael-Obele/skill-dump",
-    "skillsUrl": "https://github.com/Michael-Obele/skill-dump/blob/main/skills/executive-loop/SKILL.md",
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-lecture-transcriber/SKILL.md",
     "discovery": "github-radar",
     "domains": [
-      "experience-design",
-      "environmental-design",
-      "architecture-design",
-      "ui-design"
+      "ui-design",
+      "video-design",
+      "operations-design",
+      "digital-media-film"
     ],
-    "qualityScore": 88,
+    "qualityScore": 71,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:29.205Z",
-    "lastSeenAt": "2026-11-28T10:32:29.205Z"
+    "firstSeenAt": "2026-11-30T11:44:27.974Z",
+    "lastSeenAt": "2026-11-30T11:44:27.974Z"
   },
   {
-    "id": "jatinbansal1998/siyahi/release",
-    "name": "release",
-    "source": "jatinbansal1998/siyahi",
-    "summary": "Release Siyahi: prepare the version bump in a PR, merge it, start and verify the manual npm/GitHub publish of @siyahi/ui and @siyahi/tools, redeploy the catalogue at siyahi.jatinbansal.com by hand, and hand off to the consumers. Use when the user says \"merged\", \"deploy\", \"release\", \"ship\", \"publish\", or asks for a new ",
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-mcp-app",
+    "name": "gemini-mcp-app",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Construccion de servidores MCP con widgets UI interactivos en chat (ui://), Apps SDK y sandbox iframe.",
     "security": "C",
-    "signalScore": 58,
+    "signalScore": 55,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "architecture",
+      "design",
+      "spatial",
+      "map",
+      "ui"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-mcp-app/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "architecture-design",
+      "ui-design",
+      "environmental-design",
+      "experience-design"
+    ],
+    "qualityScore": 84,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:28.183Z",
+    "lastSeenAt": "2026-11-30T11:44:28.184Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-ui-guidelines",
+    "name": "gemini-ui-guidelines",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Auditoria frontend segun Web Interface Guidelines de Vercel: accesibilidad, estados de foco, tipografia y cero CLS.",
+    "security": "C",
+    "signalScore": 55,
     "installs": 0,
     "repoStars": 0,
     "tags": [
       "design",
       "ui",
       "layout",
+      "product",
+      "motion",
+      "cad"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-ui-guidelines/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "operations-design",
+      "industrial-design",
+      "experience-design"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:33.303Z",
+    "lastSeenAt": "2026-11-30T11:44:33.303Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/agent-security-hardening",
+    "name": "agent-security-hardening",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Bastionado de seguridad para runtimes de agentes IA, ejecucion de herramientas, sandboxing y gestion de credenciales.",
+    "security": "C",
+    "signalScore": 54,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "map",
       "environment"
     ],
-    "installUrl": "https://github.com/jatinbansal1998/siyahi",
-    "skillsUrl": "https://github.com/jatinbansal1998/siyahi/blob/main/.agents/skills/release/SKILL.md",
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/agent-security-hardening/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "architecture-design",
+      "environmental-design",
+      "experience-design"
+    ],
+    "qualityScore": 81,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:12.825Z",
+    "lastSeenAt": "2026-11-30T11:44:12.825Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/android-intent-security",
+    "name": "android-intent-security",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Audits, detects, and remediates Android Intent and component security",
+    "security": "C",
+    "signalScore": 54,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "operations",
+      "ux"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/android-intent-security/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "operations-design",
+      "experience-design",
+      "folk-art"
+    ],
+    "qualityScore": 81,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:14.580Z",
+    "lastSeenAt": "2026-11-30T11:44:14.580Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/api-design",
+    "name": "api-design",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Patrones de diseno REST API: nombres de recursos, codigos HTTP, paginacion, filtrado, versionado y rate limiting.",
+    "security": "C",
+    "signalScore": 54,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "ux",
+      "product"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/api-design/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "experience-design",
+      "operations-design",
+      "industrial-design"
+    ],
+    "qualityScore": 81,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:15.538Z",
+    "lastSeenAt": "2026-11-30T11:44:15.538Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/architecture-decision-records",
+    "name": "architecture-decision-records",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Registro de decisiones arquitectonicas (ADR) numeradas en docs/adr/ con contexto, trade-offs y consecuencias.",
+    "security": "C",
+    "signalScore": 54,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "architecture"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/architecture-decision-records/SKILL.md",
     "discovery": "github-radar",
     "domains": [
       "ui-design",
       "environmental-design",
       "architecture-design",
-      "visual-communication"
+      "industrial-design"
     ],
-    "qualityScore": 85,
+    "qualityScore": 81,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:30.462Z",
-    "lastSeenAt": "2026-11-28T10:32:30.462Z"
+    "firstSeenAt": "2026-11-30T11:44:15.766Z",
+    "lastSeenAt": "2026-11-30T11:44:15.766Z"
   },
   {
-    "id": "opendle/opendle-ui/selfreview",
-    "name": "selfreview",
-    "source": "opendle/opendle-ui",
-    "summary": "Review shared UI, design-token, tooling, and instruction changes with a skeptical pass before commit or push.",
+    "id": "Luaz2021/Nova-Agent-Core-Demo/autonomous-loops",
+    "name": "autonomous-loops",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Arquitecturas para bucles autonomos de agentes: pipelines secuenciales y sistemas multi-agente guiados por pruebas.",
+    "security": "C",
+    "signalScore": 54,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "environment",
+      "architecture"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/autonomous-loops/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "environmental-design",
+      "architecture-design",
+      "experience-design"
+    ],
+    "qualityScore": 81,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:16.015Z",
+    "lastSeenAt": "2026-11-30T11:44:16.015Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/backend-patterns",
+    "name": "backend-patterns",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Patrones de arquitectura backend, diseno de APIs, acceso a datos y optimizacion para Node.js, Express y Next.js.",
+    "security": "C",
+    "signalScore": 54,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "ux",
+      "prototype",
+      "architecture",
+      "map"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/backend-patterns/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "experience-design",
+      "architecture-design",
+      "folk-art"
+    ],
+    "qualityScore": 81,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:16.240Z",
+    "lastSeenAt": "2026-11-30T11:44:16.240Z"
+  },
+  {
+    "id": "newkit/OCW/run-ocw",
+    "name": "run-ocw",
+    "source": "newkit/OCW",
+    "summary": "Build, run, start, test, screenshot or drive the Open Cycling World apps (ocw-desktop Bevy client, ocw-server headless game server) headlessly on Linux via Xvfb (X11) or headless weston (Wayland) and console commands.",
+    "security": "C",
+    "signalScore": 53,
+    "installs": 0,
+    "repoStars": 1,
+    "tags": [
+      "visual",
+      "video",
+      "audio",
+      "rendering",
+      "map"
+    ],
+    "installUrl": "https://github.com/newkit/OCW",
+    "skillsUrl": "https://github.com/newkit/OCW/blob/main/.claude/skills/run-ocw/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "operations-design",
+      "video-design",
+      "architecture-design",
+      "arts-crafts"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:05.735Z",
+    "lastSeenAt": "2026-11-30T11:44:05.735Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/agent-introspection-debugging",
+    "name": "agent-introspection-debugging",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Workflow de auto-depuracion reproducible para fallos de agentes IA: captura, diagnostico y recuperacion aislada.",
+    "security": "C",
+    "signalScore": 53,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "environment"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/agent-introspection-debugging/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "environmental-design",
+      "architecture-design",
+      "experience-design"
+    ],
+    "qualityScore": 75,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:12.604Z",
+    "lastSeenAt": "2026-11-30T11:44:12.604Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/agentic-engineering",
+    "name": "agentic-engineering",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Ingenieria agentica con ejecucion eval-first, descomposicion de tareas y enrutamiento de modelos por costo.",
+    "security": "C",
+    "signalScore": 53,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "architecture"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/agentic-engineering/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "environmental-design",
+      "architecture-design",
+      "experience-design"
+    ],
+    "qualityScore": 81,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:13.099Z",
+    "lastSeenAt": "2026-11-30T11:44:13.099Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/ai-deploy-advisor",
+    "name": "ai-deploy-advisor",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Auditor y generador de despliegue a 0 EUR (Vercel, Cloudflare, Render, Fly.io, Supabase, Docker, GitHub Actions).",
+    "security": "C",
+    "signalScore": 53,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "ux"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/ai-deploy-advisor/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "experience-design",
+      "operations-design",
+      "video-design"
+    ],
+    "qualityScore": 75,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:13.299Z",
+    "lastSeenAt": "2026-11-30T11:44:13.299Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/canvas-video-engine",
+    "name": "canvas-video-engine",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Arquitectura de 5 Capas de Video Programatico Zero-NPM: Motor 1 (Canvas 2.5D + WebCodecs Mp4Mux + WSOLA + edge-tts Base64), Motor 2 (Python NumPy Shaders + Audio Synth BPM + FFmpeg Pipe), Juez Visual Hoja de Contacto con blaifa/InternVL3_5:8b, Ensamblaje Whisper/MoviePy/FFmpeg y Puente FCPXML/DaVinci.",
+    "security": "C",
+    "signalScore": 53,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "visual",
+      "video",
+      "motion",
+      "audio",
+      "ui"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/canvas-video-engine/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "operations-design",
+      "video-design",
+      "ui-design",
+      "digital-media-film"
+    ],
+    "qualityScore": 71,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:18.517Z",
+    "lastSeenAt": "2026-11-30T11:44:18.517Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/flutter-dart-core",
+    "name": "flutter-dart-core",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Estandar Flutter & Dart 2026: Dart 3 (Records/Pattern Matching), Flutter 3.2x+, Impeller Engine, Riverpod/BLoC y Clean Architecture.",
+    "security": "C",
+    "signalScore": 53,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "architecture",
+      "map"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/flutter-dart-core/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "architecture-design",
+      "environmental-design",
+      "industrial-design"
+    ],
+    "qualityScore": 73,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:23.618Z",
+    "lastSeenAt": "2026-11-30T11:44:23.618Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-security-bastion",
+    "name": "gemini-security-bastion",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Auditor White-Hat de repositorios propios: escaneo de secretos, CORS, puertos, bypass de auth y cabeceras Helmet/CSP.",
+    "security": "C",
+    "signalScore": 53,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "cad",
+      "ux"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-security-bastion/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "industrial-design",
+      "experience-design",
+      "folk-art"
+    ],
+    "qualityScore": 73,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:30.545Z",
+    "lastSeenAt": "2026-11-30T11:44:30.545Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-stride-security",
+    "name": "gemini-stride-security",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Modelado de amenazas STRIDE, control de acceso RBAC, sanitizacion criptografica y defensa en profundidad.",
+    "security": "C",
+    "signalScore": 53,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "cad",
+      "ux"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-stride-security/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "industrial-design",
+      "experience-design",
+      "operations-design"
+    ],
+    "qualityScore": 73,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:31.174Z",
+    "lastSeenAt": "2026-11-30T11:44:31.174Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-system-architect",
+    "name": "gemini-system-architect",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Arquitectura modular y multirepo (DDD, C4 Model, Seam Mapping, Bounded Contexts y control de radio de impacto).",
+    "security": "C",
+    "signalScore": 53,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "architecture",
+      "map"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-system-architect/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "architecture-design",
+      "environmental-design",
+      "industrial-design"
+    ],
+    "qualityScore": 73,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:31.734Z",
+    "lastSeenAt": "2026-11-30T11:44:31.734Z"
+  },
+  {
+    "id": "f0rgent/claude-skills-catalog/frame-critic",
+    "name": "frame-critic",
+    "source": "f0rgent/claude-skills-catalog",
+    "summary": "Watch a rendered video like a director before you ship it. Builds a contact sheet, scores every sampled frame out of 10 and boxes the bugs (cropped text, overlapping captions, covered subjects). Use after rendering any AI-made video, cartoon, or motion graphic.",
+    "security": "C",
+    "signalScore": 52,
+    "installs": 0,
+    "repoStars": 1,
+    "tags": [
+      "design",
+      "video",
+      "motion",
+      "art"
+    ],
+    "installUrl": "https://github.com/f0rgent/claude-skills-catalog",
+    "skillsUrl": "https://github.com/f0rgent/claude-skills-catalog/blob/main/skills/frame-critic/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "operations-design",
+      "video-design",
+      "folk-art",
+      "industrial-design"
+    ],
+    "qualityScore": 81,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:06.354Z",
+    "lastSeenAt": "2026-11-30T11:44:06.354Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/design-qa",
+    "name": "design-qa",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Gates de control de calidad de diseno: lint de tokens, axe a11y, contraste y regresion visual en variantes/temas.",
     "security": "C",
     "signalScore": 52,
     "installs": 0,
     "repoStars": 0,
     "tags": [
       "design",
-      "ui"
+      "ui",
+      "visual",
+      "motion",
+      "color"
     ],
-    "installUrl": "https://github.com/opendle/opendle-ui",
-    "skillsUrl": "https://github.com/opendle/opendle-ui/blob/main/.claude/skills/selfreview/SKILL.md",
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/design-qa/SKILL.md",
     "discovery": "github-radar",
     "domains": [
       "ui-design",
       "operations-design",
-      "video-design",
+      "fashion-design",
+      "experience-design"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:21.524Z",
+    "lastSeenAt": "2026-11-30T11:44:21.524Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/fintech-web3-business",
+    "name": "fintech-web3-business",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Modelos de negocio, tokenizacion de activos reales (RWA), tokenomics sostenibles, compliance europeo MiCA y evaluacion de viabilidad financiera institucional segun frameworks McKinsey y BCG.",
+    "security": "C",
+    "signalScore": 52,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "digital",
+      "media",
+      "cad"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/fintech-web3-business/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "digital-media-film",
+      "industrial-design",
+      "experience-design"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:23.211Z",
+    "lastSeenAt": "2026-11-30T11:44:23.211Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-humanizer-prose",
+    "name": "gemini-humanizer-prose",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Editor y humanizador de prosa v2.0 (perfiles academico/tecnico/general): elimina huellas de IA sin staccato artificial, aplica Fact-Lock, respeta voz real en espanol panhispanico y valida en local con humanize_check.py.",
+    "security": "C",
+    "signalScore": 52,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "cad",
+      "ux"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-humanizer-prose/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "industrial-design",
+      "experience-design",
+      "operations-design"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:27.202Z",
+    "lastSeenAt": "2026-11-30T11:44:27.202Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-multiagent-router",
+    "name": "gemini-multiagent-router",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Router del ecosistema multi-agente hacia tech-lead, academic-tutor, tech-researcher, doc-writer o system-operator.",
+    "security": "C",
+    "signalScore": 52,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "ux",
+      "research",
+      "cad"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-multiagent-router/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "experience-design",
+      "industrial-design",
+      "operations-design"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:28.987Z",
+    "lastSeenAt": "2026-11-30T11:44:28.987Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-omniroute-manager",
+    "name": "gemini-omniroute-manager",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Optimizacion de cuotas y pools de tokens para maratones de codigo priorizando eficiencia de modelos.",
+    "security": "C",
+    "signalScore": 52,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "cad",
+      "ux"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-omniroute-manager/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "industrial-design",
+      "experience-design",
+      "operations-design"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:29.161Z",
+    "lastSeenAt": "2026-11-30T11:44:29.161Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-prompt-distiller",
+    "name": "gemini-prompt-distiller",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Destilador de contexto y optimizador de tokens: carga progresiva de documentacion y cero respuestas infladas.",
+    "security": "C",
+    "signalScore": 52,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "cad",
+      "ux"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-prompt-distiller/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "industrial-design",
+      "experience-design",
+      "operations-design"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:29.728Z",
+    "lastSeenAt": "2026-11-30T11:44:29.728Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-runbook-napkin",
+    "name": "gemini-runbook-napkin",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Servilleta activa de errores pasados y su accion correctiva (Do instead) para no tropezar dos veces.",
+    "security": "C",
+    "signalScore": 52,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "interior"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-runbook-napkin/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "environmental-design",
+      "architecture-design",
       "industrial-design"
     ],
     "qualityScore": 67,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-11-28T10:32:31.371Z",
-    "lastSeenAt": "2026-11-28T10:32:31.371Z"
+    "firstSeenAt": "2026-11-30T11:44:30.112Z",
+    "lastSeenAt": "2026-11-30T11:44:30.112Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-skill-architect",
+    "name": "gemini-skill-architect",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Diseña y empaqueta nuevas skills con frontmatter YAML estandar y progressive disclosure previa confirmacion.",
+    "security": "C",
+    "signalScore": 52,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ui",
+      "cad",
+      "ux"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-skill-architect/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "industrial-design",
+      "experience-design",
+      "operations-design"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:30.727Z",
+    "lastSeenAt": "2026-11-30T11:44:30.727Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-military-cybersec",
+    "name": "gemini-military-cybersec",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Ciberseguridad defensiva y ofensiva etica (OWASP Top 10, PCI-DSS, ISO 27001, AES-256-GCM, bastionado de servidores).",
+    "security": "C",
+    "signalScore": 51,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "3d",
+      "cad"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-military-cybersec/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "industrial-design",
+      "environmental-design",
+      "experience-design"
+    ],
+    "qualityScore": 73,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:28.642Z",
+    "lastSeenAt": "2026-11-30T11:44:28.643Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-owasp-sentinel",
+    "name": "gemini-owasp-sentinel",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Ejecuta un análisis de seguridad defensivo, validación de entradas y mitigación de vulnerabilidades OWASP Top 10 al auditar o escrib",
+    "security": "C",
+    "signalScore": 51,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ux"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-owasp-sentinel/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "experience-design",
+      "operations-design",
+      "video-design"
+    ],
+    "qualityScore": 73,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:29.335Z",
+    "lastSeenAt": "2026-11-30T11:44:29.335Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-reverse-engineering",
+    "name": "gemini-reverse-engineering",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Ingenieria inversa de binarios, APKs, scripts JS ofuscados y protocolos de red (Ghidra, Radare2, Frida).",
+    "security": "C",
+    "signalScore": 51,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "cad",
+      "ux"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-reverse-engineering/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "industrial-design",
+      "experience-design",
+      "operations-design"
+    ],
+    "qualityScore": 73,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:29.933Z",
+    "lastSeenAt": "2026-11-30T11:44:29.933Z"
+  },
+  {
+    "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-concise-voice",
+    "name": "gemini-concise-voice",
+    "source": "Luaz2021/Nova-Agent-Core-Demo",
+    "summary": "Modo ultra-conciso al grano: elimina relleno conversacional preservando codigo, rutas y comandos al 100%.",
+    "security": "C",
+    "signalScore": 50,
+    "installs": 0,
+    "repoStars": 0,
+    "tags": [
+      "design",
+      "ux"
+    ],
+    "installUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo",
+    "skillsUrl": "https://github.com/Luaz2021/Nova-Agent-Core-Demo/blob/main/almacen/skills/gemini-concise-voice/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "ui-design",
+      "experience-design",
+      "operations-design",
+      "video-design"
+    ],
+    "qualityScore": 67,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-11-30T11:44:25.979Z",
+    "lastSeenAt": "2026-11-30T11:44:25.979Z"
   }
 ]

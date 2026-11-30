@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-28T10:35:59.918Z",
+  "generatedAt": "2026-11-30T11:49:07.519Z",
   "evalVersion": 2,
   "specificityPolicyVersion": 5,
   "rankingVersion": "2.1",
   "cases": 54,
-  "passed": 46,
-  "passRate": 0.852,
+  "passed": 47,
+  "passRate": 0.87,
   "contract": {
     "cases": 10,
     "passed": 10,
@@ -13,20 +13,20 @@
   },
   "coverage": {
     "cases": 44,
-    "passed": 36,
-    "passRate": 0.818
+    "passed": 37,
+    "passRate": 0.841
   },
   "unsafeTop3": 0,
   "lowEvidenceTop3": 0,
   "candidateEvidenceFailures": 0,
-  "specificityFailures": 7,
-  "capabilityGapCases": 37,
-  "averageRecommendationCount": 1.72,
-  "averageRelevantTop3": 1.72,
-  "averageTop1Score": 72,
+  "specificityFailures": 6,
+  "capabilityGapCases": 34,
+  "averageRecommendationCount": 1.85,
+  "averageRelevantTop3": 1.85,
+  "averageTop1Score": 72.3,
   "expectedHitsTotal": 31,
-  "signalHitsTotal": 124,
-  "anchorSignalHitsTotal": 27,
+  "signalHitsTotal": 126,
+  "anchorSignalHitsTotal": 28,
   "byDomain": {
     "AI Agents": {
       "cases": 6,
@@ -34,9 +34,9 @@
       "lowEvidenceTop3": 0,
       "candidateEvidenceFailures": 0,
       "specificityFailures": 0,
-      "capabilityGapCases": 5,
+      "capabilityGapCases": 4,
       "passRate": 1,
-      "averageRecommendationCount": 1.83
+      "averageRecommendationCount": 2
     },
     "Frontend": {
       "cases": 8,
@@ -46,7 +46,7 @@
       "specificityFailures": 0,
       "capabilityGapCases": 7,
       "passRate": 1,
-      "averageRecommendationCount": 1.25
+      "averageRecommendationCount": 1.5
     },
     "Design & Media": {
       "cases": 5,
@@ -74,9 +74,9 @@
       "lowEvidenceTop3": 0,
       "candidateEvidenceFailures": 0,
       "specificityFailures": 1,
-      "capabilityGapCases": 5,
+      "capabilityGapCases": 4,
       "passRate": 0.8,
-      "averageRecommendationCount": 1.2
+      "averageRecommendationCount": 1.6
     },
     "Testing & Quality": {
       "cases": 5,
@@ -94,9 +94,9 @@
       "lowEvidenceTop3": 0,
       "candidateEvidenceFailures": 0,
       "specificityFailures": 1,
-      "capabilityGapCases": 3,
+      "capabilityGapCases": 2,
       "passRate": 0.75,
-      "averageRecommendationCount": 1.5
+      "averageRecommendationCount": 1.75
     },
     "Security": {
       "cases": 4,
@@ -106,16 +106,16 @@
       "specificityFailures": 2,
       "capabilityGapCases": 4,
       "passRate": 0.5,
-      "averageRecommendationCount": 0.75
+      "averageRecommendationCount": 1
     },
     "Mobile": {
       "cases": 4,
-      "passed": 1,
+      "passed": 2,
       "lowEvidenceTop3": 0,
       "candidateEvidenceFailures": 0,
-      "specificityFailures": 3,
+      "specificityFailures": 2,
       "capabilityGapCases": 1,
-      "passRate": 0.25,
+      "passRate": 0.5,
       "averageRecommendationCount": 2.25
     },
     "Automation & Integrations": {
@@ -325,9 +325,10 @@
       "tier": "contract",
       "pass": true,
       "top3": [
-        "shadcn"
+        "shadcn",
+        "Syncrobotic/SyncAI-Lib-DesignSystem/skill"
       ],
-      "recommendation_count": 1,
+      "recommendation_count": 2,
       "capability_gap": true,
       "top1_score": 89,
       "expected_hits": 1,
@@ -336,7 +337,7 @@
       "anchor_candidate_count": 0,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 1,
+      "relevant_top3": 2,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -356,13 +357,31 @@
             "accessible",
             "dashboard"
           ]
+        },
+        {
+          "id": "Syncrobotic/SyncAI-Lib-DesignSystem/skill",
+          "score": 75,
+          "coverage": 0.71,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 0,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "shadcn",
+            "design-system",
+            "dashboard"
+          ]
         }
       ],
       "signals": [
         "shadcn",
         "design-system",
         "accessible",
-        "dashboard"
+        "dashboard",
+        "syncrobotic-syncai-lib-designsystem-skill",
+        "syncrobotic-ui"
       ]
     },
     {
@@ -700,7 +719,7 @@
       "top3": [
         "langgenius/dify/frontend-testing-c86f15",
         "langgenius/dify/e2e-cucumber-playwright-1de203",
-        "ModelEngine-Group/nexent/skills-2f5105"
+        "Luaz2021/Nova-Agent-Core-Demo/gemini-playwright-tester"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -750,9 +769,9 @@
           ]
         },
         {
-          "id": "ModelEngine-Group/nexent/skills-2f5105",
-          "score": 62,
-          "coverage": 0.48,
+          "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-playwright-tester",
+          "score": 74,
+          "coverage": 0.72,
           "expected": false,
           "relevant": true,
           "candidate_evidence_pass": true,
@@ -761,7 +780,9 @@
           "identity_anchor_hits": 0,
           "signals": [
             "end-to-end",
-            "playwright"
+            "playwright",
+            "tests",
+            "web"
           ]
         }
       ],
@@ -775,8 +796,8 @@
         "browser",
         "langgenius-dify-e2e-cucumber-playwright-1de203",
         "e2e-cucumber-playwright",
-        "modelengine-group-nexent-skills-2f5105",
-        "nexent-daily-test"
+        "luaz2021-nova-agent-core-demo-gemini-playwright-tester",
+        "gemini-playwright-tester"
       ]
     },
     {
@@ -818,7 +839,7 @@
         },
         {
           "id": "redis/agent-skills/redis-semantic-cache-9c2b67",
-          "score": 31,
+          "score": 30,
           "coverage": 0.2,
           "expected": false,
           "relevant": true,
@@ -846,24 +867,25 @@
       "pass": true,
       "top3": [
         "cheaper-inference/OmniRoute/cli-mcp-d93c28",
+        "Luaz2021/Nova-Agent-Core-Demo/gemini-mcp-app",
         "garrytan/gbrain/mcp-access-bfadc8"
       ],
-      "recommendation_count": 2,
-      "capability_gap": true,
-      "top1_score": 57,
+      "recommendation_count": 3,
+      "capability_gap": false,
+      "top1_score": 56,
       "expected_hits": 0,
       "signal_hits": 3,
       "anchor_signal_hits": 1,
-      "anchor_candidate_count": 2,
+      "anchor_candidate_count": 3,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 2,
+      "relevant_top3": 3,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
         {
           "id": "cheaper-inference/OmniRoute/cli-mcp-d93c28",
-          "score": 57,
+          "score": 56,
           "coverage": 0.39,
           "expected": false,
           "relevant": true,
@@ -875,6 +897,21 @@
             "mcp",
             "agent",
             "tools"
+          ]
+        },
+        {
+          "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-mcp-app",
+          "score": 42,
+          "coverage": 0.26,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 1,
+          "identity_anchor_hits": 1,
+          "signals": [
+            "mcp",
+            "agent"
           ]
         },
         {
@@ -899,6 +936,8 @@
         "tools",
         "cheaper-inference-omniroute-cli-mcp-d93c28",
         "cli-mcp",
+        "luaz2021-nova-agent-core-demo-gemini-mcp-app",
+        "gemini-mcp-app",
         "garrytan-gbrain-mcp-access-bfadc8",
         "mcp-access"
       ]
@@ -1021,9 +1060,10 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "web-perf"
+        "web-perf",
+        "Luaz2021/Nova-Agent-Core-Demo/gemini-webperf"
       ],
-      "recommendation_count": 1,
+      "recommendation_count": 2,
       "capability_gap": true,
       "top1_score": 97,
       "expected_hits": 1,
@@ -1032,7 +1072,7 @@
       "anchor_candidate_count": 0,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 1,
+      "relevant_top3": 2,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -1056,6 +1096,24 @@
             "vitals",
             "performance"
           ]
+        },
+        {
+          "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-webperf",
+          "score": 72,
+          "coverage": 0.6,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 0,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "lcp",
+            "cls",
+            "core",
+            "web",
+            "vitals"
+          ]
         }
       ],
       "signals": [
@@ -1068,7 +1126,9 @@
         "vitals",
         "performance",
         "web-perf",
-        "web-performance"
+        "web-performance",
+        "luaz2021-nova-agent-core-demo-gemini-webperf",
+        "gemini-webperf"
       ]
     },
     {
@@ -1309,18 +1369,19 @@
       "pass": true,
       "top3": [
         "antfu/skills/nitro-4dd2bd",
+        "Luaz2021/Nova-Agent-Core-Demo/backend-patterns",
         "antfu/skills/pnpm-6f233e"
       ],
-      "recommendation_count": 2,
-      "capability_gap": true,
+      "recommendation_count": 3,
+      "capability_gap": false,
       "top1_score": 80,
       "expected_hits": 0,
       "signal_hits": 3,
       "anchor_signal_hits": 1,
-      "anchor_candidate_count": 2,
+      "anchor_candidate_count": 3,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 2,
+      "relevant_top3": 3,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -1339,6 +1400,22 @@
             "server",
             "api",
             "backend"
+          ]
+        },
+        {
+          "id": "Luaz2021/Nova-Agent-Core-Demo/backend-patterns",
+          "score": 65,
+          "coverage": 0.62,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 1,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "node",
+            "backend",
+            "architecture"
           ]
         },
         {
@@ -1365,6 +1442,9 @@
         "backend",
         "antfu-skills-nitro-4dd2bd",
         "nitro",
+        "architecture",
+        "luaz2021-nova-agent-core-demo-backend-patterns",
+        "backend-patterns",
         "antfu-skills-pnpm-6f233e",
         "pnpm"
       ]
@@ -1757,7 +1837,7 @@
       "top3": [
         "react-best-practices",
         "flutter/agent-plugins/code-review-e26d76",
-        "garrytan/gstack/gstack-plan"
+        "cheaper-inference/OmniRoute/validate-release-green-adb7bb"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -1807,9 +1887,9 @@
           ]
         },
         {
-          "id": "garrytan/gstack/gstack-plan",
-          "score": 61,
-          "coverage": 0.53,
+          "id": "cheaper-inference/OmniRoute/validate-release-green-adb7bb",
+          "score": 59,
+          "coverage": 0.39,
           "expected": false,
           "relevant": true,
           "candidate_evidence_pass": true,
@@ -1817,7 +1897,6 @@
           "anchor_hits": 0,
           "identity_anchor_hits": 0,
           "signals": [
-            "perform",
             "code",
             "review",
             "quality"
@@ -1833,8 +1912,8 @@
         "quality",
         "flutter-agent-plugins-code-review-e26d76",
         "code-review",
-        "garrytan-gstack-gstack-plan",
-        "gstack-plan"
+        "cheaper-inference-omniroute-validate-release-green-adb7bb",
+        "validate-release-green"
       ]
     },
     {
@@ -1941,9 +2020,10 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "deployments-cicd"
+        "deployments-cicd",
+        "Luaz2021/Nova-Agent-Core-Demo/deployment-patterns"
       ],
-      "recommendation_count": 1,
+      "recommendation_count": 2,
       "capability_gap": true,
       "top1_score": 81,
       "expected_hits": 1,
@@ -1952,7 +2032,7 @@
       "anchor_candidate_count": 0,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 1,
+      "relevant_top3": 2,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -1973,6 +2053,22 @@
             "rollback",
             "workflows"
           ]
+        },
+        {
+          "id": "Luaz2021/Nova-Agent-Core-Demo/deployment-patterns",
+          "score": 55,
+          "coverage": 0.46,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 0,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "deployment",
+            "ci",
+            "rollback"
+          ]
         }
       ],
       "signals": [
@@ -1982,7 +2078,9 @@
         "rollback",
         "workflows",
         "deployments-cicd",
-        "deployments-ci-cd"
+        "deployments-ci-cd",
+        "luaz2021-nova-agent-core-demo-deployment-patterns",
+        "deployment-patterns"
       ]
     },
     {
@@ -1991,22 +2089,39 @@
       "tier": "coverage",
       "pass": false,
       "top3": [
+        "Luaz2021/Nova-Agent-Core-Demo/ai-deploy-advisor",
         "garrytan/gbrain/postgres-adopt-833102",
-        "droidrun/mobilerun/mobilerun-0e95f5"
+        "Luaz2021/Nova-Agent-Core-Demo/deployment-patterns"
       ],
-      "recommendation_count": 2,
-      "capability_gap": true,
-      "top1_score": 42,
+      "recommendation_count": 3,
+      "capability_gap": false,
+      "top1_score": 51,
       "expected_hits": 0,
-      "signal_hits": 1,
+      "signal_hits": 2,
       "anchor_signal_hits": 1,
-      "anchor_candidate_count": 2,
+      "anchor_candidate_count": 3,
       "candidate_evidence_failures": 0,
       "specificity_pass": false,
-      "relevant_top3": 2,
+      "relevant_top3": 3,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
+        {
+          "id": "Luaz2021/Nova-Agent-Core-Demo/ai-deploy-advisor",
+          "score": 51,
+          "coverage": 0.45,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 1,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "deploy",
+            "docker",
+            "cloud"
+          ]
+        },
         {
           "id": "garrytan/gbrain/postgres-adopt-833102",
           "score": 42,
@@ -2023,27 +2138,31 @@
           ]
         },
         {
-          "id": "droidrun/mobilerun/mobilerun-0e95f5",
-          "score": 28,
-          "coverage": 0.15,
+          "id": "Luaz2021/Nova-Agent-Core-Demo/deployment-patterns",
+          "score": 40,
+          "coverage": 0.3,
           "expected": false,
           "relevant": true,
           "candidate_evidence_pass": true,
-          "required_hits": 1,
+          "required_hits": 2,
           "anchor_hits": 1,
           "identity_anchor_hits": 0,
           "signals": [
+            "deploy",
             "docker"
           ]
         }
       ],
       "signals": [
+        "deploy",
         "docker",
         "cloud",
+        "luaz2021-nova-agent-core-demo-ai-deploy-advisor",
+        "ai-deploy-advisor",
         "garrytan-gbrain-postgres-adopt-833102",
         "postgres-adopt",
-        "droidrun-mobilerun-mobilerun-0e95f5",
-        "mobilerun-docs"
+        "luaz2021-nova-agent-core-demo-deployment-patterns",
+        "deployment-patterns"
       ]
     },
     {
@@ -2266,21 +2385,37 @@
       "tier": "coverage",
       "pass": false,
       "top3": [
+        "Luaz2021/Nova-Agent-Core-Demo/android-permissions-security",
         "garrytan/gbrain/mcp-access-bfadc8"
       ],
-      "recommendation_count": 1,
+      "recommendation_count": 2,
       "capability_gap": true,
-      "top1_score": 34,
+      "top1_score": 47,
       "expected_hits": 0,
       "signal_hits": 1,
       "anchor_signal_hits": 1,
-      "anchor_candidate_count": 1,
+      "anchor_candidate_count": 2,
       "candidate_evidence_failures": 0,
       "specificity_pass": false,
-      "relevant_top3": 1,
+      "relevant_top3": 2,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
+        {
+          "id": "Luaz2021/Nova-Agent-Core-Demo/android-permissions-security",
+          "score": 47,
+          "coverage": 0.39,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 1,
+          "anchor_hits": 1,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "audit",
+            "permissions"
+          ]
+        },
         {
           "id": "garrytan/gbrain/mcp-access-bfadc8",
           "score": 34,
@@ -2297,7 +2432,10 @@
         }
       ],
       "signals": [
+        "audit",
         "permissions",
+        "luaz2021-nova-agent-core-demo-android-permissions-security",
+        "android-permissions-security",
         "garrytan-gbrain-mcp-access-bfadc8",
         "mcp-access"
       ]
@@ -2407,21 +2545,21 @@
       "id": "android-kotlin",
       "domain": "Mobile",
       "tier": "coverage",
-      "pass": false,
+      "pass": true,
       "top3": [
         "callstackincubator/agent-skills/agent-device-f62531",
-        "callstackincubator/agent-skills/assess-react-native-migration-43ffb6",
-        "milind-soni/OpenMausBot/phone-harness-a191aa"
+        "Luaz2021/Nova-Agent-Core-Demo/android-compose",
+        "callstackincubator/agent-skills/assess-react-native-migration-43ffb6"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
       "top1_score": 42,
       "expected_hits": 0,
-      "signal_hits": 2,
-      "anchor_signal_hits": 1,
+      "signal_hits": 3,
+      "anchor_signal_hits": 2,
       "anchor_candidate_count": 3,
       "candidate_evidence_failures": 0,
-      "specificity_pass": false,
+      "specificity_pass": true,
       "relevant_top3": 3,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
@@ -2442,22 +2580,22 @@
           ]
         },
         {
-          "id": "callstackincubator/agent-skills/assess-react-native-migration-43ffb6",
-          "score": 38,
+          "id": "Luaz2021/Nova-Agent-Core-Demo/android-compose",
+          "score": 40,
           "coverage": 0.23,
           "expected": false,
           "relevant": true,
           "candidate_evidence_pass": true,
           "required_hits": 2,
-          "anchor_hits": 1,
+          "anchor_hits": 2,
           "identity_anchor_hits": 0,
           "signals": [
             "android",
-            "mobile"
+            "kotlin"
           ]
         },
         {
-          "id": "milind-soni/OpenMausBot/phone-harness-a191aa",
+          "id": "callstackincubator/agent-skills/assess-react-native-migration-43ffb6",
           "score": 38,
           "coverage": 0.23,
           "expected": false,
@@ -2477,10 +2615,11 @@
         "mobile",
         "callstackincubator-agent-skills-agent-device-f62531",
         "agent-device",
+        "kotlin",
+        "luaz2021-nova-agent-core-demo-android-compose",
+        "android-compose",
         "callstackincubator-agent-skills-assess-react-native-migration-43ffb6",
-        "assess-react-native-migration",
-        "milind-soni-openmausbot-phone-harness-a191aa",
-        "phone-harness"
+        "assess-react-native-migration"
       ]
     },
     {
@@ -2709,7 +2848,7 @@
       ],
       "recommendation_count": 3,
       "capability_gap": false,
-      "top1_score": 59,
+      "top1_score": 58,
       "expected_hits": 0,
       "signal_hits": 3,
       "anchor_signal_hits": 2,
@@ -2722,7 +2861,7 @@
       "candidates": [
         {
           "id": "googleworkspace/cli/gws-calendar-03339c",
-          "score": 59,
+          "score": 58,
           "coverage": 0.42,
           "expected": false,
           "relevant": true,
@@ -2752,7 +2891,7 @@
         },
         {
           "id": "googleworkspace/cli/gws-calendar-agenda-c125ff",
-          "score": 59,
+          "score": 58,
           "coverage": 0.42,
           "expected": false,
           "relevant": true,
@@ -2989,7 +3128,7 @@
       "top3": [
         "figma",
         "figma/mcp-server-guide/figma-design-to-code",
-        "figma/mcp-server-guide/figma-generate-design"
+        "Luaz2021/Nova-Agent-Core-Demo/figma-nova-bridge"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -3039,8 +3178,8 @@
           ]
         },
         {
-          "id": "figma/mcp-server-guide/figma-generate-design",
-          "score": 64,
+          "id": "Luaz2021/Nova-Agent-Core-Demo/figma-nova-bridge",
+          "score": 61,
           "coverage": 0.46,
           "expected": false,
           "relevant": true,
@@ -3063,8 +3202,8 @@
         "it",
         "figma-mcp-server-guide-figma-design-to-code",
         "figma-design-to-code",
-        "figma-mcp-server-guide-figma-generate-design",
-        "figma-generate-design"
+        "luaz2021-nova-agent-core-demo-figma-nova-bridge",
+        "figma-nova-bridge"
       ]
     },
     {
@@ -3075,7 +3214,7 @@
       "top3": [
         "borghei/claude-skills/product-designer",
         "curiositech/some_claude_skills/ux-friction-analyzer",
-        "koraybaysoy/app-teardown-research/teardown-frameworks"
+        "opencrabs/opencrabs/rebuild"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -3123,7 +3262,7 @@
           ]
         },
         {
-          "id": "koraybaysoy/app-teardown-research/teardown-frameworks",
+          "id": "opencrabs/opencrabs/rebuild",
           "score": 77,
           "coverage": 0.67,
           "expected": false,
@@ -3146,8 +3285,8 @@
         "product-designer",
         "curiositech-some-claude-skills-ux-friction-analyzer",
         "ux-friction-analyzer",
-        "koraybaysoy-app-teardown-research-teardown-frameworks",
-        "teardown-frameworks"
+        "opencrabs-opencrabs-rebuild",
+        "rebuild"
       ]
     },
     {
@@ -3323,13 +3462,13 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "koraybaysoy/app-teardown-research/teardown-frameworks",
-        "nightly-labs/openbot/agent-designer",
-        "msewell/agent-stuff/writing-checklist-communications"
+        "Luaz2021/Nova-Agent-Core-Demo/frontend-slides",
+        "Luaz2021/Nova-Agent-Core-Demo/gemini-brave-sentinel",
+        "Luaz2021/Nova-Agent-Core-Demo/gemini-ui-guidelines"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
-      "top1_score": 95,
+      "top1_score": 92,
       "expected_hits": 0,
       "signal_hits": 3,
       "anchor_signal_hits": 0,
@@ -3341,8 +3480,8 @@
       "unsafe_top3": 0,
       "candidates": [
         {
-          "id": "koraybaysoy/app-teardown-research/teardown-frameworks",
-          "score": 95,
+          "id": "Luaz2021/Nova-Agent-Core-Demo/frontend-slides",
+          "score": 92,
           "coverage": 1,
           "expected": false,
           "relevant": true,
@@ -3359,35 +3498,39 @@
           ]
         },
         {
-          "id": "nightly-labs/openbot/agent-designer",
-          "score": 77,
-          "coverage": 0.67,
+          "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-brave-sentinel",
+          "score": 92,
+          "coverage": 1,
           "expected": false,
           "relevant": true,
           "candidate_evidence_pass": true,
-          "required_hits": 2,
+          "required_hits": 3,
           "anchor_hits": 0,
           "identity_anchor_hits": 0,
           "signals": [
+            "cad",
             "industrial-design",
             "industrial",
-            "product"
+            "product",
+            "cad"
           ]
         },
         {
-          "id": "msewell/agent-stuff/writing-checklist-communications",
-          "score": 76,
-          "coverage": 0.67,
+          "id": "Luaz2021/Nova-Agent-Core-Demo/gemini-ui-guidelines",
+          "score": 89,
+          "coverage": 1,
           "expected": false,
           "relevant": true,
           "candidate_evidence_pass": true,
-          "required_hits": 2,
+          "required_hits": 3,
           "anchor_hits": 0,
           "identity_anchor_hits": 0,
           "signals": [
+            "cad",
             "industrial-design",
             "industrial",
-            "product"
+            "product",
+            "cad"
           ]
         }
       ],
@@ -3396,12 +3539,12 @@
         "industrial-design",
         "industrial",
         "product",
-        "koraybaysoy-app-teardown-research-teardown-frameworks",
-        "teardown-frameworks",
-        "nightly-labs-openbot-agent-designer",
-        "agent-designer",
-        "msewell-agent-stuff-writing-checklist-communications",
-        "writing-checklist-communications"
+        "luaz2021-nova-agent-core-demo-frontend-slides",
+        "frontend-slides",
+        "luaz2021-nova-agent-core-demo-gemini-brave-sentinel",
+        "gemini-brave-sentinel",
+        "luaz2021-nova-agent-core-demo-gemini-ui-guidelines",
+        "gemini-ui-guidelines"
       ]
     }
   ]
