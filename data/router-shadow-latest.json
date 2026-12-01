@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T11:49:29.960Z",
+  "generatedAt": "2026-12-01T19:31:07.483Z",
   "evalVersion": 2,
   "specificityPolicyVersion": 5,
   "registrySnapshot": {
-    "contentHash": "0e531f3bc564da5e2acb212cd6f668864d5b93b92d522756b75e655d6cb7a015",
+    "contentHash": "d911f0e1da7ec5eb53829587cf16daebe12761ffadf327a928528845fd36350e",
     "contentHashVersion": 2,
-    "generatedAt": "2026-11-30T11:48:52.754Z",
-    "totalCount": 484,
+    "generatedAt": "2026-12-01T19:30:30.956Z",
+    "totalCount": 444,
     "mode": "local-bundled"
   },
   "production": {
@@ -20,12 +20,12 @@
     "unsafeTop3": 0,
     "lowEvidenceTop3": 0,
     "specificityFailures": 6,
-    "capabilityGapCases": 34,
-    "averageRecommendationCount": 1.85,
+    "capabilityGapCases": 36,
+    "averageRecommendationCount": 1.81,
     "expectedHitsTotal": 31,
     "signalHitsTotal": 126,
     "anchorSignalHitsTotal": 28,
-    "averageTop1Score": 72.3
+    "averageTop1Score": 73.2
   },
   "candidate": {
     "profile": "facet-heavy-rerank-v0.6-shadow",
@@ -38,12 +38,12 @@
     "unsafeTop3": 0,
     "lowEvidenceTop3": 1,
     "specificityFailures": 6,
-    "capabilityGapCases": 33,
-    "averageRecommendationCount": 1.87,
+    "capabilityGapCases": 36,
+    "averageRecommendationCount": 1.83,
     "expectedHitsTotal": 31,
     "signalHitsTotal": 126,
     "anchorSignalHitsTotal": 28,
-    "averageTop1Score": 72.3
+    "averageTop1Score": 73.2
   },
   "gates": {
     "safetyPass": true,
@@ -122,16 +122,14 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "shadcn",
-        "Syncrobotic/SyncAI-Lib-DesignSystem/skill"
+        "shadcn"
       ],
       "candidateTop3": [
         "shadcn",
-        "Syncrobotic/SyncAI-Lib-DesignSystem/skill",
         "nexu-io/open-design/github-dashboard-a45aef"
       ],
-      "productionRecommendationCount": 2,
-      "candidateRecommendationCount": 3,
+      "productionRecommendationCount": 1,
+      "candidateRecommendationCount": 2,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -249,12 +247,12 @@
       "productionTop3": [
         "langgenius/dify/frontend-testing-c86f15",
         "langgenius/dify/e2e-cucumber-playwright-1de203",
-        "Luaz2021/Nova-Agent-Core-Demo/gemini-playwright-tester"
+        "ModelEngine-Group/nexent/skills-2f5105"
       ],
       "candidateTop3": [
         "langgenius/dify/frontend-testing-c86f15",
         "langgenius/dify/e2e-cucumber-playwright-1de203",
-        "Luaz2021/Nova-Agent-Core-Demo/gemini-playwright-tester"
+        "ModelEngine-Group/nexent/skills-2f5105"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -292,16 +290,14 @@
       "candidateSpecificityPass": true,
       "productionTop3": [
         "cheaper-inference/OmniRoute/cli-mcp-d93c28",
-        "Luaz2021/Nova-Agent-Core-Demo/gemini-mcp-app",
         "garrytan/gbrain/mcp-access-bfadc8"
       ],
       "candidateTop3": [
         "cheaper-inference/OmniRoute/cli-mcp-d93c28",
-        "Luaz2021/Nova-Agent-Core-Demo/gemini-mcp-app",
         "garrytan/gbrain/mcp-access-bfadc8"
       ],
-      "productionRecommendationCount": 3,
-      "candidateRecommendationCount": 3,
+      "productionRecommendationCount": 2,
+      "candidateRecommendationCount": 2,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -354,15 +350,13 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "web-perf",
-        "Luaz2021/Nova-Agent-Core-Demo/gemini-webperf"
+        "web-perf"
       ],
       "candidateTop3": [
-        "web-perf",
-        "Luaz2021/Nova-Agent-Core-Demo/gemini-webperf"
+        "web-perf"
       ],
-      "productionRecommendationCount": 2,
-      "candidateRecommendationCount": 2,
+      "productionRecommendationCount": 1,
+      "candidateRecommendationCount": 1,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -456,12 +450,12 @@
       "candidateSpecificityPass": true,
       "productionTop3": [
         "antfu/skills/nitro-4dd2bd",
-        "Luaz2021/Nova-Agent-Core-Demo/backend-patterns",
+        "zumerlab/snapdom/snapdom-9d313e",
         "antfu/skills/pnpm-6f233e"
       ],
       "candidateTop3": [
         "antfu/skills/nitro-4dd2bd",
-        "Luaz2021/Nova-Agent-Core-Demo/backend-patterns",
+        "zumerlab/snapdom/snapdom-9d313e",
         "antfu/skills/pnpm-6f233e"
       ],
       "productionRecommendationCount": 3,
@@ -473,14 +467,18 @@
     },
     {
       "id": "graphql-server",
-      "productionPass": false,
-      "candidatePass": false,
-      "productionSpecificityPass": false,
-      "candidateSpecificityPass": false,
-      "productionTop3": [],
-      "candidateTop3": [],
-      "productionRecommendationCount": 0,
-      "candidateRecommendationCount": 0,
+      "productionPass": true,
+      "candidatePass": true,
+      "productionSpecificityPass": true,
+      "candidateSpecificityPass": true,
+      "productionTop3": [
+        "SkillzBench/skills/api-and-interface-design"
+      ],
+      "candidateTop3": [
+        "SkillzBench/skills/api-and-interface-design"
+      ],
+      "productionRecommendationCount": 1,
+      "candidateRecommendationCount": 1,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -677,11 +675,11 @@
       "candidateSpecificityPass": true,
       "productionTop3": [
         "deployments-cicd",
-        "Luaz2021/Nova-Agent-Core-Demo/deployment-patterns"
+        "SkillzBench/skills/deployment-pipeline-design"
       ],
       "candidateTop3": [
         "deployments-cicd",
-        "Luaz2021/Nova-Agent-Core-Demo/deployment-patterns"
+        "SkillzBench/skills/deployment-pipeline-design"
       ],
       "productionRecommendationCount": 2,
       "candidateRecommendationCount": 2,
@@ -697,17 +695,15 @@
       "productionSpecificityPass": false,
       "candidateSpecificityPass": false,
       "productionTop3": [
-        "Luaz2021/Nova-Agent-Core-Demo/ai-deploy-advisor",
         "garrytan/gbrain/postgres-adopt-833102",
-        "Luaz2021/Nova-Agent-Core-Demo/deployment-patterns"
+        "droidrun/mobilerun/mobilerun-0e95f5"
       ],
       "candidateTop3": [
-        "Luaz2021/Nova-Agent-Core-Demo/ai-deploy-advisor",
         "garrytan/gbrain/postgres-adopt-833102",
-        "Luaz2021/Nova-Agent-Core-Demo/deployment-patterns"
+        "droidrun/mobilerun/mobilerun-0e95f5"
       ],
-      "productionRecommendationCount": 3,
-      "candidateRecommendationCount": 3,
+      "productionRecommendationCount": 2,
+      "candidateRecommendationCount": 2,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -720,13 +716,15 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "github"
+        "github",
+        "rorkai/App-Store-Connect-CLI/release-asc-cli-595c6a"
       ],
       "candidateTop3": [
-        "github"
+        "github",
+        "rorkai/App-Store-Connect-CLI/release-asc-cli-595c6a"
       ],
-      "productionRecommendationCount": 1,
-      "candidateRecommendationCount": 1,
+      "productionRecommendationCount": 2,
+      "candidateRecommendationCount": 2,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -811,12 +809,12 @@
       "productionSpecificityPass": false,
       "candidateSpecificityPass": false,
       "productionTop3": [
-        "Luaz2021/Nova-Agent-Core-Demo/android-permissions-security",
-        "garrytan/gbrain/mcp-access-bfadc8"
+        "garrytan/gbrain/mcp-access-bfadc8",
+        "cardene777/agent-shuriken/wallet-design"
       ],
       "candidateTop3": [
-        "Luaz2021/Nova-Agent-Core-Demo/android-permissions-security",
-        "garrytan/gbrain/mcp-access-bfadc8"
+        "garrytan/gbrain/mcp-access-bfadc8",
+        "cardene777/agent-shuriken/wallet-design"
       ],
       "productionRecommendationCount": 2,
       "candidateRecommendationCount": 2,
@@ -865,22 +863,20 @@
     },
     {
       "id": "android-kotlin",
-      "productionPass": true,
-      "candidatePass": true,
-      "productionSpecificityPass": true,
-      "candidateSpecificityPass": true,
+      "productionPass": false,
+      "candidatePass": false,
+      "productionSpecificityPass": false,
+      "candidateSpecificityPass": false,
       "productionTop3": [
         "callstackincubator/agent-skills/agent-device-f62531",
-        "Luaz2021/Nova-Agent-Core-Demo/android-compose",
         "callstackincubator/agent-skills/assess-react-native-migration-43ffb6"
       ],
       "candidateTop3": [
         "callstackincubator/agent-skills/agent-device-f62531",
-        "Luaz2021/Nova-Agent-Core-Demo/android-compose",
-        "milind-soni/OpenMausBot/phone-harness-a191aa"
+        "callstackincubator/agent-skills/assess-react-native-migration-43ffb6"
       ],
-      "productionRecommendationCount": 3,
-      "candidateRecommendationCount": 3,
+      "productionRecommendationCount": 2,
+      "candidateRecommendationCount": 2,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -917,14 +913,16 @@
       "candidateSpecificityPass": true,
       "productionTop3": [
         "github",
-        "nexu-io/open-design/github-dashboard-a45aef"
+        "nexu-io/open-design/github-dashboard-a45aef",
+        "rorkai/App-Store-Connect-CLI/triage-asc-issue-2e8e1e"
       ],
       "candidateTop3": [
         "github",
-        "nexu-io/open-design/github-dashboard-a45aef"
+        "nexu-io/open-design/github-dashboard-a45aef",
+        "rorkai/App-Store-Connect-CLI/triage-asc-issue-2e8e1e"
       ],
-      "productionRecommendationCount": 2,
-      "candidateRecommendationCount": 2,
+      "productionRecommendationCount": 3,
+      "candidateRecommendationCount": 3,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -1058,13 +1056,13 @@
       "candidateSpecificityPass": true,
       "productionTop3": [
         "figma",
-        "figma/mcp-server-guide/figma-design-to-code",
-        "Luaz2021/Nova-Agent-Core-Demo/figma-nova-bridge"
+        "schudarin/chudarin-design-skills/design-screens",
+        "figma/mcp-server-guide/figma-design-to-code"
       ],
       "candidateTop3": [
         "figma",
-        "figma/mcp-server-guide/figma-design-to-code",
-        "Luaz2021/Nova-Agent-Core-Demo/figma-nova-bridge"
+        "schudarin/chudarin-design-skills/design-screens",
+        "figma/mcp-server-guide/figma-design-to-code"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -1082,12 +1080,12 @@
       "productionTop3": [
         "borghei/claude-skills/product-designer",
         "curiositech/some_claude_skills/ux-friction-analyzer",
-        "opencrabs/opencrabs/rebuild"
+        "curiositech/some_claude_skills/human-centered-design-fundamentals"
       ],
       "candidateTop3": [
         "borghei/claude-skills/product-designer",
         "curiositech/some_claude_skills/ux-friction-analyzer",
-        "opencrabs/opencrabs/rebuild"
+        "curiositech/some_claude_skills/human-centered-design-fundamentals"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -1127,12 +1125,12 @@
       "candidateSpecificityPass": true,
       "productionTop3": [
         "remotion-dev/skills/remotion-best-practices",
-        "heygen-com/hyperframes/remotion-to-hyperframes-2b3c61",
+        "heygen-com/hyperframes/motion-doctrine",
         "remotion-dev/skills/remotion-multimedia"
       ],
       "candidateTop3": [
         "remotion-dev/skills/remotion-best-practices",
-        "heygen-com/hyperframes/remotion-to-hyperframes-2b3c61",
+        "heygen-com/hyperframes/motion-doctrine",
         "remotion-dev/skills/remotion-multimedia"
       ],
       "productionRecommendationCount": 3,
@@ -1149,14 +1147,14 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "Luaz2021/Nova-Agent-Core-Demo/frontend-slides",
-        "Luaz2021/Nova-Agent-Core-Demo/gemini-brave-sentinel",
-        "Luaz2021/Nova-Agent-Core-Demo/gemini-ui-guidelines"
+        "SkillzBench/skills/brand-voice",
+        "nightly-labs/openbot/principle-exhaust-the-design-space",
+        "coreyhaines31/marketingskills/video"
       ],
       "candidateTop3": [
-        "Luaz2021/Nova-Agent-Core-Demo/frontend-slides",
-        "Luaz2021/Nova-Agent-Core-Demo/gemini-brave-sentinel",
-        "Luaz2021/Nova-Agent-Core-Demo/gemini-ui-guidelines"
+        "SkillzBench/skills/brand-voice",
+        "nightly-labs/openbot/principle-exhaust-the-design-space",
+        "coreyhaines31/marketingskills/video"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
