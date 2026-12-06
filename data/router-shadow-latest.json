@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-01T19:31:07.483Z",
+  "generatedAt": "2026-12-06T10:33:13.355Z",
   "evalVersion": 2,
   "specificityPolicyVersion": 5,
   "registrySnapshot": {
-    "contentHash": "d911f0e1da7ec5eb53829587cf16daebe12761ffadf327a928528845fd36350e",
+    "contentHash": "d096937630ad5afb592d0451d8d99dc4a6fdc48bb6429e01c99c55e05994ac3f",
     "contentHashVersion": 2,
-    "generatedAt": "2026-12-01T19:30:30.956Z",
-    "totalCount": 444,
+    "generatedAt": "2026-12-06T10:32:46.950Z",
+    "totalCount": 411,
     "mode": "local-bundled"
   },
   "production": {
     "profile": "ranking-v2.1",
     "cases": 54,
-    "passed": 47,
+    "passed": 46,
     "contractPassed": 10,
     "contractCases": 10,
-    "coveragePassed": 37,
+    "coveragePassed": 36,
     "coverageCases": 44,
     "unsafeTop3": 0,
     "lowEvidenceTop3": 0,
-    "specificityFailures": 6,
-    "capabilityGapCases": 36,
-    "averageRecommendationCount": 1.81,
+    "specificityFailures": 7,
+    "capabilityGapCases": 35,
+    "averageRecommendationCount": 1.8,
     "expectedHitsTotal": 31,
-    "signalHitsTotal": 126,
-    "anchorSignalHitsTotal": 28,
-    "averageTop1Score": 73.2
+    "signalHitsTotal": 124,
+    "anchorSignalHitsTotal": 27,
+    "averageTop1Score": 71.9
   },
   "candidate": {
     "profile": "facet-heavy-rerank-v0.6-shadow",
     "cases": 54,
-    "passed": 47,
+    "passed": 46,
     "contractPassed": 10,
     "contractCases": 10,
-    "coveragePassed": 37,
+    "coveragePassed": 36,
     "coverageCases": 44,
     "unsafeTop3": 0,
     "lowEvidenceTop3": 1,
-    "specificityFailures": 6,
-    "capabilityGapCases": 36,
-    "averageRecommendationCount": 1.83,
+    "specificityFailures": 7,
+    "capabilityGapCases": 34,
+    "averageRecommendationCount": 1.81,
     "expectedHitsTotal": 31,
-    "signalHitsTotal": 126,
-    "anchorSignalHitsTotal": 28,
-    "averageTop1Score": 73.2
+    "signalHitsTotal": 124,
+    "anchorSignalHitsTotal": 27,
+    "averageTop1Score": 71.9
   },
   "gates": {
     "safetyPass": true,
@@ -122,14 +122,16 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "shadcn"
+        "shadcn",
+        "sickn33/agentic-awesome-skills/brand-vibes"
       ],
       "candidateTop3": [
         "shadcn",
+        "sickn33/agentic-awesome-skills/brand-vibes",
         "nexu-io/open-design/github-dashboard-a45aef"
       ],
-      "productionRecommendationCount": 1,
-      "candidateRecommendationCount": 2,
+      "productionRecommendationCount": 2,
+      "candidateRecommendationCount": 3,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -269,14 +271,16 @@
       "candidateSpecificityPass": true,
       "productionTop3": [
         "ai-sdk",
-        "redis/agent-skills/redis-semantic-cache-9c2b67"
+        "sickn33/agentic-awesome-skills/rag-implementation-f48448",
+        "sickn33/agentic-awesome-skills/agent-memory-systems-e914d8"
       ],
       "candidateTop3": [
         "ai-sdk",
-        "redis/agent-skills/redis-semantic-cache-9c2b67"
+        "sickn33/agentic-awesome-skills/rag-implementation-f48448",
+        "sickn33/agentic-awesome-skills/agent-memory-systems-e914d8"
       ],
-      "productionRecommendationCount": 2,
-      "candidateRecommendationCount": 2,
+      "productionRecommendationCount": 3,
+      "candidateRecommendationCount": 3,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -289,15 +293,17 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
+        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631",
         "cheaper-inference/OmniRoute/cli-mcp-d93c28",
-        "garrytan/gbrain/mcp-access-bfadc8"
+        "sickn33/agentic-awesome-skills/mcp-builder-05e67f"
       ],
       "candidateTop3": [
+        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631",
         "cheaper-inference/OmniRoute/cli-mcp-d93c28",
-        "garrytan/gbrain/mcp-access-bfadc8"
+        "sickn33/agentic-awesome-skills/mcp-builder-05e67f"
       ],
-      "productionRecommendationCount": 2,
-      "candidateRecommendationCount": 2,
+      "productionRecommendationCount": 3,
+      "candidateRecommendationCount": 3,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -450,16 +456,14 @@
       "candidateSpecificityPass": true,
       "productionTop3": [
         "antfu/skills/nitro-4dd2bd",
-        "zumerlab/snapdom/snapdom-9d313e",
         "antfu/skills/pnpm-6f233e"
       ],
       "candidateTop3": [
         "antfu/skills/nitro-4dd2bd",
-        "zumerlab/snapdom/snapdom-9d313e",
         "antfu/skills/pnpm-6f233e"
       ],
-      "productionRecommendationCount": 3,
-      "candidateRecommendationCount": 3,
+      "productionRecommendationCount": 2,
+      "candidateRecommendationCount": 2,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -467,18 +471,14 @@
     },
     {
       "id": "graphql-server",
-      "productionPass": true,
-      "candidatePass": true,
-      "productionSpecificityPass": true,
-      "candidateSpecificityPass": true,
-      "productionTop3": [
-        "SkillzBench/skills/api-and-interface-design"
-      ],
-      "candidateTop3": [
-        "SkillzBench/skills/api-and-interface-design"
-      ],
-      "productionRecommendationCount": 1,
-      "candidateRecommendationCount": 1,
+      "productionPass": false,
+      "candidatePass": false,
+      "productionSpecificityPass": false,
+      "candidateSpecificityPass": false,
+      "productionTop3": [],
+      "candidateTop3": [],
+      "productionRecommendationCount": 0,
+      "candidateRecommendationCount": 0,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -674,15 +674,13 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "deployments-cicd",
-        "SkillzBench/skills/deployment-pipeline-design"
+        "deployments-cicd"
       ],
       "candidateTop3": [
-        "deployments-cicd",
-        "SkillzBench/skills/deployment-pipeline-design"
+        "deployments-cicd"
       ],
-      "productionRecommendationCount": 2,
-      "candidateRecommendationCount": 2,
+      "productionRecommendationCount": 1,
+      "candidateRecommendationCount": 1,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -809,15 +807,13 @@
       "productionSpecificityPass": false,
       "candidateSpecificityPass": false,
       "productionTop3": [
-        "garrytan/gbrain/mcp-access-bfadc8",
-        "cardene777/agent-shuriken/wallet-design"
+        "garrytan/gbrain/mcp-access-bfadc8"
       ],
       "candidateTop3": [
-        "garrytan/gbrain/mcp-access-bfadc8",
-        "cardene777/agent-shuriken/wallet-design"
+        "garrytan/gbrain/mcp-access-bfadc8"
       ],
-      "productionRecommendationCount": 2,
-      "candidateRecommendationCount": 2,
+      "productionRecommendationCount": 1,
+      "candidateRecommendationCount": 1,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -831,8 +827,8 @@
       "candidateSpecificityPass": false,
       "productionTop3": [
         "callstackincubator/agent-skills/react-native-testing-6ef74d",
-        "callstackincubator/agent-skills/react-native-best-practices-260d4b",
-        "callstackincubator/agent-skills/assess-react-native-migration-43ffb6"
+        "callstackincubator/agent-skills/assess-react-native-migration-43ffb6",
+        "callstackincubator/agent-skills/react-native-best-practices-260d4b"
       ],
       "candidateTop3": [
         "callstackincubator/agent-skills/react-native-testing-6ef74d",
@@ -1056,13 +1052,13 @@
       "candidateSpecificityPass": true,
       "productionTop3": [
         "figma",
-        "schudarin/chudarin-design-skills/design-screens",
-        "figma/mcp-server-guide/figma-design-to-code"
+        "figma/mcp-server-guide/figma-design-to-code",
+        "figma/mcp-server-guide/figma-generate-design"
       ],
       "candidateTop3": [
         "figma",
-        "schudarin/chudarin-design-skills/design-screens",
-        "figma/mcp-server-guide/figma-design-to-code"
+        "figma/mcp-server-guide/figma-design-to-code",
+        "figma/mcp-server-guide/figma-generate-design"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -1080,12 +1076,12 @@
       "productionTop3": [
         "borghei/claude-skills/product-designer",
         "curiositech/some_claude_skills/ux-friction-analyzer",
-        "curiositech/some_claude_skills/human-centered-design-fundamentals"
+        "sickn33/agentic-awesome-skills/high-end-visual-design"
       ],
       "candidateTop3": [
         "borghei/claude-skills/product-designer",
         "curiositech/some_claude_skills/ux-friction-analyzer",
-        "curiositech/some_claude_skills/human-centered-design-fundamentals"
+        "sickn33/agentic-awesome-skills/high-end-visual-design"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -1125,12 +1121,12 @@
       "candidateSpecificityPass": true,
       "productionTop3": [
         "remotion-dev/skills/remotion-best-practices",
-        "heygen-com/hyperframes/motion-doctrine",
+        "heygen-com/hyperframes/remotion-to-hyperframes-2b3c61",
         "remotion-dev/skills/remotion-multimedia"
       ],
       "candidateTop3": [
         "remotion-dev/skills/remotion-best-practices",
-        "heygen-com/hyperframes/motion-doctrine",
+        "heygen-com/hyperframes/remotion-to-hyperframes-2b3c61",
         "remotion-dev/skills/remotion-multimedia"
       ],
       "productionRecommendationCount": 3,
@@ -1147,14 +1143,14 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "SkillzBench/skills/brand-voice",
-        "nightly-labs/openbot/principle-exhaust-the-design-space",
-        "coreyhaines31/marketingskills/video"
+        "sickn33/agentic-awesome-skills/advanced-evaluation",
+        "sickn33/agentic-awesome-skills/analytics-product",
+        "sickn33/agentic-awesome-skills/rust-vectored-short-writes"
       ],
       "candidateTop3": [
-        "SkillzBench/skills/brand-voice",
-        "nightly-labs/openbot/principle-exhaust-the-design-space",
-        "coreyhaines31/marketingskills/video"
+        "sickn33/agentic-awesome-skills/advanced-evaluation",
+        "sickn33/agentic-awesome-skills/analytics-product",
+        "sickn33/agentic-awesome-skills/rust-vectored-short-writes"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
