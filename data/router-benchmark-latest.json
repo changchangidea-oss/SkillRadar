@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T12:33:02.201Z",
+  "generatedAt": "2026-12-06T12:32:12.777Z",
   "benchmarkVersion": 1,
   "rankingVersion": "2.1",
   "cases": 7,
@@ -7,7 +7,7 @@
   "passRate": 1,
   "unsafeTop3": 0,
   "capabilityGapCases": 4,
-  "averageRecommendationCount": 1.86,
+  "averageRecommendationCount": 2,
   "averageTop1Score": 84.1,
   "projectContextFixture": "passed",
   "results": [
@@ -92,9 +92,10 @@
       "id": "shadcn-system",
       "pass": true,
       "top3": [
-        "shadcn"
+        "shadcn",
+        "sickn33/agentic-awesome-skills/brand-vibes"
       ],
-      "recommendation_count": 1,
+      "recommendation_count": 2,
       "capability_gap": true,
       "top1_score": 89,
       "expected_hits": 1,
