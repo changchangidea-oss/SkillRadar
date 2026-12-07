@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T10:33:13.355Z",
+  "generatedAt": "2026-12-07T11:45:45.402Z",
   "evalVersion": 2,
   "specificityPolicyVersion": 5,
   "registrySnapshot": {
-    "contentHash": "d096937630ad5afb592d0451d8d99dc4a6fdc48bb6429e01c99c55e05994ac3f",
+    "contentHash": "40810fe8b11d5351d7558460566fb494e3c36d9c8e572acbacdb744e55094412",
     "contentHashVersion": 2,
-    "generatedAt": "2026-12-06T10:32:46.950Z",
-    "totalCount": 411,
+    "generatedAt": "2026-12-07T11:45:10.908Z",
+    "totalCount": 408,
     "mode": "local-bundled"
   },
   "production": {
@@ -25,7 +25,7 @@
     "expectedHitsTotal": 31,
     "signalHitsTotal": 124,
     "anchorSignalHitsTotal": 27,
-    "averageTop1Score": 71.9
+    "averageTop1Score": 72.1
   },
   "candidate": {
     "profile": "facet-heavy-rerank-v0.6-shadow",
@@ -43,7 +43,7 @@
     "expectedHitsTotal": 31,
     "signalHitsTotal": 124,
     "anchorSignalHitsTotal": 27,
-    "averageTop1Score": 71.9
+    "averageTop1Score": 72.1
   },
   "gates": {
     "safetyPass": true,
@@ -249,12 +249,12 @@
       "productionTop3": [
         "langgenius/dify/frontend-testing-c86f15",
         "langgenius/dify/e2e-cucumber-playwright-1de203",
-        "ModelEngine-Group/nexent/skills-2f5105"
+        "langgenius/dify/frontend-data-fetching-9b9cbd"
       ],
       "candidateTop3": [
         "langgenius/dify/frontend-testing-c86f15",
         "langgenius/dify/e2e-cucumber-playwright-1de203",
-        "ModelEngine-Group/nexent/skills-2f5105"
+        "langgenius/dify/frontend-data-fetching-9b9cbd"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -270,13 +270,13 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "ai-sdk",
         "sickn33/agentic-awesome-skills/rag-implementation-f48448",
+        "ai-sdk",
         "sickn33/agentic-awesome-skills/agent-memory-systems-e914d8"
       ],
       "candidateTop3": [
-        "ai-sdk",
         "sickn33/agentic-awesome-skills/rag-implementation-f48448",
+        "ai-sdk",
         "sickn33/agentic-awesome-skills/agent-memory-systems-e914d8"
       ],
       "productionRecommendationCount": 3,
@@ -293,14 +293,14 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631",
+        "sickn33/agentic-awesome-skills/mcp-builder-05e67f",
         "cheaper-inference/OmniRoute/cli-mcp-d93c28",
-        "sickn33/agentic-awesome-skills/mcp-builder-05e67f"
+        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631"
       ],
       "candidateTop3": [
-        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631",
+        "sickn33/agentic-awesome-skills/mcp-builder-05e67f",
         "cheaper-inference/OmniRoute/cli-mcp-d93c28",
-        "sickn33/agentic-awesome-skills/mcp-builder-05e67f"
+        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -714,15 +714,13 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "github",
-        "rorkai/App-Store-Connect-CLI/release-asc-cli-595c6a"
+        "github"
       ],
       "candidateTop3": [
-        "github",
-        "rorkai/App-Store-Connect-CLI/release-asc-cli-595c6a"
+        "github"
       ],
-      "productionRecommendationCount": 2,
-      "candidateRecommendationCount": 2,
+      "productionRecommendationCount": 1,
+      "candidateRecommendationCount": 1,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -807,13 +805,15 @@
       "productionSpecificityPass": false,
       "candidateSpecificityPass": false,
       "productionTop3": [
+        "sickn33/agentic-awesome-skills/skill-security-audit-48c7c5",
         "garrytan/gbrain/mcp-access-bfadc8"
       ],
       "candidateTop3": [
+        "sickn33/agentic-awesome-skills/skill-security-audit-48c7c5",
         "garrytan/gbrain/mcp-access-bfadc8"
       ],
-      "productionRecommendationCount": 1,
-      "candidateRecommendationCount": 1,
+      "productionRecommendationCount": 2,
+      "candidateRecommendationCount": 2,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -865,14 +865,16 @@
       "candidateSpecificityPass": false,
       "productionTop3": [
         "callstackincubator/agent-skills/agent-device-f62531",
+        "milind-soni/OpenMausBot/phone-harness-a191aa",
         "callstackincubator/agent-skills/assess-react-native-migration-43ffb6"
       ],
       "candidateTop3": [
         "callstackincubator/agent-skills/agent-device-f62531",
+        "milind-soni/OpenMausBot/phone-harness-a191aa",
         "callstackincubator/agent-skills/assess-react-native-migration-43ffb6"
       ],
-      "productionRecommendationCount": 2,
-      "candidateRecommendationCount": 2,
+      "productionRecommendationCount": 3,
+      "candidateRecommendationCount": 3,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -909,16 +911,14 @@
       "candidateSpecificityPass": true,
       "productionTop3": [
         "github",
-        "nexu-io/open-design/github-dashboard-a45aef",
-        "rorkai/App-Store-Connect-CLI/triage-asc-issue-2e8e1e"
+        "nexu-io/open-design/github-dashboard-a45aef"
       ],
       "candidateTop3": [
         "github",
-        "nexu-io/open-design/github-dashboard-a45aef",
-        "rorkai/App-Store-Connect-CLI/triage-asc-issue-2e8e1e"
+        "nexu-io/open-design/github-dashboard-a45aef"
       ],
-      "productionRecommendationCount": 3,
-      "candidateRecommendationCount": 3,
+      "productionRecommendationCount": 2,
+      "candidateRecommendationCount": 2,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -952,13 +952,13 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
+        "milind-soni/OpenMausBot/connected-app-pages-1a5dc0",
         "googleworkspace/cli/gws-calendar-03339c",
-        "googleworkspace/cli/gws-gmail-forward-382cf4",
         "googleworkspace/cli/gws-calendar-agenda-c125ff"
       ],
       "candidateTop3": [
+        "milind-soni/OpenMausBot/connected-app-pages-1a5dc0",
         "googleworkspace/cli/gws-calendar-03339c",
-        "googleworkspace/cli/gws-gmail-forward-382cf4",
         "googleworkspace/cli/gws-calendar-agenda-c125ff"
       ],
       "productionRecommendationCount": 3,
@@ -1121,12 +1121,12 @@
       "candidateSpecificityPass": true,
       "productionTop3": [
         "remotion-dev/skills/remotion-best-practices",
-        "heygen-com/hyperframes/remotion-to-hyperframes-2b3c61",
+        "heygen-com/hyperframes/motion-doctrine",
         "remotion-dev/skills/remotion-multimedia"
       ],
       "candidateTop3": [
         "remotion-dev/skills/remotion-best-practices",
-        "heygen-com/hyperframes/remotion-to-hyperframes-2b3c61",
+        "heygen-com/hyperframes/motion-doctrine",
         "remotion-dev/skills/remotion-multimedia"
       ],
       "productionRecommendationCount": 3,
@@ -1143,14 +1143,14 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "sickn33/agentic-awesome-skills/advanced-evaluation",
-        "sickn33/agentic-awesome-skills/analytics-product",
-        "sickn33/agentic-awesome-skills/rust-vectored-short-writes"
+        "sickn33/agentic-awesome-skills/rust-vectored-short-writes",
+        "mitsuhiko/agent-stuff/openscad",
+        "sickn33/agentic-awesome-skills/azure-communication-chat-java"
       ],
       "candidateTop3": [
-        "sickn33/agentic-awesome-skills/advanced-evaluation",
-        "sickn33/agentic-awesome-skills/analytics-product",
-        "sickn33/agentic-awesome-skills/rust-vectored-short-writes"
+        "sickn33/agentic-awesome-skills/rust-vectored-short-writes",
+        "mitsuhiko/agent-stuff/openscad",
+        "sickn33/agentic-awesome-skills/azure-communication-chat-java"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,

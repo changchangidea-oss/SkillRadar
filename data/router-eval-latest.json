@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:32:57.482Z",
+  "generatedAt": "2026-12-07T11:45:24.596Z",
   "evalVersion": 2,
   "specificityPolicyVersion": 5,
   "rankingVersion": "2.1",
@@ -23,7 +23,7 @@
   "capabilityGapCases": 35,
   "averageRecommendationCount": 1.8,
   "averageRelevantTop3": 1.8,
-  "averageTop1Score": 71.9,
+  "averageTop1Score": 72.1,
   "expectedHitsTotal": 31,
   "signalHitsTotal": 124,
   "anchorSignalHitsTotal": 27,
@@ -76,7 +76,7 @@
       "specificityFailures": 1,
       "capabilityGapCases": 5,
       "passRate": 0.8,
-      "averageRecommendationCount": 1.4
+      "averageRecommendationCount": 1.2
     },
     "Testing & Quality": {
       "cases": 5,
@@ -106,7 +106,7 @@
       "specificityFailures": 2,
       "capabilityGapCases": 4,
       "passRate": 0.5,
-      "averageRecommendationCount": 0.75
+      "averageRecommendationCount": 1
     },
     "Mobile": {
       "cases": 4,
@@ -114,9 +114,9 @@
       "lowEvidenceTop3": 0,
       "candidateEvidenceFailures": 0,
       "specificityFailures": 3,
-      "capabilityGapCases": 2,
+      "capabilityGapCases": 1,
       "passRate": 0.25,
-      "averageRecommendationCount": 2
+      "averageRecommendationCount": 2.25
     },
     "Automation & Integrations": {
       "cases": 4,
@@ -124,9 +124,9 @@
       "lowEvidenceTop3": 0,
       "candidateEvidenceFailures": 0,
       "specificityFailures": 0,
-      "capabilityGapCases": 2,
+      "capabilityGapCases": 3,
       "passRate": 1,
-      "averageRecommendationCount": 2.25
+      "averageRecommendationCount": 2
     },
     "Docs & Research": {
       "cases": 4,
@@ -718,7 +718,7 @@
       "top3": [
         "langgenius/dify/frontend-testing-c86f15",
         "langgenius/dify/e2e-cucumber-playwright-1de203",
-        "ModelEngine-Group/nexent/skills-2f5105"
+        "langgenius/dify/frontend-data-fetching-9b9cbd"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -768,7 +768,7 @@
           ]
         },
         {
-          "id": "ModelEngine-Group/nexent/skills-2f5105",
+          "id": "langgenius/dify/frontend-data-fetching-9b9cbd",
           "score": 62,
           "coverage": 0.48,
           "expected": false,
@@ -793,8 +793,8 @@
         "browser",
         "langgenius-dify-e2e-cucumber-playwright-1de203",
         "e2e-cucumber-playwright",
-        "modelengine-group-nexent-skills-2f5105",
-        "nexent-daily-test"
+        "langgenius-dify-frontend-data-fetching-9b9cbd",
+        "frontend-data-fetching"
       ]
     },
     {
@@ -803,13 +803,13 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "ai-sdk",
         "sickn33/agentic-awesome-skills/rag-implementation-f48448",
+        "ai-sdk",
         "sickn33/agentic-awesome-skills/agent-memory-systems-e914d8"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
-      "top1_score": 57,
+      "top1_score": 58,
       "expected_hits": 1,
       "signal_hits": 2,
       "anchor_signal_hits": 2,
@@ -820,6 +820,21 @@
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
+        {
+          "id": "sickn33/agentic-awesome-skills/rag-implementation-f48448",
+          "score": 58,
+          "coverage": 0.47,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 1,
+          "anchor_hits": 1,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "rag",
+            "retrieval"
+          ]
+        },
         {
           "id": "ai-sdk",
           "score": 57,
@@ -836,23 +851,8 @@
           ]
         },
         {
-          "id": "sickn33/agentic-awesome-skills/rag-implementation-f48448",
-          "score": 57,
-          "coverage": 0.47,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 1,
-          "anchor_hits": 1,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "rag",
-            "retrieval"
-          ]
-        },
-        {
           "id": "sickn33/agentic-awesome-skills/agent-memory-systems-e914d8",
-          "score": 55,
+          "score": 54,
           "coverage": 0.47,
           "expected": false,
           "relevant": true,
@@ -868,11 +868,11 @@
       ],
       "signals": [
         "rag",
-        "embeddings",
-        "ai-sdk",
         "retrieval",
         "sickn33-agentic-awesome-skills-rag-implementation-f48448",
         "rag-implementation",
+        "embeddings",
+        "ai-sdk",
         "sickn33-agentic-awesome-skills-agent-memory-systems-e914d8",
         "agent-memory-systems"
       ]
@@ -883,9 +883,9 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631",
+        "sickn33/agentic-awesome-skills/mcp-builder-05e67f",
         "cheaper-inference/OmniRoute/cli-mcp-d93c28",
-        "sickn33/agentic-awesome-skills/mcp-builder-05e67f"
+        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -901,7 +901,7 @@
       "unsafe_top3": 0,
       "candidates": [
         {
-          "id": "sickn33/agentic-awesome-skills/mcp-tool-developer-737631",
+          "id": "sickn33/agentic-awesome-skills/mcp-builder-05e67f",
           "score": 58,
           "coverage": 0.39,
           "expected": false,
@@ -933,8 +933,8 @@
           ]
         },
         {
-          "id": "sickn33/agentic-awesome-skills/mcp-builder-05e67f",
-          "score": 57,
+          "id": "sickn33/agentic-awesome-skills/mcp-tool-developer-737631",
+          "score": 56,
           "coverage": 0.39,
           "expected": false,
           "relevant": true,
@@ -953,12 +953,12 @@
         "mcp",
         "agent",
         "tools",
-        "sickn33-agentic-awesome-skills-mcp-tool-developer-737631",
-        "mcp-tool-developer",
+        "sickn33-agentic-awesome-skills-mcp-builder-05e67f",
+        "mcp-builder",
         "cheaper-inference-omniroute-cli-mcp-d93c28",
         "cli-mcp",
-        "sickn33-agentic-awesome-skills-mcp-builder-05e67f",
-        "mcp-builder"
+        "sickn33-agentic-awesome-skills-mcp-tool-developer-737631",
+        "mcp-tool-developer"
       ]
     },
     {
@@ -2109,19 +2109,18 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "github",
-        "rorkai/App-Store-Connect-CLI/release-asc-cli-595c6a"
+        "github"
       ],
-      "recommendation_count": 2,
+      "recommendation_count": 1,
       "capability_gap": true,
       "top1_score": 78,
       "expected_hits": 1,
       "signal_hits": 2,
       "anchor_signal_hits": 1,
-      "anchor_candidate_count": 2,
+      "anchor_candidate_count": 1,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 2,
+      "relevant_top3": 1,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -2141,31 +2140,13 @@
             "workflow",
             "repository"
           ]
-        },
-        {
-          "id": "rorkai/App-Store-Connect-CLI/release-asc-cli-595c6a",
-          "score": 60,
-          "coverage": 0.5,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 1,
-          "anchor_hits": 1,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "github",
-            "workflow",
-            "repository"
-          ]
         }
       ],
       "signals": [
         "github",
         "ci",
         "workflow",
-        "repository",
-        "rorkai-app-store-connect-cli-release-asc-cli-595c6a",
-        "release-asc-cli"
+        "repository"
       ]
     },
     {
@@ -2342,21 +2323,37 @@
       "tier": "coverage",
       "pass": false,
       "top3": [
+        "sickn33/agentic-awesome-skills/skill-security-audit-48c7c5",
         "garrytan/gbrain/mcp-access-bfadc8"
       ],
-      "recommendation_count": 1,
+      "recommendation_count": 2,
       "capability_gap": true,
-      "top1_score": 35,
+      "top1_score": 47,
       "expected_hits": 0,
       "signal_hits": 1,
       "anchor_signal_hits": 1,
-      "anchor_candidate_count": 1,
+      "anchor_candidate_count": 2,
       "candidate_evidence_failures": 0,
       "specificity_pass": false,
-      "relevant_top3": 1,
+      "relevant_top3": 2,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
+        {
+          "id": "sickn33/agentic-awesome-skills/skill-security-audit-48c7c5",
+          "score": 47,
+          "coverage": 0.39,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 1,
+          "anchor_hits": 1,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "audit",
+            "permissions"
+          ]
+        },
         {
           "id": "garrytan/gbrain/mcp-access-bfadc8",
           "score": 35,
@@ -2373,7 +2370,10 @@
         }
       ],
       "signals": [
+        "audit",
         "permissions",
+        "sickn33-agentic-awesome-skills-skill-security-audit-48c7c5",
+        "skill-security-audit",
         "garrytan-gbrain-mcp-access-bfadc8",
         "mcp-access"
       ]
@@ -2486,24 +2486,40 @@
       "pass": false,
       "top3": [
         "callstackincubator/agent-skills/agent-device-f62531",
+        "milind-soni/OpenMausBot/phone-harness-a191aa",
         "callstackincubator/agent-skills/assess-react-native-migration-43ffb6"
       ],
-      "recommendation_count": 2,
-      "capability_gap": true,
+      "recommendation_count": 3,
+      "capability_gap": false,
       "top1_score": 42,
       "expected_hits": 0,
       "signal_hits": 2,
       "anchor_signal_hits": 1,
-      "anchor_candidate_count": 2,
+      "anchor_candidate_count": 3,
       "candidate_evidence_failures": 0,
       "specificity_pass": false,
-      "relevant_top3": 2,
+      "relevant_top3": 3,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
         {
           "id": "callstackincubator/agent-skills/agent-device-f62531",
           "score": 42,
+          "coverage": 0.23,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 1,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "android",
+            "mobile"
+          ]
+        },
+        {
+          "id": "milind-soni/OpenMausBot/phone-harness-a191aa",
+          "score": 39,
           "coverage": 0.23,
           "expected": false,
           "relevant": true,
@@ -2537,6 +2553,8 @@
         "mobile",
         "callstackincubator-agent-skills-agent-device-f62531",
         "agent-device",
+        "milind-soni-openmausbot-phone-harness-a191aa",
+        "phone-harness",
         "callstackincubator-agent-skills-assess-react-native-migration-43ffb6",
         "assess-react-native-migration"
       ]
@@ -2628,19 +2646,18 @@
       "pass": true,
       "top3": [
         "github",
-        "nexu-io/open-design/github-dashboard-a45aef",
-        "rorkai/App-Store-Connect-CLI/triage-asc-issue-2e8e1e"
+        "nexu-io/open-design/github-dashboard-a45aef"
       ],
-      "recommendation_count": 3,
-      "capability_gap": false,
+      "recommendation_count": 2,
+      "capability_gap": true,
       "top1_score": 88,
       "expected_hits": 1,
       "signal_hits": 3,
       "anchor_signal_hits": 1,
-      "anchor_candidate_count": 3,
+      "anchor_candidate_count": 2,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 3,
+      "relevant_top3": 2,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -2680,23 +2697,6 @@
             "issues",
             "automation"
           ]
-        },
-        {
-          "id": "rorkai/App-Store-Connect-CLI/triage-asc-issue-2e8e1e",
-          "score": 71,
-          "coverage": 0.57,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 2,
-          "anchor_hits": 1,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "triage",
-            "github",
-            "issues",
-            "automation"
-          ]
         }
       ],
       "signals": [
@@ -2708,9 +2708,7 @@
         "automation",
         "requests",
         "nexu-io-open-design-github-dashboard-a45aef",
-        "github-dashboard",
-        "rorkai-app-store-connect-cli-triage-asc-issue-2e8e1e",
-        "triage-asc-issue"
+        "github-dashboard"
       ]
     },
     {
@@ -2781,13 +2779,13 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
+        "milind-soni/OpenMausBot/connected-app-pages-1a5dc0",
         "googleworkspace/cli/gws-calendar-03339c",
-        "googleworkspace/cli/gws-gmail-forward-382cf4",
         "googleworkspace/cli/gws-calendar-agenda-c125ff"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
-      "top1_score": 59,
+      "top1_score": 70,
       "expected_hits": 0,
       "signal_hits": 3,
       "anchor_signal_hits": 2,
@@ -2798,6 +2796,22 @@
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
+        {
+          "id": "milind-soni/OpenMausBot/connected-app-pages-1a5dc0",
+          "score": 70,
+          "coverage": 0.58,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 3,
+          "anchor_hits": 2,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "gmail",
+            "calendar",
+            "integration"
+          ]
+        },
         {
           "id": "googleworkspace/cli/gws-calendar-03339c",
           "score": 59,
@@ -2810,21 +2824,6 @@
           "identity_anchor_hits": 0,
           "signals": [
             "calendar",
-            "integration"
-          ]
-        },
-        {
-          "id": "googleworkspace/cli/gws-gmail-forward-382cf4",
-          "score": 54,
-          "coverage": 0.37,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 2,
-          "anchor_hits": 1,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "gmail",
             "integration"
           ]
         },
@@ -2845,13 +2844,13 @@
         }
       ],
       "signals": [
+        "gmail",
         "calendar",
         "integration",
+        "milind-soni-openmausbot-connected-app-pages-1a5dc0",
+        "connected-app-pages",
         "googleworkspace-cli-gws-calendar-03339c",
         "gws-calendar",
-        "gmail",
-        "googleworkspace-cli-gws-gmail-forward-382cf4",
-        "gws-gmail-forward",
         "googleworkspace-cli-gws-calendar-agenda-c125ff",
         "gws-calendar-agenda"
       ]
@@ -3317,7 +3316,7 @@
       "pass": true,
       "top3": [
         "remotion-dev/skills/remotion-best-practices",
-        "heygen-com/hyperframes/remotion-to-hyperframes-2b3c61",
+        "heygen-com/hyperframes/motion-doctrine",
         "remotion-dev/skills/remotion-multimedia"
       ],
       "recommendation_count": 3,
@@ -3350,8 +3349,8 @@
           ]
         },
         {
-          "id": "heygen-com/hyperframes/remotion-to-hyperframes-2b3c61",
-          "score": 79,
+          "id": "heygen-com/hyperframes/motion-doctrine",
+          "score": 77,
           "coverage": 0.75,
           "expected": false,
           "relevant": true,
@@ -3389,8 +3388,8 @@
         "remotion-dev-skills-remotion-best-practices",
         "remotion-best-practices",
         "animation",
-        "heygen-com-hyperframes-remotion-to-hyperframes-2b3c61",
-        "remotion-to-hyperframes",
+        "heygen-com-hyperframes-motion-doctrine",
+        "motion-doctrine",
         "remotion-dev-skills-remotion-multimedia",
         "remotion-multimedia"
       ]
@@ -3401,13 +3400,13 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "sickn33/agentic-awesome-skills/advanced-evaluation",
-        "sickn33/agentic-awesome-skills/analytics-product",
-        "sickn33/agentic-awesome-skills/rust-vectored-short-writes"
+        "sickn33/agentic-awesome-skills/rust-vectored-short-writes",
+        "mitsuhiko/agent-stuff/openscad",
+        "sickn33/agentic-awesome-skills/azure-communication-chat-java"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
-      "top1_score": 91,
+      "top1_score": 75,
       "expected_hits": 0,
       "signal_hits": 3,
       "anchor_signal_hits": 0,
@@ -3418,42 +3417,6 @@
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
-        {
-          "id": "sickn33/agentic-awesome-skills/advanced-evaluation",
-          "score": 91,
-          "coverage": 1,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 3,
-          "anchor_hits": 0,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "cad",
-            "industrial-design",
-            "industrial",
-            "product",
-            "cad"
-          ]
-        },
-        {
-          "id": "sickn33/agentic-awesome-skills/analytics-product",
-          "score": 91,
-          "coverage": 1,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 3,
-          "anchor_hits": 0,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "cad",
-            "industrial-design",
-            "industrial",
-            "product",
-            "cad"
-          ]
-        },
         {
           "id": "sickn33/agentic-awesome-skills/rust-vectored-short-writes",
           "score": 75,
@@ -3469,19 +3432,51 @@
             "industrial",
             "product"
           ]
+        },
+        {
+          "id": "mitsuhiko/agent-stuff/openscad",
+          "score": 68,
+          "coverage": 0.56,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 0,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "cad",
+            "industrial",
+            "cad"
+          ]
+        },
+        {
+          "id": "sickn33/agentic-awesome-skills/azure-communication-chat-java",
+          "score": 72,
+          "coverage": 0.67,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 0,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "industrial-design",
+            "industrial",
+            "product"
+          ]
         }
       ],
       "signals": [
-        "cad",
         "industrial-design",
         "industrial",
         "product",
-        "sickn33-agentic-awesome-skills-advanced-evaluation",
-        "advanced-evaluation",
-        "sickn33-agentic-awesome-skills-analytics-product",
-        "analytics-product",
         "sickn33-agentic-awesome-skills-rust-vectored-short-writes",
-        "rust-vectored-short-writes"
+        "rust-vectored-short-writes",
+        "cad",
+        "mitsuhiko-agent-stuff-openscad",
+        "openscad",
+        "sickn33-agentic-awesome-skills-azure-communication-chat-java",
+        "azure-communication-chat-java"
       ]
     }
   ]

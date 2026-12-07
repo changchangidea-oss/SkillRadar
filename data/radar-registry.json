@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-06T10:29:31.646Z",
+  "generatedAt": "2026-12-07T11:41:06.546Z",
   "version": 1,
-  "candidateCount": 48,
-  "activeCount": 48,
+  "candidateCount": 64,
+  "activeCount": 64,
   "candidates": [
     {
       "id": "sickn33/agentic-awesome-skills/high-end-visual-design",
@@ -27,13 +27,13 @@
         "typography",
         "layout"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "8e75463caaa83afa4d3b",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:07.708Z",
-      "lastSeenAt": "2026-12-06T10:29:07.708Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:43.459Z",
+      "seenDays": 2,
       "qualityScore": 81,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -77,109 +77,33 @@
           ]
         },
         {
-          "domainId": "architecture-design",
-          "domainName": "建筑设计",
-          "relevance": 61,
-          "matched": [
-            "architecture",
-            "design",
-            "spatial",
-            "3d",
-            "environment"
-          ]
-        },
-        {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
-          "relevance": 58,
+          "domainId": "ui-design",
+          "domainName": "UI设计",
+          "relevance": 54,
           "matched": [
             "design",
-            "brand",
-            "product",
-            "visual",
-            "motion"
-          ]
-        }
-      ],
-      "signalScore": 83,
-      "status": "active"
-    },
-    {
-      "id": "coreyhaines31/marketingskills/product-marketing",
-      "name": "product-marketing",
-      "slug": "product-marketing",
-      "source": "coreyhaines31/marketingskills",
-      "skillPath": "skills/product-marketing/SKILL.md",
-      "githubUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/product-marketing/SKILL.md",
-      "installUrl": "https://github.com/coreyhaines31/marketingskills",
-      "summary": "When the user wants to create or update the product marketing context doc (.agents/product-marketing.md), or asks what belongs in it or whether positioning or ICP is clear enough: product, ICP, positioning, competitors, customer language, brand voice. Use it before other marketing skills on a new project, when the audi",
-      "tags": [
-        "brand",
-        "campaign",
-        "product",
-        "motion",
-        "media"
-      ],
-      "repoStars": 64645,
-      "pushedAt": "2026-12-06T10:23:04Z",
-      "contentHash": "8dbccc22998b3cac194c",
-      "discovery": "github-radar",
-      "firstSeenAt": "2026-12-01T19:26:02.588Z",
-      "lastSeenAt": "2026-12-06T10:29:07.028Z",
-      "seenDays": 5,
-      "qualityScore": 88,
-      "maintenanceScore": 100,
-      "popularityScore": 100,
-      "security": "A",
-      "securityScore": 100,
-      "securityFindings": [],
-      "capabilities": {
-        "shell": false,
-        "network": false,
-        "secrets": false,
-        "packageInstall": false,
-        "filesystemWrite": false
-      },
-      "classifications": [
-        {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
-          "relevance": 53,
-          "matched": [
-            "brand",
-            "campaign",
-            "product",
-            "motion"
-          ]
-        },
-        {
-          "domainId": "fashion-design",
-          "domainName": "服装设计",
-          "relevance": 19,
-          "matched": [
-            "brand",
-            "campaign"
+            "ui",
+            "layout",
+            "typography",
+            "interaction",
+            "accessibility"
           ]
         },
         {
           "domainId": "digital-media-film",
           "domainName": "数媒影视",
-          "relevance": 16,
+          "relevance": 45,
           "matched": [
+            "digital",
             "media",
-            "motion"
-          ]
-        },
-        {
-          "domainId": "environmental-design",
-          "domainName": "环艺设计",
-          "relevance": 11,
-          "matched": [
-            "landscape"
+            "film",
+            "3d",
+            "motion",
+            "interaction"
           ]
         }
       ],
-      "signalScore": 80,
+      "signalScore": 84,
       "status": "active"
     },
     {
@@ -197,15 +121,16 @@
         "typography",
         "editorial",
         "color",
-        "design"
+        "design",
+        "ui"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "40d29cf4ad3318026920",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:10.339Z",
-      "lastSeenAt": "2026-12-06T10:29:10.339Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:46.332Z",
+      "seenDays": 2,
       "qualityScore": 81,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -233,16 +158,6 @@
           ]
         },
         {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
-          "relevance": 42,
-          "matched": [
-            "design",
-            "brand",
-            "visual"
-          ]
-        },
-        {
           "domainId": "fashion-design",
           "domainName": "服装设计",
           "relevance": 32,
@@ -262,92 +177,19 @@
             "ui",
             "typography"
           ]
-        }
-      ],
-      "signalScore": 80,
-      "status": "active"
-    },
-    {
-      "id": "sickn33/agentic-awesome-skills/editorial-design",
-      "name": "editorial-design",
-      "slug": "editorial-design",
-      "source": "sickn33/agentic-awesome-skills",
-      "skillPath": "plugins/agentic-awesome-skills-claude/skills/design-it/editorial-design/SKILL.md",
-      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/design-it/editorial-design/SKILL.md",
-      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-      "summary": "Web and App implementation guide for Editorial Design. Trigger when user wants a magazine-inspired layout, large headlines, and elegant typography pairing.",
-      "tags": [
-        "visual",
-        "typography",
-        "layout",
-        "editorial",
-        "color",
-        "design",
-        "ui"
-      ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
-      "contentHash": "ee430b61306cf2f7f9bb",
-      "discovery": "github-radar",
-      "firstSeenAt": "2026-12-06T10:29:11.840Z",
-      "lastSeenAt": "2026-12-06T10:29:11.841Z",
-      "seenDays": 1,
-      "qualityScore": 75,
-      "maintenanceScore": 100,
-      "popularityScore": 100,
-      "security": "A",
-      "securityScore": 100,
-      "securityFindings": [],
-      "capabilities": {
-        "shell": false,
-        "network": false,
-        "secrets": false,
-        "packageInstall": false,
-        "filesystemWrite": false
-      },
-      "classifications": [
-        {
-          "domainId": "visual-communication",
-          "domainName": "视觉传达",
-          "relevance": 64,
-          "matched": [
-            "visual",
-            "typography",
-            "layout",
-            "editorial",
-            "color"
-          ]
         },
         {
           "domainId": "operations-design",
           "domainName": "运营设计",
-          "relevance": 34,
+          "relevance": 24,
           "matched": [
             "design",
+            "brand",
             "visual"
-          ]
-        },
-        {
-          "domainId": "ui-design",
-          "domainName": "UI设计",
-          "relevance": 32,
-          "matched": [
-            "design",
-            "ui",
-            "layout",
-            "typography"
-          ]
-        },
-        {
-          "domainId": "architecture-design",
-          "domainName": "建筑设计",
-          "relevance": 26,
-          "matched": [
-            "design"
           ]
         }
       ],
-      "signalScore": 79,
+      "signalScore": 81,
       "status": "active"
     },
     {
@@ -371,13 +213,13 @@
         "accessibility",
         "product"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "fcd7885de024661d22fe",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:09.857Z",
-      "lastSeenAt": "2026-12-06T10:29:09.857Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:45.772Z",
+      "seenDays": 2,
       "qualityScore": 85,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -444,7 +286,93 @@
           ]
         }
       ],
-      "signalScore": 78,
+      "signalScore": 79,
+      "status": "active"
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills/editorial-design",
+      "name": "editorial-design",
+      "slug": "editorial-design",
+      "source": "sickn33/agentic-awesome-skills",
+      "skillPath": "plugins/agentic-awesome-skills-claude/skills/design-it/editorial-design/SKILL.md",
+      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/design-it/editorial-design/SKILL.md",
+      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+      "summary": "Web and App implementation guide for Editorial Design. Trigger when user wants a magazine-inspired layout, large headlines, and elegant typography pairing.",
+      "tags": [
+        "visual",
+        "typography",
+        "layout",
+        "editorial",
+        "color",
+        "design",
+        "ui"
+      ],
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
+      "contentHash": "ee430b61306cf2f7f9bb",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-06T10:29:11.840Z",
+      "lastSeenAt": "2026-12-07T11:40:47.937Z",
+      "seenDays": 2,
+      "qualityScore": 75,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "A",
+      "securityScore": 100,
+      "securityFindings": [],
+      "capabilities": {
+        "shell": false,
+        "network": false,
+        "secrets": false,
+        "packageInstall": false,
+        "filesystemWrite": false
+      },
+      "classifications": [
+        {
+          "domainId": "visual-communication",
+          "domainName": "视觉传达",
+          "relevance": 64,
+          "matched": [
+            "visual",
+            "typography",
+            "layout",
+            "editorial",
+            "color"
+          ]
+        },
+        {
+          "domainId": "ui-design",
+          "domainName": "UI设计",
+          "relevance": 32,
+          "matched": [
+            "design",
+            "ui",
+            "layout",
+            "typography"
+          ]
+        },
+        {
+          "domainId": "fashion-design",
+          "domainName": "服装设计",
+          "relevance": 24,
+          "matched": [
+            "design",
+            "color",
+            "visual"
+          ]
+        },
+        {
+          "domainId": "folk-art",
+          "domainName": "民间艺术",
+          "relevance": 21,
+          "matched": [
+            "art",
+            "color",
+            "visual"
+          ]
+        }
+      ],
+      "signalScore": 79,
       "status": "active"
     },
     {
@@ -462,21 +390,21 @@
         "typography",
         "layout",
         "color",
-        "design",
-        "product",
-        "motion",
         "experience",
+        "design",
         "ux",
+        "product",
         "research",
-        "accessibility"
+        "accessibility",
+        "ui"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "68113bc82639c04c75cb",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:15.210Z",
-      "lastSeenAt": "2026-12-06T10:29:15.210Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:52.057Z",
+      "seenDays": 2,
       "qualityScore": 85,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -510,18 +438,6 @@
           ]
         },
         {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
-          "relevance": 58,
-          "matched": [
-            "design",
-            "brand",
-            "product",
-            "visual",
-            "motion"
-          ]
-        },
-        {
           "domainId": "experience-design",
           "domainName": "体验设计",
           "relevance": 54,
@@ -545,9 +461,21 @@
             "typography",
             "accessibility"
           ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 40,
+          "matched": [
+            "design",
+            "brand",
+            "product",
+            "visual",
+            "motion"
+          ]
         }
       ],
-      "signalScore": 77,
+      "signalScore": 78,
       "status": "active"
     },
     {
@@ -564,15 +492,16 @@
         "brand",
         "typography",
         "color",
-        "design"
+        "design",
+        "ui"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "488834a57137c3f89423",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:10.493Z",
-      "lastSeenAt": "2026-12-06T10:29:10.493Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:46.559Z",
+      "seenDays": 2,
       "qualityScore": 81,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -599,16 +528,6 @@
           ]
         },
         {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
-          "relevance": 42,
-          "matched": [
-            "design",
-            "brand",
-            "visual"
-          ]
-        },
-        {
           "domainId": "fashion-design",
           "domainName": "服装设计",
           "relevance": 32,
@@ -627,6 +546,100 @@
             "design",
             "ui",
             "typography"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 24,
+          "matched": [
+            "design",
+            "brand",
+            "visual"
+          ]
+        }
+      ],
+      "signalScore": 77,
+      "status": "active"
+    },
+    {
+      "id": "heygen-com/hyperframes/style-sampling",
+      "name": "style-sampling",
+      "slug": "style-sampling",
+      "source": "heygen-com/hyperframes",
+      "skillPath": "skills/style-sampling/SKILL.md",
+      "githubUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/style-sampling/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes",
+      "summary": "Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True Crime - on the person's topic. Use for \"an episode of\", \"in the style of\", \"sample this style\", 「用这个风格做一集」. One video to copy is reverse-any-video.",
+      "tags": [
+        "video",
+        "design",
+        "film",
+        "storyboard",
+        "media",
+        "3d",
+        "brand"
+      ],
+      "repoStars": 96900,
+      "pushedAt": "2026-12-07T11:39:14Z",
+      "contentHash": "e53526e3561c6ca0e1cd",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-07T11:40:42.692Z",
+      "lastSeenAt": "2026-12-07T11:40:42.693Z",
+      "seenDays": 1,
+      "qualityScore": 88,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "A",
+      "securityScore": 100,
+      "securityFindings": [],
+      "capabilities": {
+        "shell": true,
+        "network": false,
+        "secrets": false,
+        "packageInstall": false,
+        "filesystemWrite": false
+      },
+      "classifications": [
+        {
+          "domainId": "video-design",
+          "domainName": "视频设计",
+          "relevance": 50,
+          "matched": [
+            "video",
+            "design",
+            "film",
+            "storyboard"
+          ]
+        },
+        {
+          "domainId": "digital-media-film",
+          "domainName": "数媒影视",
+          "relevance": 26,
+          "matched": [
+            "media",
+            "film",
+            "video",
+            "3d"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 24,
+          "matched": [
+            "design",
+            "brand",
+            "video"
+          ]
+        },
+        {
+          "domainId": "fashion-design",
+          "domainName": "服装设计",
+          "relevance": 16,
+          "matched": [
+            "design",
+            "brand"
           ]
         }
       ],
@@ -650,13 +663,13 @@
         "design",
         "ui"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "495586c7bf9fc9fd9994",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:11.695Z",
-      "lastSeenAt": "2026-12-06T10:29:11.695Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:47.756Z",
+      "seenDays": 2,
       "qualityScore": 75,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -683,15 +696,6 @@
           ]
         },
         {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
-          "relevance": 34,
-          "matched": [
-            "design",
-            "visual"
-          ]
-        },
-        {
           "domainId": "ui-design",
           "domainName": "UI设计",
           "relevance": 32,
@@ -703,15 +707,27 @@
           ]
         },
         {
-          "domainId": "architecture-design",
-          "domainName": "建筑设计",
-          "relevance": 26,
+          "domainId": "fashion-design",
+          "domainName": "服装设计",
+          "relevance": 24,
           "matched": [
-            "design"
+            "design",
+            "color",
+            "visual"
+          ]
+        },
+        {
+          "domainId": "folk-art",
+          "domainName": "民间艺术",
+          "relevance": 21,
+          "matched": [
+            "art",
+            "color",
+            "visual"
           ]
         }
       ],
-      "signalScore": 75,
+      "signalScore": 76,
       "status": "active"
     },
     {
@@ -731,13 +747,13 @@
         "design",
         "ui"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "c64cb48746d67f3f374d",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:12.024Z",
-      "lastSeenAt": "2026-12-06T10:29:12.024Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:48.144Z",
+      "seenDays": 2,
       "qualityScore": 75,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -764,15 +780,6 @@
           ]
         },
         {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
-          "relevance": 34,
-          "matched": [
-            "design",
-            "visual"
-          ]
-        },
-        {
           "domainId": "ui-design",
           "domainName": "UI设计",
           "relevance": 32,
@@ -784,11 +791,108 @@
           ]
         },
         {
-          "domainId": "architecture-design",
-          "domainName": "建筑设计",
-          "relevance": 26,
+          "domainId": "fashion-design",
+          "domainName": "服装设计",
+          "relevance": 24,
           "matched": [
-            "design"
+            "design",
+            "color",
+            "visual"
+          ]
+        },
+        {
+          "domainId": "folk-art",
+          "domainName": "民间艺术",
+          "relevance": 21,
+          "matched": [
+            "art",
+            "color",
+            "visual"
+          ]
+        }
+      ],
+      "signalScore": 76,
+      "status": "active"
+    },
+    {
+      "id": "heygen-com/hyperframes/reverse-any-video",
+      "name": "reverse-any-video",
+      "slug": "reverse-any-video",
+      "source": "heygen-com/hyperframes",
+      "skillPath": "skills/reverse-any-video/SKILL.md",
+      "githubUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/reverse-any-video/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes",
+      "summary": "Rebuild any video file as an editable HyperFrames project - motion graphics, talking heads, live action or AI-generated footage - checked against the original frame by frame. Use to reverse, recreate, remake, replicate or copy a video, or 「复刻这个视频」「照着这个视频做一个」.",
+      "tags": [
+        "video",
+        "motion",
+        "film",
+        "audio",
+        "brand",
+        "photo",
+        "media"
+      ],
+      "repoStars": 96900,
+      "pushedAt": "2026-12-07T11:39:14Z",
+      "contentHash": "9038cadd1a7b4090f990",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-07T11:40:42.296Z",
+      "lastSeenAt": "2026-12-07T11:40:42.296Z",
+      "seenDays": 1,
+      "qualityScore": 88,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "A",
+      "securityScore": 100,
+      "securityFindings": [],
+      "capabilities": {
+        "shell": false,
+        "network": false,
+        "secrets": false,
+        "packageInstall": false,
+        "filesystemWrite": false
+      },
+      "classifications": [
+        {
+          "domainId": "video-design",
+          "domainName": "视频设计",
+          "relevance": 47,
+          "matched": [
+            "video",
+            "motion",
+            "film",
+            "audio"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 32,
+          "matched": [
+            "brand",
+            "photo",
+            "video",
+            "motion"
+          ]
+        },
+        {
+          "domainId": "digital-media-film",
+          "domainName": "数媒影视",
+          "relevance": 29,
+          "matched": [
+            "media",
+            "film",
+            "video",
+            "motion"
+          ]
+        },
+        {
+          "domainId": "fashion-design",
+          "domainName": "服装设计",
+          "relevance": 16,
+          "matched": [
+            "photo",
+            "brand"
           ]
         }
       ],
@@ -814,13 +918,13 @@
         "layout",
         "accessibility"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "7e42298ff889461da83f",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:07.422Z",
-      "lastSeenAt": "2026-12-06T10:29:07.422Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:43.091Z",
+      "seenDays": 2,
       "qualityScore": 92,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -886,91 +990,86 @@
           ]
         }
       ],
-      "signalScore": 74,
+      "signalScore": 75,
       "status": "active"
     },
     {
-      "id": "sickn33/agentic-awesome-skills/brand-perception-psychologist",
-      "name": "brand-perception-psychologist",
-      "slug": "brand-perception-psychologist",
-      "source": "sickn33/agentic-awesome-skills",
-      "skillPath": "plugins/agentic-awesome-skills-claude/skills/brand-perception-psychologist/SKILL.md",
-      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/brand-perception-psychologist/SKILL.md",
-      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-      "summary": "Audit visual, verbal, and behavioral brand signals and propose alignment changes when market perception differs from the intended position.",
+      "id": "heygen-com/hyperframes/code-slice-hero",
+      "name": "code-slice-hero",
+      "slug": "code-slice-hero",
+      "source": "heygen-com/hyperframes",
+      "skillPath": "registry/blocks/code-slice-hero/SKILL.md",
+      "githubUrl": "https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/code-slice-hero/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes",
+      "summary": "A tiled headline surface flips cell by cell under a sweeping depth field to reveal the rear headline. HyperFrames block, 1920×1080, 8s, 18 variables.",
       "tags": [
-        "brand",
-        "product",
-        "visual",
+        "video",
+        "design",
         "motion",
-        "experience",
-        "ux",
-        "research"
+        "editing",
+        "visual",
+        "color"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
-      "contentHash": "4079e44634341f7c7816",
+      "repoStars": 96900,
+      "pushedAt": "2026-12-07T11:39:14Z",
+      "contentHash": "bb7e3a5c20ec318693ac",
       "discovery": "github-radar",
-      "firstSeenAt": "2026-12-06T10:29:11.168Z",
-      "lastSeenAt": "2026-12-06T10:29:11.168Z",
+      "firstSeenAt": "2026-12-07T11:40:36.751Z",
+      "lastSeenAt": "2026-12-07T11:40:36.751Z",
       "seenDays": 1,
-      "qualityScore": 85,
+      "qualityScore": 73,
       "maintenanceScore": 100,
       "popularityScore": 100,
-      "security": "B",
-      "securityScore": 88,
-      "securityFindings": [
-        {
-          "name": "network",
-          "severity": "medium",
-          "weight": 10
-        }
-      ],
+      "security": "A",
+      "securityScore": 100,
+      "securityFindings": [],
       "capabilities": {
-        "shell": false,
-        "network": true,
+        "shell": true,
+        "network": false,
         "secrets": false,
         "packageInstall": false,
         "filesystemWrite": false
       },
       "classifications": [
         {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
+          "domainId": "video-design",
+          "domainName": "视频设计",
           "relevance": 50,
           "matched": [
-            "brand",
-            "product",
+            "video",
+            "design",
+            "motion",
+            "editing"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 32,
+          "matched": [
+            "design",
             "visual",
+            "video",
             "motion"
-          ]
-        },
-        {
-          "domainId": "experience-design",
-          "domainName": "体验设计",
-          "relevance": 35,
-          "matched": [
-            "experience",
-            "ux",
-            "product",
-            "research"
-          ]
-        },
-        {
-          "domainId": "visual-communication",
-          "domainName": "视觉传达",
-          "relevance": 34,
-          "matched": [
-            "visual",
-            "brand"
           ]
         },
         {
           "domainId": "fashion-design",
           "domainName": "服装设计",
-          "relevance": 16,
+          "relevance": 24,
           "matched": [
-            "brand",
+            "design",
+            "color",
+            "visual"
+          ]
+        },
+        {
+          "domainId": "folk-art",
+          "domainName": "民间艺术",
+          "relevance": 21,
+          "matched": [
+            "art",
+            "color",
             "visual"
           ]
         }
@@ -979,103 +1078,252 @@
       "status": "active"
     },
     {
-      "id": "sickn33/agentic-awesome-skills/brand-vibes",
-      "name": "brand-vibes",
-      "slug": "brand-vibes",
-      "source": "sickn33/agentic-awesome-skills",
-      "skillPath": "plugins/agentic-awesome-skills-claude/skills/brand-vibes/SKILL.md",
-      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/brand-vibes/SKILL.md",
-      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-      "summary": "Apply a company's design language to a site from 66 brand profiles, or extract a brand's DNA into semantic tokens for Tailwind, CSS variables or shadcn.",
+      "id": "heygen-com/hyperframes/orbit-card",
+      "name": "orbit-card",
+      "slug": "orbit-card",
+      "source": "heygen-com/hyperframes",
+      "skillPath": "registry/blocks/orbit-card/SKILL.md",
+      "githubUrl": "https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/orbit-card/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes",
+      "summary": "A single feature card orbits a dot sphere on approved Blender camera motion. HyperFrames block, 1920×1080, 10s, 4 variables.",
       "tags": [
-        "visual",
-        "brand",
-        "typography",
-        "layout",
-        "color",
+        "video",
         "design",
-        "ui",
-        "design-system",
-        "accessibility",
-        "motion"
+        "motion",
+        "editing",
+        "visual",
+        "color"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
-      "contentHash": "9e8facdcdfed3491caa5",
+      "repoStars": 96900,
+      "pushedAt": "2026-12-07T11:39:14Z",
+      "contentHash": "13f6c7ec21ed5a45c706",
       "discovery": "github-radar",
-      "firstSeenAt": "2026-12-06T10:29:11.522Z",
-      "lastSeenAt": "2026-12-06T10:29:11.522Z",
+      "firstSeenAt": "2026-12-07T11:40:37.673Z",
+      "lastSeenAt": "2026-12-07T11:40:37.673Z",
       "seenDays": 1,
-      "qualityScore": 85,
+      "qualityScore": 73,
       "maintenanceScore": 100,
       "popularityScore": 100,
-      "security": "C",
-      "securityScore": 66,
-      "securityFindings": [
-        {
-          "name": "secret-access",
-          "severity": "high",
-          "weight": 18
-        },
-        {
-          "name": "network",
-          "severity": "medium",
-          "weight": 10
-        }
-      ],
+      "security": "A",
+      "securityScore": 100,
+      "securityFindings": [],
       "capabilities": {
-        "shell": false,
-        "network": true,
-        "secrets": true,
+        "shell": true,
+        "network": false,
+        "secrets": false,
         "packageInstall": false,
         "filesystemWrite": false
       },
       "classifications": [
         {
-          "domainId": "visual-communication",
-          "domainName": "视觉传达",
-          "relevance": 61,
+          "domainId": "video-design",
+          "domainName": "视频设计",
+          "relevance": 50,
           "matched": [
-            "visual",
-            "brand",
-            "typography",
-            "layout",
-            "color"
-          ]
-        },
-        {
-          "domainId": "ui-design",
-          "domainName": "UI设计",
-          "relevance": 54,
-          "matched": [
+            "video",
             "design",
-            "ui",
-            "design-system",
-            "layout",
-            "typography",
-            "accessibility"
+            "motion",
+            "editing"
           ]
         },
         {
           "domainId": "operations-design",
           "domainName": "运营设计",
-          "relevance": 50,
+          "relevance": 32,
           "matched": [
             "design",
-            "brand",
             "visual",
+            "video",
             "motion"
           ]
         },
         {
           "domainId": "fashion-design",
           "domainName": "服装设计",
-          "relevance": 32,
+          "relevance": 24,
           "matched": [
             "design",
             "color",
-            "brand",
             "visual"
+          ]
+        },
+        {
+          "domainId": "folk-art",
+          "domainName": "民间艺术",
+          "relevance": 21,
+          "matched": [
+            "art",
+            "color",
+            "visual"
+          ]
+        }
+      ],
+      "signalScore": 74,
+      "status": "active"
+    },
+    {
+      "id": "heygen-com/hyperframes/slideshow",
+      "name": "slideshow",
+      "slug": "slideshow",
+      "source": "heygen-com/hyperframes",
+      "skillPath": "skills/slideshow/SKILL.md",
+      "githubUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/slideshow/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes",
+      "summary": "Build a HyperFrames slideshow to present live - slides, fragment reveals, branching hotspots and presenter mode with speaker notes, served by `hyperframes present` - or turn an existing page into one. Use when the person wants a deck or presentation rather than a rendered video.",
+      "tags": [
+        "video",
+        "motion",
+        "audio",
+        "media",
+        "interaction",
+        "visual"
+      ],
+      "repoStars": 96900,
+      "pushedAt": "2026-12-07T11:39:14Z",
+      "contentHash": "d6f1cc17e75d86614ef5",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-07T11:40:42.477Z",
+      "lastSeenAt": "2026-12-07T11:40:42.477Z",
+      "seenDays": 1,
+      "qualityScore": 88,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "A",
+      "securityScore": 100,
+      "securityFindings": [],
+      "capabilities": {
+        "shell": false,
+        "network": false,
+        "secrets": false,
+        "packageInstall": false,
+        "filesystemWrite": false
+      },
+      "classifications": [
+        {
+          "domainId": "video-design",
+          "domainName": "视频设计",
+          "relevance": 42,
+          "matched": [
+            "video",
+            "motion",
+            "audio"
+          ]
+        },
+        {
+          "domainId": "digital-media-film",
+          "domainName": "数媒影视",
+          "relevance": 35,
+          "matched": [
+            "media",
+            "video",
+            "motion",
+            "interaction"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 24,
+          "matched": [
+            "visual",
+            "video",
+            "motion"
+          ]
+        },
+        {
+          "domainId": "ui-design",
+          "domainName": "UI设计",
+          "relevance": 16,
+          "matched": [
+            "ui",
+            "interaction"
+          ]
+        }
+      ],
+      "signalScore": 74,
+      "status": "active"
+    },
+    {
+      "id": "heygen-com/hyperframes/oversized-cursor",
+      "name": "oversized-cursor",
+      "slug": "oversized-cursor",
+      "source": "heygen-com/hyperframes",
+      "skillPath": ".agents/skills/oversized-cursor/SKILL.md",
+      "githubUrl": "https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/oversized-cursor/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes",
+      "summary": "House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action, when kicking off a UI scene, when igniting a morph/transition/typing run with a click, or when a scene reads as static, dead, or stale and needs a cheap high-yield source of motion",
+      "tags": [
+        "video",
+        "design",
+        "motion",
+        "film",
+        "brand",
+        "product",
+        "media"
+      ],
+      "repoStars": 96900,
+      "pushedAt": "2026-12-07T11:39:14Z",
+      "contentHash": "a176b1f251c37908a3a4",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-07T11:40:33.864Z",
+      "lastSeenAt": "2026-12-07T11:40:33.864Z",
+      "seenDays": 1,
+      "qualityScore": 73,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "A",
+      "securityScore": 100,
+      "securityFindings": [],
+      "capabilities": {
+        "shell": false,
+        "network": false,
+        "secrets": false,
+        "packageInstall": false,
+        "filesystemWrite": false
+      },
+      "classifications": [
+        {
+          "domainId": "video-design",
+          "domainName": "视频设计",
+          "relevance": 47,
+          "matched": [
+            "video",
+            "design",
+            "motion",
+            "film"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 40,
+          "matched": [
+            "design",
+            "brand",
+            "product",
+            "video",
+            "motion"
+          ]
+        },
+        {
+          "domainId": "digital-media-film",
+          "domainName": "数媒影视",
+          "relevance": 29,
+          "matched": [
+            "media",
+            "film",
+            "video",
+            "motion"
+          ]
+        },
+        {
+          "domainId": "visual-communication",
+          "domainName": "视觉传达",
+          "relevance": 24,
+          "matched": [
+            "brand",
+            "vector",
+            "color"
           ]
         }
       ],
@@ -1083,89 +1331,85 @@
       "status": "active"
     },
     {
-      "id": "sickn33/agentic-awesome-skills/ab-test-setup",
-      "name": "ab-test-setup",
-      "slug": "ab-test-setup",
-      "source": "sickn33/agentic-awesome-skills",
-      "skillPath": "plugins/aasb-aas-ai-product-evaluation-ops/skills/ab-test-setup/SKILL.md",
-      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/aasb-aas-ai-product-evaluation-ops/skills/ab-test-setup/SKILL.md",
-      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-      "summary": "Use when designing an A/B or split test: define the hypothesis, control and variants, estimate sample size, verify tracking, and predeclare metrics and stopping rules.",
+      "id": "heygen-com/hyperframes/hyperframes-registry",
+      "name": "hyperframes-registry",
+      "slug": "hyperframes-registry",
+      "source": "heygen-com/hyperframes",
+      "skillPath": "skills/hyperframes-registry/SKILL.md",
+      "githubUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-registry/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes",
+      "summary": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named visual (CRT scanlines, glitch, film grain, a chart); also for hyperframes add and catalog.",
       "tags": [
-        "design",
+        "brand",
         "product",
-        "research",
-        "interaction",
-        "usability",
-        "campaign",
-        "ui"
+        "visual",
+        "video",
+        "motion",
+        "film",
+        "editorial"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
-      "contentHash": "f5a16d277826a0b8c2cb",
+      "repoStars": 96900,
+      "pushedAt": "2026-12-07T11:39:14Z",
+      "contentHash": "dc17b1d44ad2cf992e5a",
       "discovery": "github-radar",
-      "firstSeenAt": "2026-12-06T10:29:30.595Z",
-      "lastSeenAt": "2026-12-06T10:29:30.595Z",
+      "firstSeenAt": "2026-12-07T11:40:39.121Z",
+      "lastSeenAt": "2026-12-07T11:40:39.121Z",
       "seenDays": 1,
-      "qualityScore": 85,
+      "qualityScore": 88,
       "maintenanceScore": 100,
       "popularityScore": 100,
-      "security": "B",
-      "securityScore": 88,
-      "securityFindings": [
-        {
-          "name": "network",
-          "severity": "medium",
-          "weight": 10
-        }
-      ],
+      "security": "A",
+      "securityScore": 100,
+      "securityFindings": [],
       "capabilities": {
-        "shell": false,
-        "network": true,
+        "shell": true,
+        "network": false,
         "secrets": false,
         "packageInstall": false,
         "filesystemWrite": false
       },
       "classifications": [
         {
-          "domainId": "experience-design",
-          "domainName": "体验设计",
-          "relevance": 49,
-          "matched": [
-            "design",
-            "product",
-            "research",
-            "interaction",
-            "usability"
-          ]
-        },
-        {
           "domainId": "operations-design",
           "domainName": "运营设计",
-          "relevance": 45,
+          "relevance": 40,
           "matched": [
-            "design",
-            "campaign",
-            "product"
+            "brand",
+            "product",
+            "visual",
+            "video",
+            "motion"
           ]
         },
         {
-          "domainId": "ui-design",
-          "domainName": "UI设计",
-          "relevance": 24,
+          "domainId": "video-design",
+          "domainName": "视频设计",
+          "relevance": 39,
           "matched": [
-            "design",
-            "ui",
-            "interaction"
+            "video",
+            "motion",
+            "film"
           ]
         },
         {
-          "domainId": "fashion-design",
-          "domainName": "服装设计",
-          "relevance": 19,
+          "domainId": "visual-communication",
+          "domainName": "视觉传达",
+          "relevance": 27,
           "matched": [
-            "design",
-            "campaign"
+            "visual",
+            "brand",
+            "editorial"
+          ]
+        },
+        {
+          "domainId": "digital-media-film",
+          "domainName": "数媒影视",
+          "relevance": 26,
+          "matched": [
+            "film",
+            "video",
+            "3d",
+            "motion"
           ]
         }
       ],
@@ -1191,13 +1435,13 @@
         "art",
         "pattern"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "db8e7f9b8e4c60226280",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:08.704Z",
-      "lastSeenAt": "2026-12-06T10:29:08.704Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:44.320Z",
+      "seenDays": 2,
       "qualityScore": 81,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -1255,7 +1499,111 @@
           ]
         }
       ],
-      "signalScore": 72,
+      "signalScore": 73,
+      "status": "active"
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills/brand-vibes",
+      "name": "brand-vibes",
+      "slug": "brand-vibes",
+      "source": "sickn33/agentic-awesome-skills",
+      "skillPath": "plugins/agentic-awesome-skills-claude/skills/brand-vibes/SKILL.md",
+      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/brand-vibes/SKILL.md",
+      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+      "summary": "Apply a company's design language to a site from 66 brand profiles, or extract a brand's DNA into semantic tokens for Tailwind, CSS variables or shadcn.",
+      "tags": [
+        "visual",
+        "brand",
+        "typography",
+        "layout",
+        "color",
+        "design",
+        "ui",
+        "design-system",
+        "accessibility",
+        "motion"
+      ],
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
+      "contentHash": "9e8facdcdfed3491caa5",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-06T10:29:11.522Z",
+      "lastSeenAt": "2026-12-07T11:40:47.571Z",
+      "seenDays": 2,
+      "qualityScore": 85,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "C",
+      "securityScore": 66,
+      "securityFindings": [
+        {
+          "name": "secret-access",
+          "severity": "high",
+          "weight": 18
+        },
+        {
+          "name": "network",
+          "severity": "medium",
+          "weight": 10
+        }
+      ],
+      "capabilities": {
+        "shell": false,
+        "network": true,
+        "secrets": true,
+        "packageInstall": false,
+        "filesystemWrite": false
+      },
+      "classifications": [
+        {
+          "domainId": "visual-communication",
+          "domainName": "视觉传达",
+          "relevance": 61,
+          "matched": [
+            "visual",
+            "brand",
+            "typography",
+            "layout",
+            "color"
+          ]
+        },
+        {
+          "domainId": "ui-design",
+          "domainName": "UI设计",
+          "relevance": 54,
+          "matched": [
+            "design",
+            "ui",
+            "design-system",
+            "layout",
+            "typography",
+            "accessibility"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 32,
+          "matched": [
+            "design",
+            "brand",
+            "visual",
+            "motion"
+          ]
+        },
+        {
+          "domainId": "fashion-design",
+          "domainName": "服装设计",
+          "relevance": 32,
+          "matched": [
+            "design",
+            "color",
+            "brand",
+            "visual"
+          ]
+        }
+      ],
+      "signalScore": 73,
       "status": "active"
     },
     {
@@ -1280,13 +1628,13 @@
         "experience",
         "mobile"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "551f3871e81762d5e7f6",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:14.428Z",
-      "lastSeenAt": "2026-12-06T10:29:14.428Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:51.041Z",
+      "seenDays": 2,
       "qualityScore": 81,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -1345,43 +1693,119 @@
           ]
         },
         {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
-          "relevance": 42,
+          "domainId": "environmental-design",
+          "domainName": "环艺设计",
+          "relevance": 41,
           "matched": [
             "design",
-            "brand",
-            "visual"
+            "environment",
+            "architecture",
+            "rendering"
           ]
         }
       ],
-      "signalScore": 72,
+      "signalScore": 73,
       "status": "active"
     },
     {
-      "id": "sickn33/agentic-awesome-skills/nexrad-radar-visualization",
-      "name": "nexrad-radar-visualization",
-      "slug": "nexrad-radar-visualization",
-      "source": "sickn33/agentic-awesome-skills",
-      "skillPath": "plugins/agentic-awesome-skills-claude/skills/nexrad-radar-visualization/SKILL.md",
-      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/nexrad-radar-visualization/SKILL.md",
-      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-      "summary": "Plot NEXRAD Level II/III site scans and decoded radar mosaics with correct radar geometry, map grids, units, quality masks, timestamps, and provenance.",
+      "id": "heygen-com/hyperframes/cut-the-curve",
+      "name": "cut-the-curve",
+      "slug": "cut-the-curve",
+      "source": "heygen-com/hyperframes",
+      "skillPath": ".agents/skills/cut-the-curve/SKILL.md",
+      "githubUrl": "https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/cut-the-curve/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes",
+      "summary": "The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-scene techniques — waterfall ENTRY (staggered arrival cascades for title cards / segment openers) and the nudge curve (slow-fast-slow three-phase group slides). Cove",
       "tags": [
-        "visual",
-        "vector",
-        "color",
-        "product",
-        "environmental",
-        "environment",
-        "spatial"
+        "video",
+        "motion",
+        "film"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
-      "contentHash": "a66f0ee3b4e4e48aafcd",
+      "repoStars": 96900,
+      "pushedAt": "2026-12-07T11:39:14Z",
+      "contentHash": "542ec8ca6bd798556aa2",
       "discovery": "github-radar",
-      "firstSeenAt": "2026-12-06T10:29:13.590Z",
-      "lastSeenAt": "2026-12-06T10:29:13.590Z",
+      "firstSeenAt": "2026-12-07T11:40:32.935Z",
+      "lastSeenAt": "2026-12-07T11:40:32.935Z",
+      "seenDays": 1,
+      "qualityScore": 81,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "A",
+      "securityScore": 100,
+      "securityFindings": [],
+      "capabilities": {
+        "shell": false,
+        "network": false,
+        "secrets": false,
+        "packageInstall": false,
+        "filesystemWrite": false
+      },
+      "classifications": [
+        {
+          "domainId": "video-design",
+          "domainName": "视频设计",
+          "relevance": 39,
+          "matched": [
+            "video",
+            "motion",
+            "film"
+          ]
+        },
+        {
+          "domainId": "digital-media-film",
+          "domainName": "数媒影视",
+          "relevance": 21,
+          "matched": [
+            "film",
+            "video",
+            "motion"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 16,
+          "matched": [
+            "video",
+            "motion"
+          ]
+        },
+        {
+          "domainId": "industrial-design",
+          "domainName": "工业设计",
+          "relevance": 16,
+          "matched": [
+            "cad",
+            "rendering"
+          ]
+        }
+      ],
+      "signalScore": 71,
+      "status": "active"
+    },
+    {
+      "id": "heygen-com/hyperframes/canopy-part-title",
+      "name": "canopy-part-title",
+      "slug": "canopy-part-title",
+      "source": "heygen-com/hyperframes",
+      "skillPath": "registry/blocks/canopy-part-title/SKILL.md",
+      "githubUrl": "https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/canopy-part-title/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes",
+      "summary": "Leaves sweep through the frame and part to reveal the headline. HyperFrames block, 1920×1080, 12s, 11 variables.",
+      "tags": [
+        "video",
+        "design",
+        "editing",
+        "visual",
+        "color"
+      ],
+      "repoStars": 96900,
+      "pushedAt": "2026-12-07T11:39:14Z",
+      "contentHash": "18aad41c4b11e0dc1470",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-07T11:40:36.283Z",
+      "lastSeenAt": "2026-12-07T11:40:36.283Z",
       "seenDays": 1,
       "qualityScore": 85,
       "maintenanceScore": 100,
@@ -1396,7 +1820,7 @@
         }
       ],
       "capabilities": {
-        "shell": false,
+        "shell": true,
         "network": true,
         "secrets": false,
         "packageInstall": false,
@@ -1404,40 +1828,129 @@
       },
       "classifications": [
         {
-          "domainId": "visual-communication",
-          "domainName": "视觉传达",
+          "domainId": "video-design",
+          "domainName": "视频设计",
           "relevance": 42,
           "matched": [
+            "video",
+            "design",
+            "editing"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 24,
+          "matched": [
+            "design",
             "visual",
-            "vector",
+            "video"
+          ]
+        },
+        {
+          "domainId": "fashion-design",
+          "domainName": "服装设计",
+          "relevance": 24,
+          "matched": [
+            "design",
+            "color",
+            "visual"
+          ]
+        },
+        {
+          "domainId": "arts-crafts",
+          "domainName": "工艺美术",
+          "relevance": 21,
+          "matched": [
+            "arts",
+            "color",
+            "visual"
+          ]
+        }
+      ],
+      "signalScore": 71,
+      "status": "active"
+    },
+    {
+      "id": "heygen-com/hyperframes/wireframe-portal-title",
+      "name": "wireframe-portal-title",
+      "slug": "wireframe-portal-title",
+      "source": "heygen-com/hyperframes",
+      "skillPath": "registry/blocks/wireframe-portal-title/SKILL.md",
+      "githubUrl": "https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/wireframe-portal-title/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes",
+      "summary": "A wireframe portal bursts open, the title comes through, then its letters swap into a second phrase. HyperFrames block, 1920×1080, 8s, 9 variables.",
+      "tags": [
+        "video",
+        "design",
+        "editing",
+        "visual",
+        "layout",
+        "color"
+      ],
+      "repoStars": 96900,
+      "pushedAt": "2026-12-07T11:39:14Z",
+      "contentHash": "dd25373ef29288d64847",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-07T11:40:37.844Z",
+      "lastSeenAt": "2026-12-07T11:40:37.844Z",
+      "seenDays": 1,
+      "qualityScore": 85,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "B",
+      "securityScore": 88,
+      "securityFindings": [
+        {
+          "name": "network",
+          "severity": "medium",
+          "weight": 10
+        }
+      ],
+      "capabilities": {
+        "shell": true,
+        "network": true,
+        "secrets": false,
+        "packageInstall": false,
+        "filesystemWrite": false
+      },
+      "classifications": [
+        {
+          "domainId": "video-design",
+          "domainName": "视频设计",
+          "relevance": 42,
+          "matched": [
+            "video",
+            "design",
+            "editing"
+          ]
+        },
+        {
+          "domainId": "visual-communication",
+          "domainName": "视觉传达",
+          "relevance": 24,
+          "matched": [
+            "visual",
+            "layout",
             "color"
           ]
         },
         {
           "domainId": "operations-design",
           "domainName": "运营设计",
-          "relevance": 34,
-          "matched": [
-            "product",
-            "visual"
-          ]
-        },
-        {
-          "domainId": "environmental-design",
-          "domainName": "环艺设计",
-          "relevance": 30,
-          "matched": [
-            "environmental",
-            "environment",
-            "spatial"
-          ]
-        },
-        {
-          "domainId": "arts-crafts",
-          "domainName": "工艺美术",
           "relevance": 24,
           "matched": [
-            "vector",
+            "design",
+            "visual",
+            "video"
+          ]
+        },
+        {
+          "domainId": "fashion-design",
+          "domainName": "服装设计",
+          "relevance": 24,
+          "matched": [
+            "design",
             "color",
             "visual"
           ]
@@ -1467,13 +1980,13 @@
         "product",
         "mobile"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "97cd2bfaf8557a20adf2",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:09.689Z",
-      "lastSeenAt": "2026-12-06T10:29:09.690Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:45.581Z",
+      "seenDays": 2,
       "qualityScore": 85,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -1545,7 +2058,7 @@
           ]
         }
       ],
-      "signalScore": 70,
+      "signalScore": 71,
       "status": "active"
     },
     {
@@ -1566,13 +2079,13 @@
         "ui",
         "design-system"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "5192161a6ce8e8089b48",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:11.351Z",
-      "lastSeenAt": "2026-12-06T10:29:11.351Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:47.359Z",
+      "seenDays": 2,
       "qualityScore": 85,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -1622,15 +2135,6 @@
           ]
         },
         {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
-          "relevance": 34,
-          "matched": [
-            "design",
-            "brand"
-          ]
-        },
-        {
           "domainId": "fashion-design",
           "domainName": "服装设计",
           "relevance": 24,
@@ -1638,6 +2142,467 @@
             "design",
             "color",
             "brand"
+          ]
+        },
+        {
+          "domainId": "video-design",
+          "domainName": "视频设计",
+          "relevance": 19,
+          "matched": [
+            "design",
+            "typography"
+          ]
+        }
+      ],
+      "signalScore": 71,
+      "status": "active"
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills/nexrad-radar-visualization",
+      "name": "nexrad-radar-visualization",
+      "slug": "nexrad-radar-visualization",
+      "source": "sickn33/agentic-awesome-skills",
+      "skillPath": "plugins/agentic-awesome-skills-claude/skills/nexrad-radar-visualization/SKILL.md",
+      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/nexrad-radar-visualization/SKILL.md",
+      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+      "summary": "Plot NEXRAD Level II/III site scans and decoded radar mosaics with correct radar geometry, map grids, units, quality masks, timestamps, and provenance.",
+      "tags": [
+        "visual",
+        "vector",
+        "color",
+        "environmental",
+        "environment",
+        "spatial"
+      ],
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
+      "contentHash": "a66f0ee3b4e4e48aafcd",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-06T10:29:13.590Z",
+      "lastSeenAt": "2026-12-07T11:40:50.072Z",
+      "seenDays": 2,
+      "qualityScore": 85,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "B",
+      "securityScore": 88,
+      "securityFindings": [
+        {
+          "name": "network",
+          "severity": "medium",
+          "weight": 10
+        }
+      ],
+      "capabilities": {
+        "shell": false,
+        "network": true,
+        "secrets": false,
+        "packageInstall": false,
+        "filesystemWrite": false
+      },
+      "classifications": [
+        {
+          "domainId": "visual-communication",
+          "domainName": "视觉传达",
+          "relevance": 42,
+          "matched": [
+            "visual",
+            "vector",
+            "color"
+          ]
+        },
+        {
+          "domainId": "environmental-design",
+          "domainName": "环艺设计",
+          "relevance": 30,
+          "matched": [
+            "environmental",
+            "environment",
+            "spatial"
+          ]
+        },
+        {
+          "domainId": "arts-crafts",
+          "domainName": "工艺美术",
+          "relevance": 24,
+          "matched": [
+            "vector",
+            "color",
+            "visual"
+          ]
+        },
+        {
+          "domainId": "folk-art",
+          "domainName": "民间艺术",
+          "relevance": 24,
+          "matched": [
+            "color",
+            "vector",
+            "visual"
+          ]
+        }
+      ],
+      "signalScore": 71,
+      "status": "active"
+    },
+    {
+      "id": "heygen-com/hyperframes/captions-overlay",
+      "name": "captions-overlay",
+      "slug": "captions-overlay",
+      "source": "heygen-com/hyperframes",
+      "skillPath": ".agents/skills/captions-overlay/SKILL.md",
+      "githubUrl": "https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/captions-overlay/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes",
+      "summary": "Overlay doctrine for captions in HyperFrames videos — the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY composited on top of the film, never a reserved bottom band you shift content up to avoid. Load when adding captions/subtitles to a talking-head or launch video, when deciding whether ",
+      "tags": [
+        "video",
+        "design",
+        "film",
+        "visual",
+        "ui",
+        "layout"
+      ],
+      "repoStars": 96900,
+      "pushedAt": "2026-12-07T11:39:14Z",
+      "contentHash": "95edff863c75088bb9f6",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-07T11:40:32.196Z",
+      "lastSeenAt": "2026-12-07T11:40:32.197Z",
+      "seenDays": 1,
+      "qualityScore": 73,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "A",
+      "securityScore": 100,
+      "securityFindings": [],
+      "capabilities": {
+        "shell": false,
+        "network": false,
+        "secrets": false,
+        "packageInstall": false,
+        "filesystemWrite": false
+      },
+      "classifications": [
+        {
+          "domainId": "video-design",
+          "domainName": "视频设计",
+          "relevance": 39,
+          "matched": [
+            "video",
+            "design",
+            "film"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 24,
+          "matched": [
+            "design",
+            "visual",
+            "video"
+          ]
+        },
+        {
+          "domainId": "ui-design",
+          "domainName": "UI设计",
+          "relevance": 21,
+          "matched": [
+            "design",
+            "ui",
+            "layout"
+          ]
+        },
+        {
+          "domainId": "environmental-design",
+          "domainName": "环艺设计",
+          "relevance": 19,
+          "matched": [
+            "design",
+            "landscape"
+          ]
+        }
+      ],
+      "signalScore": 70,
+      "status": "active"
+    },
+    {
+      "id": "heygen-com/hyperframes/changelog-video",
+      "name": "changelog-video",
+      "slug": "changelog-video",
+      "source": "heygen-com/hyperframes",
+      "skillPath": ".agents/skills/changelog-video/SKILL.md",
+      "githubUrl": "https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/changelog-video/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes",
+      "summary": "Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey captions). Use when the user provides a changelog/digest markdown and wants the weekly video, or says \"changelog video\". Self-contained — fonts, background, lexi",
+      "tags": [
+        "video",
+        "design",
+        "motion",
+        "audio",
+        "brand",
+        "product",
+        "visual",
+        "layout",
+        "editorial"
+      ],
+      "repoStars": 96900,
+      "pushedAt": "2026-12-07T11:39:14Z",
+      "contentHash": "b0626741e60f7a296a1f",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-07T11:40:32.747Z",
+      "lastSeenAt": "2026-12-07T11:40:32.747Z",
+      "seenDays": 1,
+      "qualityScore": 92,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "C",
+      "securityScore": 66,
+      "securityFindings": [
+        {
+          "name": "secret-access",
+          "severity": "high",
+          "weight": 18
+        },
+        {
+          "name": "filesystem-write",
+          "severity": "medium",
+          "weight": 9
+        }
+      ],
+      "capabilities": {
+        "shell": true,
+        "network": false,
+        "secrets": true,
+        "packageInstall": false,
+        "filesystemWrite": true
+      },
+      "classifications": [
+        {
+          "domainId": "video-design",
+          "domainName": "视频设计",
+          "relevance": 50,
+          "matched": [
+            "video",
+            "design",
+            "motion",
+            "audio"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 48,
+          "matched": [
+            "design",
+            "brand",
+            "product",
+            "visual",
+            "video",
+            "motion"
+          ]
+        },
+        {
+          "domainId": "visual-communication",
+          "domainName": "视觉传达",
+          "relevance": 35,
+          "matched": [
+            "visual",
+            "brand",
+            "layout",
+            "editorial"
+          ]
+        },
+        {
+          "domainId": "folk-art",
+          "domainName": "民间艺术",
+          "relevance": 29,
+          "matched": [
+            "art",
+            "pattern",
+            "visual",
+            "craft"
+          ]
+        }
+      ],
+      "signalScore": 70,
+      "status": "active"
+    },
+    {
+      "id": "heygen-com/hyperframes/figma",
+      "name": "figma",
+      "slug": "figma",
+      "source": "heygen-com/hyperframes",
+      "skillPath": "skills/figma/SKILL.md",
+      "githubUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/figma/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes",
+      "summary": "Bring Figma into a HyperFrames video - rendered assets, brand tokens, components, storyboard frames as reconstructed motion (frames read as states, not slides), shaders and connector-assisted motion. Use when the person asks to use a Figma design, frame, logo or brand in a video; a bare figma.com link is not that ask.",
+      "tags": [
+        "video",
+        "design",
+        "motion",
+        "storyboard",
+        "brand",
+        "product",
+        "media",
+        "interaction"
+      ],
+      "repoStars": 96900,
+      "pushedAt": "2026-12-07T11:39:14Z",
+      "contentHash": "af8c3893a1dc775baee7",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-07T11:40:38.748Z",
+      "lastSeenAt": "2026-12-07T11:40:38.748Z",
+      "seenDays": 1,
+      "qualityScore": 85,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "C",
+      "securityScore": 66,
+      "securityFindings": [
+        {
+          "name": "secret-access",
+          "severity": "high",
+          "weight": 18
+        }
+      ],
+      "capabilities": {
+        "shell": true,
+        "network": false,
+        "secrets": true,
+        "packageInstall": false,
+        "filesystemWrite": false
+      },
+      "classifications": [
+        {
+          "domainId": "video-design",
+          "domainName": "视频设计",
+          "relevance": 53,
+          "matched": [
+            "video",
+            "design",
+            "motion",
+            "storyboard"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 40,
+          "matched": [
+            "design",
+            "brand",
+            "product",
+            "video",
+            "motion"
+          ]
+        },
+        {
+          "domainId": "digital-media-film",
+          "domainName": "数媒影视",
+          "relevance": 35,
+          "matched": [
+            "media",
+            "video",
+            "motion",
+            "interaction"
+          ]
+        },
+        {
+          "domainId": "ui-design",
+          "domainName": "UI设计",
+          "relevance": 32,
+          "matched": [
+            "design",
+            "ui",
+            "interaction",
+            "figma"
+          ]
+        }
+      ],
+      "signalScore": 70,
+      "status": "active"
+    },
+    {
+      "id": "heygen-com/hyperframes/hyperframes-cli",
+      "name": "hyperframes-cli",
+      "slug": "hyperframes-cli",
+      "source": "heygen-com/hyperframes",
+      "skillPath": "skills/hyperframes-cli/SKILL.md",
+      "githubUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-cli/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes",
+      "summary": "HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and recover from failures.",
+      "tags": [
+        "video",
+        "film",
+        "audio",
+        "media",
+        "layout",
+        "color"
+      ],
+      "repoStars": 96900,
+      "pushedAt": "2026-12-07T11:39:14Z",
+      "contentHash": "a1c6605f1eac6e014508",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-07T11:40:38.924Z",
+      "lastSeenAt": "2026-12-07T11:40:38.924Z",
+      "seenDays": 1,
+      "qualityScore": 88,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "B",
+      "securityScore": 88,
+      "securityFindings": [
+        {
+          "name": "deploy",
+          "severity": "medium",
+          "weight": 7
+        }
+      ],
+      "capabilities": {
+        "shell": false,
+        "network": false,
+        "secrets": false,
+        "packageInstall": false,
+        "filesystemWrite": false
+      },
+      "classifications": [
+        {
+          "domainId": "video-design",
+          "domainName": "视频设计",
+          "relevance": 39,
+          "matched": [
+            "video",
+            "film",
+            "audio"
+          ]
+        },
+        {
+          "domainId": "digital-media-film",
+          "domainName": "数媒影视",
+          "relevance": 21,
+          "matched": [
+            "media",
+            "film",
+            "video"
+          ]
+        },
+        {
+          "domainId": "visual-communication",
+          "domainName": "视觉传达",
+          "relevance": 16,
+          "matched": [
+            "layout",
+            "color"
+          ]
+        },
+        {
+          "domainId": "ui-design",
+          "domainName": "UI设计",
+          "relevance": 13,
+          "matched": [
+            "ui",
+            "layout"
           ]
         }
       ],
@@ -1658,13 +2623,13 @@
         "campaign",
         "environment"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "a68629cafba43016489e",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:07.565Z",
-      "lastSeenAt": "2026-12-06T10:29:07.565Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:43.271Z",
+      "seenDays": 2,
       "qualityScore": 88,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -1712,30 +2677,34 @@
           ]
         }
       ],
-      "signalScore": 69,
+      "signalScore": 70,
       "status": "active"
     },
     {
-      "id": "sickn33/agentic-awesome-skills/geo-brand-mentions",
-      "name": "geo-brand-mentions",
-      "slug": "geo-brand-mentions",
-      "source": "sickn33/agentic-awesome-skills",
-      "skillPath": "plugins/agentic-awesome-skills-claude/skills/geo-brand-mentions/SKILL.md",
-      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/geo-brand-mentions/SKILL.md",
-      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-      "summary": "Brand mention and authority scanner for AI visibility.",
+      "id": "heygen-com/hyperframes/glass-shard-title",
+      "name": "glass-shard-title",
+      "slug": "glass-shard-title",
+      "source": "heygen-com/hyperframes",
+      "skillPath": "registry/blocks/glass-shard-title/SKILL.md",
+      "githubUrl": "https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/glass-shard-title/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes",
+      "summary": "Glass shards fly in through fog and tile themselves into the headline. HyperFrames block, 1920×1080, 12.16s, 19 variables.",
       "tags": [
-        "brand",
-        "motion"
+        "video",
+        "design",
+        "editing",
+        "visual",
+        "map",
+        "environment"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
-      "contentHash": "b69833e3e45568676177",
+      "repoStars": 96900,
+      "pushedAt": "2026-12-07T11:39:14Z",
+      "contentHash": "61fcc53af784e711128a",
       "discovery": "github-radar",
-      "firstSeenAt": "2026-12-06T10:29:12.177Z",
-      "lastSeenAt": "2026-12-06T10:29:12.177Z",
+      "firstSeenAt": "2026-12-07T11:40:37.478Z",
+      "lastSeenAt": "2026-12-07T11:40:37.478Z",
       "seenDays": 1,
-      "qualityScore": 92,
+      "qualityScore": 77,
       "maintenanceScore": 100,
       "popularityScore": 100,
       "security": "B",
@@ -1756,36 +2725,146 @@
       },
       "classifications": [
         {
+          "domainId": "video-design",
+          "domainName": "视频设计",
+          "relevance": 42,
+          "matched": [
+            "video",
+            "design",
+            "editing"
+          ]
+        },
+        {
           "domainId": "operations-design",
           "domainName": "运营设计",
-          "relevance": 34,
+          "relevance": 24,
+          "matched": [
+            "design",
+            "visual",
+            "video"
+          ]
+        },
+        {
+          "domainId": "architecture-design",
+          "domainName": "建筑设计",
+          "relevance": 24,
+          "matched": [
+            "design",
+            "map",
+            "environment"
+          ]
+        },
+        {
+          "domainId": "environmental-design",
+          "domainName": "环艺设计",
+          "relevance": 19,
+          "matched": [
+            "design",
+            "environment"
+          ]
+        }
+      ],
+      "signalScore": 69,
+      "status": "active"
+    },
+    {
+      "id": "heygen-com/hyperframes/hyperframes",
+      "name": "hyperframes",
+      "slug": "hyperframes",
+      "source": "heygen-com/hyperframes",
+      "skillPath": "skills/hyperframes/SKILL.md",
+      "githubUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes",
+      "summary": "Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, vertical clips, title cards, captions and overlays. Holds the render contract, the work loop and what each kind of video needs.",
+      "tags": [
+        "video",
+        "editing",
+        "film",
+        "audio",
+        "brand",
+        "product",
+        "media"
+      ],
+      "repoStars": 96900,
+      "pushedAt": "2026-12-07T11:39:14Z",
+      "contentHash": "bb68ab14f214cf53a3c8",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-07T11:40:40.023Z",
+      "lastSeenAt": "2026-12-07T11:40:40.023Z",
+      "seenDays": 1,
+      "qualityScore": 92,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "C",
+      "securityScore": 66,
+      "securityFindings": [
+        {
+          "name": "secret-access",
+          "severity": "high",
+          "weight": 18
+        },
+        {
+          "name": "network",
+          "severity": "medium",
+          "weight": 10
+        },
+        {
+          "name": "package-install",
+          "severity": "medium",
+          "weight": 10
+        },
+        {
+          "name": "filesystem-write",
+          "severity": "medium",
+          "weight": 9
+        }
+      ],
+      "capabilities": {
+        "shell": true,
+        "network": true,
+        "secrets": true,
+        "packageInstall": true,
+        "filesystemWrite": true
+      },
+      "classifications": [
+        {
+          "domainId": "video-design",
+          "domainName": "视频设计",
+          "relevance": 47,
+          "matched": [
+            "video",
+            "editing",
+            "film",
+            "audio"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 24,
           "matched": [
             "brand",
-            "motion"
+            "product",
+            "video"
+          ]
+        },
+        {
+          "domainId": "digital-media-film",
+          "domainName": "数媒影视",
+          "relevance": 21,
+          "matched": [
+            "media",
+            "film",
+            "video"
           ]
         },
         {
           "domainId": "visual-communication",
           "domainName": "视觉传达",
-          "relevance": 26,
+          "relevance": 16,
           "matched": [
-            "brand"
-          ]
-        },
-        {
-          "domainId": "video-design",
-          "domainName": "视频设计",
-          "relevance": 8,
-          "matched": [
-            "motion"
-          ]
-        },
-        {
-          "domainId": "fashion-design",
-          "domainName": "服装设计",
-          "relevance": 8,
-          "matched": [
-            "brand"
+            "brand",
+            "layout"
           ]
         }
       ],
@@ -1807,13 +2886,13 @@
         "architecture",
         "vector"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "9ddd84fa15c48fbba2ba",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:07.213Z",
-      "lastSeenAt": "2026-12-06T10:29:07.213Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:42.888Z",
+      "seenDays": 2,
       "qualityScore": 81,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -1866,7 +2945,7 @@
           ]
         }
       ],
-      "signalScore": 68,
+      "signalScore": 69,
       "status": "active"
     },
     {
@@ -1882,13 +2961,13 @@
         "communication",
         "environment"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "4f90cfea1a4e6861d4c6",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:08.997Z",
-      "lastSeenAt": "2026-12-06T10:29:08.997Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:44.768Z",
+      "seenDays": 2,
       "qualityScore": 81,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -1936,7 +3015,7 @@
           ]
         }
       ],
-      "signalScore": 68,
+      "signalScore": 69,
       "status": "active"
     },
     {
@@ -1951,17 +3030,17 @@
       "tags": [
         "brand",
         "color",
-        "product",
         "art",
-        "pattern"
+        "pattern",
+        "product"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "6acc469bebd8aee53a65",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:10.848Z",
-      "lastSeenAt": "2026-12-06T10:29:10.848Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:46.771Z",
+      "seenDays": 2,
       "qualityScore": 85,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -1992,15 +3071,6 @@
           ]
         },
         {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
-          "relevance": 34,
-          "matched": [
-            "brand",
-            "product"
-          ]
-        },
-        {
           "domainId": "folk-art",
           "domainName": "民间艺术",
           "relevance": 21,
@@ -2008,6 +3078,15 @@
             "art",
             "color",
             "pattern"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 16,
+          "matched": [
+            "brand",
+            "product"
           ]
         },
         {
@@ -2020,7 +3099,96 @@
           ]
         }
       ],
-      "signalScore": 68,
+      "signalScore": 69,
+      "status": "active"
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills/brand-perception-psychologist",
+      "name": "brand-perception-psychologist",
+      "slug": "brand-perception-psychologist",
+      "source": "sickn33/agentic-awesome-skills",
+      "skillPath": "plugins/agentic-awesome-skills-claude/skills/brand-perception-psychologist/SKILL.md",
+      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/brand-perception-psychologist/SKILL.md",
+      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+      "summary": "Audit visual, verbal, and behavioral brand signals and propose alignment changes when market perception differs from the intended position.",
+      "tags": [
+        "experience",
+        "ux",
+        "product",
+        "research",
+        "visual",
+        "brand",
+        "motion"
+      ],
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
+      "contentHash": "4079e44634341f7c7816",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-06T10:29:11.168Z",
+      "lastSeenAt": "2026-12-07T11:40:47.171Z",
+      "seenDays": 2,
+      "qualityScore": 85,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "B",
+      "securityScore": 88,
+      "securityFindings": [
+        {
+          "name": "network",
+          "severity": "medium",
+          "weight": 10
+        }
+      ],
+      "capabilities": {
+        "shell": false,
+        "network": true,
+        "secrets": false,
+        "packageInstall": false,
+        "filesystemWrite": false
+      },
+      "classifications": [
+        {
+          "domainId": "experience-design",
+          "domainName": "体验设计",
+          "relevance": 35,
+          "matched": [
+            "experience",
+            "ux",
+            "product",
+            "research"
+          ]
+        },
+        {
+          "domainId": "visual-communication",
+          "domainName": "视觉传达",
+          "relevance": 34,
+          "matched": [
+            "visual",
+            "brand"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 32,
+          "matched": [
+            "brand",
+            "product",
+            "visual",
+            "motion"
+          ]
+        },
+        {
+          "domainId": "fashion-design",
+          "domainName": "服装设计",
+          "relevance": 16,
+          "matched": [
+            "brand",
+            "visual"
+          ]
+        }
+      ],
+      "signalScore": 69,
       "status": "active"
     },
     {
@@ -2038,13 +3206,13 @@
         "ui",
         "art"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "907ab6ad8197f2346784",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:13.249Z",
-      "lastSeenAt": "2026-12-06T10:29:13.249Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:49.647Z",
+      "seenDays": 2,
       "qualityScore": 86,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -2101,32 +3269,204 @@
           ]
         }
       ],
+      "signalScore": 69,
+      "status": "active"
+    },
+    {
+      "id": "heygen-com/hyperframes/cuboid-carousel",
+      "name": "cuboid-carousel",
+      "slug": "cuboid-carousel",
+      "source": "heygen-com/hyperframes",
+      "skillPath": "registry/blocks/cuboid-carousel/SKILL.md",
+      "githubUrl": "https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/cuboid-carousel/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes",
+      "summary": "A chain of bevelled cuboids rides a travelling wave as a content carousel. HyperFrames block, 1920×1080, 6.666666666666667s, 40 variables.",
+      "tags": [
+        "video",
+        "motion",
+        "layout",
+        "color"
+      ],
+      "repoStars": 96900,
+      "pushedAt": "2026-12-07T11:39:14Z",
+      "contentHash": "bbc4e4433f881dc2ba8f",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-07T11:40:36.929Z",
+      "lastSeenAt": "2026-12-07T11:40:36.930Z",
+      "seenDays": 1,
+      "qualityScore": 73,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "A",
+      "securityScore": 100,
+      "securityFindings": [],
+      "capabilities": {
+        "shell": true,
+        "network": false,
+        "secrets": false,
+        "packageInstall": false,
+        "filesystemWrite": false
+      },
+      "classifications": [
+        {
+          "domainId": "video-design",
+          "domainName": "视频设计",
+          "relevance": 34,
+          "matched": [
+            "video",
+            "motion"
+          ]
+        },
+        {
+          "domainId": "visual-communication",
+          "domainName": "视觉传达",
+          "relevance": 16,
+          "matched": [
+            "layout",
+            "color"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 16,
+          "matched": [
+            "video",
+            "motion"
+          ]
+        },
+        {
+          "domainId": "digital-media-film",
+          "domainName": "数媒影视",
+          "relevance": 16,
+          "matched": [
+            "video",
+            "motion"
+          ]
+        }
+      ],
       "signalScore": 68,
       "status": "active"
     },
     {
-      "id": "sickn33/agentic-awesome-skills/ai-wrapper-product",
-      "name": "ai-wrapper-product",
-      "slug": "ai-wrapper-product",
-      "source": "sickn33/agentic-awesome-skills",
-      "skillPath": "plugins/aasb-aas-ai-product-evaluation-ops/skills/ai-wrapper-product/SKILL.md",
-      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/aasb-aas-ai-product-evaluation-ops/skills/ai-wrapper-product/SKILL.md",
-      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-      "summary": "Expert in building products that wrap AI APIs (OpenAI, Anthropic, etc. ) into focused tools people will pay for. Not just \"ChatGPT but different\" - products that solve specific problems with AI.",
+      "id": "heygen-com/hyperframes/remotion-to-hyperframes",
+      "name": "remotion-to-hyperframes",
+      "slug": "remotion-to-hyperframes",
+      "source": "heygen-com/hyperframes",
+      "skillPath": "skills/remotion-to-hyperframes/SKILL.md",
+      "githubUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/remotion-to-hyperframes/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes",
+      "summary": "Bring existing video code or footage into HyperFrames and verify it frame by frame against the original - Remotion first, also Motion Canvas, Lottie, Three.js, p5.js, canvas or plain HTML/CSS animation, or renders from Manim, After Effects or Blender. Use to port, convert, migrate or reuse work made with another tool.",
       "tags": [
-        "product",
-        "experience",
-        "ux",
-        "environment"
+        "video",
+        "motion",
+        "audio",
+        "visual",
+        "media"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
-      "contentHash": "a754a9ce044ed42974c6",
+      "repoStars": 96900,
+      "pushedAt": "2026-12-07T11:39:14Z",
+      "contentHash": "f023772845aefbf83ba6",
       "discovery": "github-radar",
-      "firstSeenAt": "2026-12-06T10:29:31.438Z",
-      "lastSeenAt": "2026-12-06T10:29:31.438Z",
+      "firstSeenAt": "2026-12-07T11:40:42.064Z",
+      "lastSeenAt": "2026-12-07T11:40:42.064Z",
       "seenDays": 1,
-      "qualityScore": 88,
+      "qualityScore": 92,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "C",
+      "securityScore": 66,
+      "securityFindings": [
+        {
+          "name": "secret-access",
+          "severity": "high",
+          "weight": 18
+        },
+        {
+          "name": "network",
+          "severity": "medium",
+          "weight": 10
+        },
+        {
+          "name": "filesystem-write",
+          "severity": "medium",
+          "weight": 9
+        }
+      ],
+      "capabilities": {
+        "shell": true,
+        "network": true,
+        "secrets": true,
+        "packageInstall": false,
+        "filesystemWrite": true
+      },
+      "classifications": [
+        {
+          "domainId": "video-design",
+          "domainName": "视频设计",
+          "relevance": 42,
+          "matched": [
+            "video",
+            "motion",
+            "audio"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 24,
+          "matched": [
+            "visual",
+            "video",
+            "motion"
+          ]
+        },
+        {
+          "domainId": "digital-media-film",
+          "domainName": "数媒影视",
+          "relevance": 24,
+          "matched": [
+            "media",
+            "video",
+            "motion"
+          ]
+        },
+        {
+          "domainId": "arts-crafts",
+          "domainName": "工艺美术",
+          "relevance": 21,
+          "matched": [
+            "arts",
+            "color",
+            "visual"
+          ]
+        }
+      ],
+      "signalScore": 68,
+      "status": "active"
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills/trending-keyword-visualizer",
+      "name": "trending-keyword-visualizer",
+      "slug": "trending-keyword-visualizer",
+      "source": "sickn33/agentic-awesome-skills",
+      "skillPath": "plugins/agentic-awesome-skills-claude/skills/trending-keyword-visualizer/SKILL.md",
+      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/trending-keyword-visualizer/SKILL.md",
+      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+      "summary": "Trending Keyword Visualizer. Use when working with dated keyword interest or volume series with source.",
+      "tags": [
+        "visual",
+        "art",
+        "research"
+      ],
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
+      "contentHash": "789de521d796598427a5",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-06T10:29:14.111Z",
+      "lastSeenAt": "2026-12-07T11:40:50.654Z",
+      "seenDays": 2,
+      "qualityScore": 81,
       "maintenanceScore": 100,
       "popularityScore": 100,
       "security": "A",
@@ -2141,41 +3481,537 @@
       },
       "classifications": [
         {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
+          "domainId": "visual-communication",
+          "domainName": "视觉传达",
           "relevance": 26,
           "matched": [
-            "product"
+            "visual"
+          ]
+        },
+        {
+          "domainId": "folk-art",
+          "domainName": "民间艺术",
+          "relevance": 13,
+          "matched": [
+            "art",
+            "visual"
           ]
         },
         {
           "domainId": "experience-design",
           "domainName": "体验设计",
-          "relevance": 24,
+          "relevance": 11,
           "matched": [
-            "experience",
-            "ux",
-            "product"
+            "research"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 8,
+          "matched": [
+            "visual"
+          ]
+        }
+      ],
+      "signalScore": 68,
+      "status": "active"
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills/vector-index-tuning",
+      "name": "vector-index-tuning",
+      "slug": "vector-index-tuning",
+      "source": "sickn33/agentic-awesome-skills",
+      "skillPath": "plugins/agentic-awesome-skills-claude/skills/vector-index-tuning/SKILL.md",
+      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/vector-index-tuning/SKILL.md",
+      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+      "summary": "Optimize vector index performance for latency, recall, and memory. Use when tuning HNSW parameters, selecting quantization strategies, or scaling vector search infrastructure.",
+      "tags": [
+        "vector",
+        "design",
+        "environment"
+      ],
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
+      "contentHash": "d2a72bc107da7c1f2b1f",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-06T10:29:15.058Z",
+      "lastSeenAt": "2026-12-07T11:40:51.874Z",
+      "seenDays": 2,
+      "qualityScore": 81,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "A",
+      "securityScore": 100,
+      "securityFindings": [],
+      "capabilities": {
+        "shell": false,
+        "network": false,
+        "secrets": false,
+        "packageInstall": false,
+        "filesystemWrite": false
+      },
+      "classifications": [
+        {
+          "domainId": "visual-communication",
+          "domainName": "视觉传达",
+          "relevance": 26,
+          "matched": [
+            "vector"
           ]
         },
         {
           "domainId": "environmental-design",
           "domainName": "环艺设计",
-          "relevance": 11,
+          "relevance": 19,
           "matched": [
+            "design",
             "environment"
           ]
         },
         {
           "domainId": "architecture-design",
           "domainName": "建筑设计",
-          "relevance": 11,
+          "relevance": 19,
           "matched": [
+            "design",
             "environment"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 16,
+          "matched": [
+            "design",
+            "product"
           ]
         }
       ],
       "signalScore": 68,
+      "status": "active"
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills/xml-sitemap-visualizer",
+      "name": "xml-sitemap-visualizer",
+      "slug": "xml-sitemap-visualizer",
+      "source": "sickn33/agentic-awesome-skills",
+      "skillPath": "plugins/agentic-awesome-skills-claude/skills/xml-sitemap-visualizer/SKILL.md",
+      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/xml-sitemap-visualizer/SKILL.md",
+      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+      "summary": "XML Sitemap Visualizer. Use when working with XML sitemap or sitemap index.",
+      "tags": [
+        "visual",
+        "art"
+      ],
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
+      "contentHash": "080840ffdd96367f2876",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-06T10:29:15.399Z",
+      "lastSeenAt": "2026-12-07T11:40:52.246Z",
+      "seenDays": 2,
+      "qualityScore": 81,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "A",
+      "securityScore": 100,
+      "securityFindings": [],
+      "capabilities": {
+        "shell": false,
+        "network": false,
+        "secrets": false,
+        "packageInstall": false,
+        "filesystemWrite": false
+      },
+      "classifications": [
+        {
+          "domainId": "visual-communication",
+          "domainName": "视觉传达",
+          "relevance": 26,
+          "matched": [
+            "visual"
+          ]
+        },
+        {
+          "domainId": "folk-art",
+          "domainName": "民间艺术",
+          "relevance": 13,
+          "matched": [
+            "art",
+            "visual"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 8,
+          "matched": [
+            "visual"
+          ]
+        },
+        {
+          "domainId": "fashion-design",
+          "domainName": "服装设计",
+          "relevance": 8,
+          "matched": [
+            "visual"
+          ]
+        }
+      ],
+      "signalScore": 68,
+      "status": "active"
+    },
+    {
+      "id": "heygen-com/hyperframes/motion-doctrine",
+      "name": "motion-doctrine",
+      "slug": "motion-doctrine",
+      "source": "heygen-com/hyperframes",
+      "skillPath": ".agents/skills/motion-doctrine/SKILL.md",
+      "githubUrl": "https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/motion-doctrine/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes",
+      "summary": "GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like ONE continuous camera move instead of a stack of independently-animated slides. Covers the vector law (how you exit determines how you enter, incl. the Z scale-sign rule), the fil",
+      "tags": [
+        "video",
+        "motion",
+        "film",
+        "brand",
+        "product",
+        "layout",
+        "vector"
+      ],
+      "repoStars": 96900,
+      "pushedAt": "2026-12-07T11:39:14Z",
+      "contentHash": "d4d20aa33a57784154ff",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-07T11:40:33.671Z",
+      "lastSeenAt": "2026-12-07T11:40:33.671Z",
+      "seenDays": 1,
+      "qualityScore": 92,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "C",
+      "securityScore": 66,
+      "securityFindings": [
+        {
+          "name": "secret-access",
+          "severity": "high",
+          "weight": 18
+        },
+        {
+          "name": "network",
+          "severity": "medium",
+          "weight": 10
+        },
+        {
+          "name": "filesystem-write",
+          "severity": "medium",
+          "weight": 9
+        }
+      ],
+      "capabilities": {
+        "shell": true,
+        "network": true,
+        "secrets": true,
+        "packageInstall": false,
+        "filesystemWrite": true
+      },
+      "classifications": [
+        {
+          "domainId": "video-design",
+          "domainName": "视频设计",
+          "relevance": 39,
+          "matched": [
+            "video",
+            "motion",
+            "film"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 32,
+          "matched": [
+            "brand",
+            "product",
+            "video",
+            "motion"
+          ]
+        },
+        {
+          "domainId": "visual-communication",
+          "domainName": "视觉传达",
+          "relevance": 24,
+          "matched": [
+            "brand",
+            "layout",
+            "vector"
+          ]
+        },
+        {
+          "domainId": "digital-media-film",
+          "domainName": "数媒影视",
+          "relevance": 21,
+          "matched": [
+            "film",
+            "video",
+            "motion"
+          ]
+        }
+      ],
+      "signalScore": 67,
+      "status": "active"
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills/azure-communication-callautomation-java",
+      "name": "azure-communication-callautomation-java",
+      "slug": "azure-communication-callautomation-java",
+      "source": "sickn33/agentic-awesome-skills",
+      "skillPath": "plugins/agentic-awesome-skills-claude/skills/azure-communication-callautomation-java/SKILL.md",
+      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/azure-communication-callautomation-java/SKILL.md",
+      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+      "summary": "Build server-side call automation workflows including IVR systems, call routing, recording, and AI-powered interactions.",
+      "tags": [
+        "communication",
+        "media",
+        "video",
+        "interaction",
+        "operations"
+      ],
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
+      "contentHash": "c3c370ac8bcbd823a8fd",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-06T10:29:08.854Z",
+      "lastSeenAt": "2026-12-07T11:40:44.578Z",
+      "seenDays": 2,
+      "qualityScore": 85,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "B",
+      "securityScore": 88,
+      "securityFindings": [
+        {
+          "name": "network",
+          "severity": "medium",
+          "weight": 10
+        }
+      ],
+      "capabilities": {
+        "shell": true,
+        "network": true,
+        "secrets": false,
+        "packageInstall": false,
+        "filesystemWrite": false
+      },
+      "classifications": [
+        {
+          "domainId": "visual-communication",
+          "domainName": "视觉传达",
+          "relevance": 29,
+          "matched": [
+            "communication"
+          ]
+        },
+        {
+          "domainId": "digital-media-film",
+          "domainName": "数媒影视",
+          "relevance": 27,
+          "matched": [
+            "media",
+            "video",
+            "interaction"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 19,
+          "matched": [
+            "operations",
+            "video"
+          ]
+        },
+        {
+          "domainId": "ui-design",
+          "domainName": "UI设计",
+          "relevance": 16,
+          "matched": [
+            "ui",
+            "interaction"
+          ]
+        }
+      ],
+      "signalScore": 67,
+      "status": "active"
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills/brand-kit-print-collateral",
+      "name": "brand-kit-print-collateral",
+      "slug": "brand-kit-print-collateral",
+      "source": "sickn33/agentic-awesome-skills",
+      "skillPath": "plugins/agentic-awesome-skills-claude/skills/brand-kit-print-collateral/SKILL.md",
+      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/brand-kit-print-collateral/SKILL.md",
+      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+      "summary": "Print collateral spec: item, finished/trim size and artwork size including bleed, bleed, colour mode, stock and GSM, finish, safe margin, print method, quantity and unit cost. Use for cards and letterhead.",
+      "tags": [
+        "brand",
+        "layout",
+        "vector",
+        "design",
+        "photo"
+      ],
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
+      "contentHash": "19ddf4b6455579773c04",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-06T10:29:11.004Z",
+      "lastSeenAt": "2026-12-07T11:40:46.984Z",
+      "seenDays": 2,
+      "qualityScore": 85,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "C",
+      "securityScore": 66,
+      "securityFindings": [
+        {
+          "name": "secret-access",
+          "severity": "high",
+          "weight": 18
+        },
+        {
+          "name": "network",
+          "severity": "medium",
+          "weight": 10
+        }
+      ],
+      "capabilities": {
+        "shell": false,
+        "network": true,
+        "secrets": true,
+        "packageInstall": false,
+        "filesystemWrite": false
+      },
+      "classifications": [
+        {
+          "domainId": "visual-communication",
+          "domainName": "视觉传达",
+          "relevance": 42,
+          "matched": [
+            "brand",
+            "layout",
+            "vector"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 24,
+          "matched": [
+            "design",
+            "brand",
+            "photo"
+          ]
+        },
+        {
+          "domainId": "fashion-design",
+          "domainName": "服装设计",
+          "relevance": 24,
+          "matched": [
+            "design",
+            "photo",
+            "brand"
+          ]
+        },
+        {
+          "domainId": "ui-design",
+          "domainName": "UI设计",
+          "relevance": 21,
+          "matched": [
+            "design",
+            "ui",
+            "layout"
+          ]
+        }
+      ],
+      "signalScore": 67,
+      "status": "active"
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills/geo-brand-mentions",
+      "name": "geo-brand-mentions",
+      "slug": "geo-brand-mentions",
+      "source": "sickn33/agentic-awesome-skills",
+      "skillPath": "plugins/agentic-awesome-skills-claude/skills/geo-brand-mentions/SKILL.md",
+      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/geo-brand-mentions/SKILL.md",
+      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+      "summary": "Brand mention and authority scanner for AI visibility.",
+      "tags": [
+        "brand",
+        "motion"
+      ],
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
+      "contentHash": "b69833e3e45568676177",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-06T10:29:12.177Z",
+      "lastSeenAt": "2026-12-07T11:40:48.349Z",
+      "seenDays": 2,
+      "qualityScore": 92,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "B",
+      "securityScore": 88,
+      "securityFindings": [
+        {
+          "name": "network",
+          "severity": "medium",
+          "weight": 10
+        }
+      ],
+      "capabilities": {
+        "shell": true,
+        "network": true,
+        "secrets": false,
+        "packageInstall": false,
+        "filesystemWrite": false
+      },
+      "classifications": [
+        {
+          "domainId": "visual-communication",
+          "domainName": "视觉传达",
+          "relevance": 26,
+          "matched": [
+            "brand"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 16,
+          "matched": [
+            "brand",
+            "motion"
+          ]
+        },
+        {
+          "domainId": "video-design",
+          "domainName": "视频设计",
+          "relevance": 8,
+          "matched": [
+            "motion"
+          ]
+        },
+        {
+          "domainId": "fashion-design",
+          "domainName": "服装设计",
+          "relevance": 8,
+          "matched": [
+            "brand"
+          ]
+        }
+      ],
+      "signalScore": 67,
       "status": "active"
     },
     {
@@ -2192,13 +4028,13 @@
         "ui",
         "rendering"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "110d3e74d6f69d7aa79d",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:12.365Z",
-      "lastSeenAt": "2026-12-06T10:29:12.365Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:48.561Z",
+      "seenDays": 2,
       "qualityScore": 92,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -2270,13 +4106,13 @@
         "ui",
         "art"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "cd8781757401efa89938",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:13.747Z",
-      "lastSeenAt": "2026-12-06T10:29:13.747Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:50.274Z",
+      "seenDays": 2,
       "qualityScore": 92,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -2346,13 +4182,13 @@
         "art",
         "product"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "8eba5942433ed52b056c",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:13.938Z",
-      "lastSeenAt": "2026-12-06T10:29:13.938Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:50.475Z",
+      "seenDays": 2,
       "qualityScore": 92,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -2411,854 +4247,28 @@
       "status": "active"
     },
     {
-      "id": "sickn33/agentic-awesome-skills/trending-keyword-visualizer",
-      "name": "trending-keyword-visualizer",
-      "slug": "trending-keyword-visualizer",
-      "source": "sickn33/agentic-awesome-skills",
-      "skillPath": "plugins/agentic-awesome-skills-claude/skills/trending-keyword-visualizer/SKILL.md",
-      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/trending-keyword-visualizer/SKILL.md",
-      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-      "summary": "Trending Keyword Visualizer. Use when working with dated keyword interest or volume series with source.",
+      "id": "heygen-com/hyperframes/media-use",
+      "name": "media-use",
+      "slug": "media-use",
+      "source": "heygen-com/hyperframes",
+      "skillPath": "skills/media-use/SKILL.md",
+      "githubUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes",
+      "summary": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix placed audio. Also for footage that looks dark, flat or dull, or should be stylized or hidden.",
       "tags": [
-        "visual",
-        "art"
-      ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
-      "contentHash": "789de521d796598427a5",
-      "discovery": "github-radar",
-      "firstSeenAt": "2026-12-06T10:29:14.111Z",
-      "lastSeenAt": "2026-12-06T10:29:14.111Z",
-      "seenDays": 1,
-      "qualityScore": 81,
-      "maintenanceScore": 100,
-      "popularityScore": 100,
-      "security": "A",
-      "securityScore": 100,
-      "securityFindings": [],
-      "capabilities": {
-        "shell": false,
-        "network": false,
-        "secrets": false,
-        "packageInstall": false,
-        "filesystemWrite": false
-      },
-      "classifications": [
-        {
-          "domainId": "visual-communication",
-          "domainName": "视觉传达",
-          "relevance": 26,
-          "matched": [
-            "visual"
-          ]
-        },
-        {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
-          "relevance": 26,
-          "matched": [
-            "visual"
-          ]
-        },
-        {
-          "domainId": "folk-art",
-          "domainName": "民间艺术",
-          "relevance": 13,
-          "matched": [
-            "art",
-            "visual"
-          ]
-        },
-        {
-          "domainId": "experience-design",
-          "domainName": "体验设计",
-          "relevance": 11,
-          "matched": [
-            "research"
-          ]
-        }
-      ],
-      "signalScore": 67,
-      "status": "active"
-    },
-    {
-      "id": "sickn33/agentic-awesome-skills/vector-index-tuning",
-      "name": "vector-index-tuning",
-      "slug": "vector-index-tuning",
-      "source": "sickn33/agentic-awesome-skills",
-      "skillPath": "plugins/agentic-awesome-skills-claude/skills/vector-index-tuning/SKILL.md",
-      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/vector-index-tuning/SKILL.md",
-      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-      "summary": "Optimize vector index performance for latency, recall, and memory. Use when tuning HNSW parameters, selecting quantization strategies, or scaling vector search infrastructure.",
-      "tags": [
-        "vector",
-        "design",
-        "environment"
-      ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
-      "contentHash": "d2a72bc107da7c1f2b1f",
-      "discovery": "github-radar",
-      "firstSeenAt": "2026-12-06T10:29:15.058Z",
-      "lastSeenAt": "2026-12-06T10:29:15.058Z",
-      "seenDays": 1,
-      "qualityScore": 81,
-      "maintenanceScore": 100,
-      "popularityScore": 100,
-      "security": "A",
-      "securityScore": 100,
-      "securityFindings": [],
-      "capabilities": {
-        "shell": false,
-        "network": false,
-        "secrets": false,
-        "packageInstall": false,
-        "filesystemWrite": false
-      },
-      "classifications": [
-        {
-          "domainId": "visual-communication",
-          "domainName": "视觉传达",
-          "relevance": 26,
-          "matched": [
-            "vector"
-          ]
-        },
-        {
-          "domainId": "environmental-design",
-          "domainName": "环艺设计",
-          "relevance": 19,
-          "matched": [
-            "design",
-            "environment"
-          ]
-        },
-        {
-          "domainId": "architecture-design",
-          "domainName": "建筑设计",
-          "relevance": 19,
-          "matched": [
-            "design",
-            "environment"
-          ]
-        },
-        {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
-          "relevance": 16,
-          "matched": [
-            "design",
-            "product"
-          ]
-        }
-      ],
-      "signalScore": 67,
-      "status": "active"
-    },
-    {
-      "id": "sickn33/agentic-awesome-skills/xml-sitemap-visualizer",
-      "name": "xml-sitemap-visualizer",
-      "slug": "xml-sitemap-visualizer",
-      "source": "sickn33/agentic-awesome-skills",
-      "skillPath": "plugins/agentic-awesome-skills-claude/skills/xml-sitemap-visualizer/SKILL.md",
-      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/xml-sitemap-visualizer/SKILL.md",
-      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-      "summary": "XML Sitemap Visualizer. Use when working with XML sitemap or sitemap index.",
-      "tags": [
-        "visual",
-        "map"
-      ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
-      "contentHash": "080840ffdd96367f2876",
-      "discovery": "github-radar",
-      "firstSeenAt": "2026-12-06T10:29:15.399Z",
-      "lastSeenAt": "2026-12-06T10:29:15.399Z",
-      "seenDays": 1,
-      "qualityScore": 81,
-      "maintenanceScore": 100,
-      "popularityScore": 100,
-      "security": "A",
-      "securityScore": 100,
-      "securityFindings": [],
-      "capabilities": {
-        "shell": false,
-        "network": false,
-        "secrets": false,
-        "packageInstall": false,
-        "filesystemWrite": false
-      },
-      "classifications": [
-        {
-          "domainId": "visual-communication",
-          "domainName": "视觉传达",
-          "relevance": 26,
-          "matched": [
-            "visual"
-          ]
-        },
-        {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
-          "relevance": 26,
-          "matched": [
-            "visual"
-          ]
-        },
-        {
-          "domainId": "architecture-design",
-          "domainName": "建筑设计",
-          "relevance": 23,
-          "matched": [
-            "map"
-          ]
-        },
-        {
-          "domainId": "folk-art",
-          "domainName": "民间艺术",
-          "relevance": 13,
-          "matched": [
-            "art",
-            "visual"
-          ]
-        }
-      ],
-      "signalScore": 67,
-      "status": "active"
-    },
-    {
-      "id": "sickn33/agentic-awesome-skills/azure-communication-callautomation-java",
-      "name": "azure-communication-callautomation-java",
-      "slug": "azure-communication-callautomation-java",
-      "source": "sickn33/agentic-awesome-skills",
-      "skillPath": "plugins/agentic-awesome-skills-claude/skills/azure-communication-callautomation-java/SKILL.md",
-      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/azure-communication-callautomation-java/SKILL.md",
-      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-      "summary": "Build server-side call automation workflows including IVR systems, call routing, recording, and AI-powered interactions.",
-      "tags": [
-        "communication",
-        "media",
         "video",
-        "interaction",
-        "operations"
+        "audio",
+        "operations",
+        "media"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
-      "contentHash": "c3c370ac8bcbd823a8fd",
+      "repoStars": 96900,
+      "pushedAt": "2026-12-07T11:39:14Z",
+      "contentHash": "1098684b3de92af4ffa4",
       "discovery": "github-radar",
-      "firstSeenAt": "2026-12-06T10:29:08.854Z",
-      "lastSeenAt": "2026-12-06T10:29:08.854Z",
+      "firstSeenAt": "2026-12-07T11:40:40.969Z",
+      "lastSeenAt": "2026-12-07T11:40:40.969Z",
       "seenDays": 1,
-      "qualityScore": 85,
-      "maintenanceScore": 100,
-      "popularityScore": 100,
-      "security": "B",
-      "securityScore": 88,
-      "securityFindings": [
-        {
-          "name": "network",
-          "severity": "medium",
-          "weight": 10
-        }
-      ],
-      "capabilities": {
-        "shell": true,
-        "network": true,
-        "secrets": false,
-        "packageInstall": false,
-        "filesystemWrite": false
-      },
-      "classifications": [
-        {
-          "domainId": "visual-communication",
-          "domainName": "视觉传达",
-          "relevance": 29,
-          "matched": [
-            "communication"
-          ]
-        },
-        {
-          "domainId": "digital-media-film",
-          "domainName": "数媒影视",
-          "relevance": 27,
-          "matched": [
-            "media",
-            "video",
-            "interaction"
-          ]
-        },
-        {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
-          "relevance": 19,
-          "matched": [
-            "operations",
-            "video"
-          ]
-        },
-        {
-          "domainId": "ui-design",
-          "domainName": "UI设计",
-          "relevance": 16,
-          "matched": [
-            "ui",
-            "interaction"
-          ]
-        }
-      ],
-      "signalScore": 66,
-      "status": "active"
-    },
-    {
-      "id": "sickn33/agentic-awesome-skills/brand-growth-system-builder",
-      "name": "brand-growth-system-builder",
-      "slug": "brand-growth-system-builder",
-      "source": "sickn33/agentic-awesome-skills",
-      "skillPath": "plugins/agentic-awesome-skills-claude/skills/brand-growth-system-builder/SKILL.md",
-      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/brand-growth-system-builder/SKILL.md",
-      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-      "summary": "Route requests across 13 brand and growth modules. Use when an SME needs help choosing branding, website, local SEO, content, or cloud-planning workflows.",
-      "tags": [
-        "design",
-        "brand",
-        "visual",
-        "ui",
-        "design-system"
-      ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
-      "contentHash": "82a06d064e050ba061b4",
-      "discovery": "github-radar",
-      "firstSeenAt": "2026-12-06T10:29:10.173Z",
-      "lastSeenAt": "2026-12-06T10:29:10.173Z",
-      "seenDays": 1,
-      "qualityScore": 85,
-      "maintenanceScore": 100,
-      "popularityScore": 100,
-      "security": "C",
-      "securityScore": 66,
-      "securityFindings": [
-        {
-          "name": "secret-access",
-          "severity": "high",
-          "weight": 18
-        },
-        {
-          "name": "network",
-          "severity": "medium",
-          "weight": 10
-        }
-      ],
-      "capabilities": {
-        "shell": false,
-        "network": true,
-        "secrets": true,
-        "packageInstall": false,
-        "filesystemWrite": false
-      },
-      "classifications": [
-        {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
-          "relevance": 42,
-          "matched": [
-            "design",
-            "brand",
-            "visual"
-          ]
-        },
-        {
-          "domainId": "visual-communication",
-          "domainName": "视觉传达",
-          "relevance": 34,
-          "matched": [
-            "visual",
-            "brand"
-          ]
-        },
-        {
-          "domainId": "ui-design",
-          "domainName": "UI设计",
-          "relevance": 24,
-          "matched": [
-            "design",
-            "ui",
-            "design-system"
-          ]
-        },
-        {
-          "domainId": "fashion-design",
-          "domainName": "服装设计",
-          "relevance": 24,
-          "matched": [
-            "design",
-            "brand",
-            "visual"
-          ]
-        }
-      ],
-      "signalScore": 66,
-      "status": "active"
-    },
-    {
-      "id": "sickn33/agentic-awesome-skills/brand-kit-print-collateral",
-      "name": "brand-kit-print-collateral",
-      "slug": "brand-kit-print-collateral",
-      "source": "sickn33/agentic-awesome-skills",
-      "skillPath": "plugins/agentic-awesome-skills-claude/skills/brand-kit-print-collateral/SKILL.md",
-      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/brand-kit-print-collateral/SKILL.md",
-      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-      "summary": "Print collateral spec: item, finished/trim size and artwork size including bleed, bleed, colour mode, stock and GSM, finish, safe margin, print method, quantity and unit cost. Use for cards and letterhead.",
-      "tags": [
-        "brand",
-        "layout",
-        "vector",
-        "design",
-        "photo"
-      ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
-      "contentHash": "19ddf4b6455579773c04",
-      "discovery": "github-radar",
-      "firstSeenAt": "2026-12-06T10:29:11.004Z",
-      "lastSeenAt": "2026-12-06T10:29:11.004Z",
-      "seenDays": 1,
-      "qualityScore": 85,
-      "maintenanceScore": 100,
-      "popularityScore": 100,
-      "security": "C",
-      "securityScore": 66,
-      "securityFindings": [
-        {
-          "name": "secret-access",
-          "severity": "high",
-          "weight": 18
-        },
-        {
-          "name": "network",
-          "severity": "medium",
-          "weight": 10
-        }
-      ],
-      "capabilities": {
-        "shell": false,
-        "network": true,
-        "secrets": true,
-        "packageInstall": false,
-        "filesystemWrite": false
-      },
-      "classifications": [
-        {
-          "domainId": "visual-communication",
-          "domainName": "视觉传达",
-          "relevance": 42,
-          "matched": [
-            "brand",
-            "layout",
-            "vector"
-          ]
-        },
-        {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
-          "relevance": 42,
-          "matched": [
-            "design",
-            "brand",
-            "photo"
-          ]
-        },
-        {
-          "domainId": "fashion-design",
-          "domainName": "服装设计",
-          "relevance": 24,
-          "matched": [
-            "design",
-            "photo",
-            "brand"
-          ]
-        },
-        {
-          "domainId": "ui-design",
-          "domainName": "UI设计",
-          "relevance": 21,
-          "matched": [
-            "design",
-            "ui",
-            "layout"
-          ]
-        }
-      ],
-      "signalScore": 66,
-      "status": "active"
-    },
-    {
-      "id": "sickn33/agentic-awesome-skills/makepad-layout",
-      "name": "makepad-layout",
-      "slug": "makepad-layout",
-      "source": "sickn33/agentic-awesome-skills",
-      "skillPath": "plugins/aasb-makepad-builder/skills/makepad-layout/SKILL.md",
-      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/aasb-makepad-builder/skills/makepad-layout/SKILL.md",
-      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-      "summary": "'CRITICAL: Use for Makepad layout system. Triggers on:",
-      "tags": [
-        "layout",
-        "ui",
-        "accessibility",
-        "environment"
-      ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
-      "contentHash": "b3e26a9dc188ae5c1647",
-      "discovery": "github-radar",
-      "firstSeenAt": "2026-12-06T10:29:07.859Z",
-      "lastSeenAt": "2026-12-06T10:29:07.859Z",
-      "seenDays": 1,
-      "qualityScore": 85,
-      "maintenanceScore": 100,
-      "popularityScore": 100,
-      "security": "B",
-      "securityScore": 88,
-      "securityFindings": [
-        {
-          "name": "network",
-          "severity": "medium",
-          "weight": 10
-        }
-      ],
-      "capabilities": {
-        "shell": false,
-        "network": true,
-        "secrets": false,
-        "packageInstall": false,
-        "filesystemWrite": false
-      },
-      "classifications": [
-        {
-          "domainId": "visual-communication",
-          "domainName": "视觉传达",
-          "relevance": 26,
-          "matched": [
-            "layout"
-          ]
-        },
-        {
-          "domainId": "ui-design",
-          "domainName": "UI设计",
-          "relevance": 24,
-          "matched": [
-            "ui",
-            "layout",
-            "accessibility"
-          ]
-        },
-        {
-          "domainId": "environmental-design",
-          "domainName": "环艺设计",
-          "relevance": 11,
-          "matched": [
-            "environment"
-          ]
-        },
-        {
-          "domainId": "experience-design",
-          "domainName": "体验设计",
-          "relevance": 11,
-          "matched": [
-            "accessibility"
-          ]
-        }
-      ],
-      "signalScore": 65,
-      "status": "active"
-    },
-    {
-      "id": "sickn33/agentic-awesome-skills/advanced-evaluation",
-      "name": "advanced-evaluation",
-      "slug": "advanced-evaluation",
-      "source": "sickn33/agentic-awesome-skills",
-      "skillPath": "plugins/aasb-aas-ai-product-evaluation-ops/skills/advanced-evaluation/SKILL.md",
-      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/aasb-aas-ai-product-evaluation-ops/skills/advanced-evaluation/SKILL.md",
-      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-      "summary": "Design LLM-as-judge rubrics, direct scores and pairwise comparisons. Use for judge models, evals, position bias and calibration against human labels.",
-      "tags": [
-        "experience",
-        "design",
-        "product",
-        "research",
-        "cad"
-      ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
-      "contentHash": "3f8e9298ca7274a67a2b",
-      "discovery": "github-radar",
-      "firstSeenAt": "2026-12-06T10:29:30.937Z",
-      "lastSeenAt": "2026-12-06T10:29:30.937Z",
-      "seenDays": 1,
-      "qualityScore": 85,
-      "maintenanceScore": 100,
-      "popularityScore": 100,
-      "security": "C",
-      "securityScore": 66,
-      "securityFindings": [
-        {
-          "name": "secret-access",
-          "severity": "high",
-          "weight": 18
-        },
-        {
-          "name": "network",
-          "severity": "medium",
-          "weight": 10
-        }
-      ],
-      "capabilities": {
-        "shell": false,
-        "network": true,
-        "secrets": true,
-        "packageInstall": false,
-        "filesystemWrite": false
-      },
-      "classifications": [
-        {
-          "domainId": "experience-design",
-          "domainName": "体验设计",
-          "relevance": 38,
-          "matched": [
-            "experience",
-            "design",
-            "product",
-            "research"
-          ]
-        },
-        {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
-          "relevance": 34,
-          "matched": [
-            "design",
-            "product"
-          ]
-        },
-        {
-          "domainId": "industrial-design",
-          "domainName": "工业设计",
-          "relevance": 21,
-          "matched": [
-            "design",
-            "product",
-            "cad"
-          ]
-        },
-        {
-          "domainId": "environmental-design",
-          "domainName": "环艺设计",
-          "relevance": 19,
-          "matched": [
-            "design",
-            "landscape"
-          ]
-        }
-      ],
-      "signalScore": 65,
-      "status": "active"
-    },
-    {
-      "id": "sickn33/agentic-awesome-skills/agent-evaluation",
-      "name": "agent-evaluation",
-      "slug": "agent-evaluation",
-      "source": "sickn33/agentic-awesome-skills",
-      "skillPath": "plugins/aasb-aas-ai-product-evaluation-ops/skills/agent-evaluation/SKILL.md",
-      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/aasb-aas-ai-product-evaluation-ops/skills/agent-evaluation/SKILL.md",
-      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-      "summary": "Evaluate agent behavior with versioned cases and explicit verifiers. Use when comparing agent or prompt changes, reproducing failures, or running agent regression tests.",
-      "tags": [
-        "design",
-        "product",
-        "environment",
-        "architecture"
-      ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
-      "contentHash": "44e1807b2db2c4c1c30a",
-      "discovery": "github-radar",
-      "firstSeenAt": "2026-12-06T10:29:31.298Z",
-      "lastSeenAt": "2026-12-06T10:29:31.298Z",
-      "seenDays": 1,
-      "qualityScore": 92,
-      "maintenanceScore": 100,
-      "popularityScore": 100,
-      "security": "C",
-      "securityScore": 66,
-      "securityFindings": [
-        {
-          "name": "secret-access",
-          "severity": "high",
-          "weight": 18
-        },
-        {
-          "name": "network",
-          "severity": "medium",
-          "weight": 10
-        }
-      ],
-      "capabilities": {
-        "shell": false,
-        "network": true,
-        "secrets": true,
-        "packageInstall": false,
-        "filesystemWrite": false
-      },
-      "classifications": [
-        {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
-          "relevance": 34,
-          "matched": [
-            "design",
-            "product"
-          ]
-        },
-        {
-          "domainId": "environmental-design",
-          "domainName": "环艺设计",
-          "relevance": 30,
-          "matched": [
-            "design",
-            "environment",
-            "architecture"
-          ]
-        },
-        {
-          "domainId": "architecture-design",
-          "domainName": "建筑设计",
-          "relevance": 30,
-          "matched": [
-            "architecture",
-            "design",
-            "environment"
-          ]
-        },
-        {
-          "domainId": "industrial-design",
-          "domainName": "工业设计",
-          "relevance": 16,
-          "matched": [
-            "design",
-            "product"
-          ]
-        }
-      ],
-      "signalScore": 65,
-      "status": "active"
-    },
-    {
-      "id": "sickn33/agentic-awesome-skills/analytics-product",
-      "name": "analytics-product",
-      "slug": "analytics-product",
-      "source": "sickn33/agentic-awesome-skills",
-      "skillPath": "plugins/aasb-aas-ai-product-evaluation-ops/skills/analytics-product/SKILL.md",
-      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/aasb-aas-ai-product-evaluation-ops/skills/analytics-product/SKILL.md",
-      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-      "summary": "Analytics de produto — PostHog, Mixpanel, eventos, funnels, cohorts, retencao, north star metric, OKRs e dashboards de produto.",
-      "tags": [
-        "campaign",
-        "product",
-        "cad"
-      ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
-      "contentHash": "20bd7b4e93b3492e9081",
-      "discovery": "github-radar",
-      "firstSeenAt": "2026-12-06T10:29:31.597Z",
-      "lastSeenAt": "2026-12-06T10:29:31.597Z",
-      "seenDays": 1,
-      "qualityScore": 79,
-      "maintenanceScore": 100,
-      "popularityScore": 100,
-      "security": "C",
-      "securityScore": 66,
-      "securityFindings": [
-        {
-          "name": "secret-access",
-          "severity": "high",
-          "weight": 18
-        },
-        {
-          "name": "network",
-          "severity": "medium",
-          "weight": 10
-        }
-      ],
-      "capabilities": {
-        "shell": false,
-        "network": true,
-        "secrets": true,
-        "packageInstall": false,
-        "filesystemWrite": false
-      },
-      "classifications": [
-        {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
-          "relevance": 37,
-          "matched": [
-            "campaign",
-            "product"
-          ]
-        },
-        {
-          "domainId": "industrial-design",
-          "domainName": "工业设计",
-          "relevance": 13,
-          "matched": [
-            "product",
-            "cad"
-          ]
-        },
-        {
-          "domainId": "fashion-design",
-          "domainName": "服装设计",
-          "relevance": 11,
-          "matched": [
-            "campaign"
-          ]
-        },
-        {
-          "domainId": "experience-design",
-          "domainName": "体验设计",
-          "relevance": 8,
-          "matched": [
-            "product"
-          ]
-        }
-      ],
-      "signalScore": 64,
-      "status": "active"
-    },
-    {
-      "id": "sickn33/agentic-awesome-skills/apify-brand-reputation-monitoring",
-      "name": "apify-brand-reputation-monitoring",
-      "slug": "apify-brand-reputation-monitoring",
-      "source": "sickn33/agentic-awesome-skills",
-      "skillPath": "plugins/agentic-awesome-skills-claude/skills/apify-brand-reputation-monitoring/SKILL.md",
-      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/apify-brand-reputation-monitoring/SKILL.md",
-      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-      "summary": "Scrape reviews, ratings, and brand mentions from multiple platforms using Apify Actors.",
-      "tags": [
-        "brand",
-        "video",
-        "map",
-        "environment"
-      ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
-      "contentHash": "6e1aae77abf9f55a13d0",
-      "discovery": "github-radar",
-      "firstSeenAt": "2026-12-06T10:29:08.555Z",
-      "lastSeenAt": "2026-12-06T10:29:08.555Z",
-      "seenDays": 1,
-      "qualityScore": 81,
+      "qualityScore": 96,
       "maintenanceScore": 100,
       "popularityScore": 100,
       "security": "C",
@@ -3289,29 +4299,102 @@
       },
       "classifications": [
         {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
+          "domainId": "video-design",
+          "domainName": "视频设计",
           "relevance": 34,
           "matched": [
-            "brand",
+            "video",
+            "audio"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 19,
+          "matched": [
+            "operations",
             "video"
           ]
         },
+        {
+          "domainId": "digital-media-film",
+          "domainName": "数媒影视",
+          "relevance": 16,
+          "matched": [
+            "media",
+            "video"
+          ]
+        },
+        {
+          "domainId": "ui-design",
+          "domainName": "UI设计",
+          "relevance": 5,
+          "matched": [
+            "ui"
+          ]
+        }
+      ],
+      "signalScore": 66,
+      "status": "active"
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills/makepad-layout",
+      "name": "makepad-layout",
+      "slug": "makepad-layout",
+      "source": "sickn33/agentic-awesome-skills",
+      "skillPath": "plugins/aasb-makepad-builder/skills/makepad-layout/SKILL.md",
+      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/aasb-makepad-builder/skills/makepad-layout/SKILL.md",
+      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+      "summary": "'CRITICAL: Use for Makepad layout system. Triggers on:",
+      "tags": [
+        "layout",
+        "ui",
+        "accessibility",
+        "environment"
+      ],
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
+      "contentHash": "b3e26a9dc188ae5c1647",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-06T10:29:07.859Z",
+      "lastSeenAt": "2026-12-07T11:40:43.676Z",
+      "seenDays": 2,
+      "qualityScore": 85,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "B",
+      "securityScore": 88,
+      "securityFindings": [
+        {
+          "name": "network",
+          "severity": "medium",
+          "weight": 10
+        }
+      ],
+      "capabilities": {
+        "shell": false,
+        "network": true,
+        "secrets": false,
+        "packageInstall": false,
+        "filesystemWrite": false
+      },
+      "classifications": [
         {
           "domainId": "visual-communication",
           "domainName": "视觉传达",
           "relevance": 26,
           "matched": [
-            "brand"
+            "layout"
           ]
         },
         {
-          "domainId": "architecture-design",
-          "domainName": "建筑设计",
-          "relevance": 16,
+          "domainId": "ui-design",
+          "domainName": "UI设计",
+          "relevance": 24,
           "matched": [
-            "map",
-            "environment"
+            "ui",
+            "layout",
+            "accessibility"
           ]
         },
         {
@@ -3321,9 +4404,188 @@
           "matched": [
             "environment"
           ]
+        },
+        {
+          "domainId": "experience-design",
+          "domainName": "体验设计",
+          "relevance": 11,
+          "matched": [
+            "accessibility"
+          ]
         }
       ],
-      "signalScore": 63,
+      "signalScore": 66,
+      "status": "active"
+    },
+    {
+      "id": "heygen-com/hyperframes/frost-sequence-camera-orbit",
+      "name": "frost-sequence-camera-orbit",
+      "slug": "frost-sequence-camera-orbit",
+      "source": "heygen-com/hyperframes",
+      "skillPath": "registry/blocks/frost-sequence-camera-orbit/SKILL.md",
+      "githubUrl": "https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/frost-sequence-camera-orbit/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes",
+      "summary": "An orbiting camera follows an ice logo as it breaks apart, reforms into two text moments, and fades. HyperFrames block, 1920×1080, 22.5s, 216 variables.",
+      "tags": [
+        "video",
+        "interior",
+        "environment"
+      ],
+      "repoStars": 96900,
+      "pushedAt": "2026-12-07T11:39:14Z",
+      "contentHash": "01a748391fa87ffc9b5e",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-07T11:40:37.246Z",
+      "lastSeenAt": "2026-12-07T11:40:37.246Z",
+      "seenDays": 1,
+      "qualityScore": 81,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "B",
+      "securityScore": 88,
+      "securityFindings": [
+        {
+          "name": "network",
+          "severity": "medium",
+          "weight": 10
+        }
+      ],
+      "capabilities": {
+        "shell": true,
+        "network": true,
+        "secrets": false,
+        "packageInstall": false,
+        "filesystemWrite": false
+      },
+      "classifications": [
+        {
+          "domainId": "video-design",
+          "domainName": "视频设计",
+          "relevance": 26,
+          "matched": [
+            "video"
+          ]
+        },
+        {
+          "domainId": "environmental-design",
+          "domainName": "环艺设计",
+          "relevance": 22,
+          "matched": [
+            "interior",
+            "environment"
+          ]
+        },
+        {
+          "domainId": "architecture-design",
+          "domainName": "建筑设计",
+          "relevance": 22,
+          "matched": [
+            "environment",
+            "interior"
+          ]
+        },
+        {
+          "domainId": "folk-art",
+          "domainName": "民间艺术",
+          "relevance": 13,
+          "matched": [
+            "art",
+            "color"
+          ]
+        }
+      ],
+      "signalScore": 65,
+      "status": "active"
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills/brand-growth-system-builder",
+      "name": "brand-growth-system-builder",
+      "slug": "brand-growth-system-builder",
+      "source": "sickn33/agentic-awesome-skills",
+      "skillPath": "plugins/agentic-awesome-skills-claude/skills/brand-growth-system-builder/SKILL.md",
+      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/brand-growth-system-builder/SKILL.md",
+      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+      "summary": "Route requests across 13 brand and growth modules. Use when an SME needs help choosing branding, website, local SEO, content, or cloud-planning workflows.",
+      "tags": [
+        "visual",
+        "brand",
+        "design",
+        "ui",
+        "design-system"
+      ],
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
+      "contentHash": "82a06d064e050ba061b4",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-06T10:29:10.173Z",
+      "lastSeenAt": "2026-12-07T11:40:46.143Z",
+      "seenDays": 2,
+      "qualityScore": 85,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "C",
+      "securityScore": 66,
+      "securityFindings": [
+        {
+          "name": "secret-access",
+          "severity": "high",
+          "weight": 18
+        },
+        {
+          "name": "network",
+          "severity": "medium",
+          "weight": 10
+        }
+      ],
+      "capabilities": {
+        "shell": false,
+        "network": true,
+        "secrets": true,
+        "packageInstall": false,
+        "filesystemWrite": false
+      },
+      "classifications": [
+        {
+          "domainId": "visual-communication",
+          "domainName": "视觉传达",
+          "relevance": 34,
+          "matched": [
+            "visual",
+            "brand"
+          ]
+        },
+        {
+          "domainId": "ui-design",
+          "domainName": "UI设计",
+          "relevance": 24,
+          "matched": [
+            "design",
+            "ui",
+            "design-system"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 24,
+          "matched": [
+            "design",
+            "brand",
+            "visual"
+          ]
+        },
+        {
+          "domainId": "fashion-design",
+          "domainName": "服装设计",
+          "relevance": 24,
+          "matched": [
+            "design",
+            "brand",
+            "visual"
+          ]
+        }
+      ],
+      "signalScore": 64,
       "status": "active"
     },
     {
@@ -3340,13 +4602,13 @@
         "operations",
         "product"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "8d7d83369463ccb152f5",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:09.191Z",
-      "lastSeenAt": "2026-12-06T10:29:09.191Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:44.950Z",
+      "seenDays": 2,
       "qualityScore": 85,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -3406,7 +4668,7 @@
           ]
         }
       ],
-      "signalScore": 62,
+      "signalScore": 63,
       "status": "active"
     },
     {
@@ -3422,13 +4684,13 @@
         "communication",
         "environment"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "4d5ebd28ac599700cb94",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:09.364Z",
-      "lastSeenAt": "2026-12-06T10:29:09.364Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:45.161Z",
+      "seenDays": 2,
       "qualityScore": 85,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -3487,7 +4749,7 @@
           ]
         }
       ],
-      "signalScore": 62,
+      "signalScore": 63,
       "status": "active"
     },
     {
@@ -3504,13 +4766,13 @@
         "operations",
         "campaign"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "cf0cd0978499c44c43f0",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:09.536Z",
-      "lastSeenAt": "2026-12-06T10:29:09.536Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:45.353Z",
+      "seenDays": 2,
       "qualityScore": 85,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -3570,7 +4832,7 @@
           ]
         }
       ],
-      "signalScore": 62,
+      "signalScore": 63,
       "status": "active"
     },
     {
@@ -3585,15 +4847,16 @@
       "tags": [
         "brand",
         "art",
-        "pattern"
+        "pattern",
+        "environment"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "45c877dad9dd1d238859",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:10.013Z",
-      "lastSeenAt": "2026-12-06T10:29:10.013Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:45.960Z",
+      "seenDays": 2,
       "qualityScore": 92,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -3628,14 +4891,6 @@
           ]
         },
         {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
-          "relevance": 26,
-          "matched": [
-            "brand"
-          ]
-        },
-        {
           "domainId": "folk-art",
           "domainName": "民间艺术",
           "relevance": 13,
@@ -3651,9 +4906,17 @@
           "matched": [
             "environment"
           ]
+        },
+        {
+          "domainId": "experience-design",
+          "domainName": "体验设计",
+          "relevance": 11,
+          "matched": [
+            "research"
+          ]
         }
       ],
-      "signalScore": 62,
+      "signalScore": 63,
       "status": "active"
     },
     {
@@ -3670,13 +4933,13 @@
         "operations",
         "ui"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "57367fbf4609f26507f5",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:13.040Z",
-      "lastSeenAt": "2026-12-06T10:29:13.040Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:49.453Z",
+      "seenDays": 2,
       "qualityScore": 85,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -3735,7 +4998,7 @@
           ]
         }
       ],
-      "signalScore": 62,
+      "signalScore": 63,
       "status": "active"
     },
     {
@@ -3753,13 +5016,13 @@
         "research",
         "art"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "faa64023c4e4e0e36c5c",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:12.877Z",
-      "lastSeenAt": "2026-12-06T10:29:12.877Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:49.223Z",
+      "seenDays": 2,
       "qualityScore": 85,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -3820,7 +5083,7 @@
           ]
         }
       ],
-      "signalScore": 61,
+      "signalScore": 62,
       "status": "active"
     },
     {
@@ -3836,13 +5099,13 @@
         "visual",
         "art"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "2dd39b9462a433f07ef4",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:14.569Z",
-      "lastSeenAt": "2026-12-06T10:29:14.569Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:51.266Z",
+      "seenDays": 2,
       "qualityScore": 85,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -3877,19 +5140,19 @@
           ]
         },
         {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
-          "relevance": 26,
-          "matched": [
-            "visual"
-          ]
-        },
-        {
           "domainId": "folk-art",
           "domainName": "民间艺术",
           "relevance": 13,
           "matched": [
             "art",
+            "visual"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 8,
+          "matched": [
             "visual"
           ]
         },
@@ -3902,7 +5165,7 @@
           ]
         }
       ],
-      "signalScore": 61,
+      "signalScore": 62,
       "status": "active"
     },
     {
@@ -3920,13 +5183,13 @@
         "product",
         "art"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
       "contentHash": "33bf6245f2d4f6c7322a",
       "discovery": "github-radar",
       "firstSeenAt": "2026-12-06T10:29:14.904Z",
-      "lastSeenAt": "2026-12-06T10:29:14.904Z",
-      "seenDays": 1,
+      "lastSeenAt": "2026-12-07T11:40:51.690Z",
+      "seenDays": 2,
       "qualityScore": 85,
       "maintenanceScore": 100,
       "popularityScore": 100,
@@ -3992,31 +5255,122 @@
           ]
         }
       ],
+      "signalScore": 62,
+      "status": "active"
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills/apify-brand-reputation-monitoring",
+      "name": "apify-brand-reputation-monitoring",
+      "slug": "apify-brand-reputation-monitoring",
+      "source": "sickn33/agentic-awesome-skills",
+      "skillPath": "plugins/agentic-awesome-skills-claude/skills/apify-brand-reputation-monitoring/SKILL.md",
+      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/apify-brand-reputation-monitoring/SKILL.md",
+      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+      "summary": "Scrape reviews, ratings, and brand mentions from multiple platforms using Apify Actors.",
+      "tags": [
+        "brand",
+        "video",
+        "map",
+        "environment"
+      ],
+      "repoStars": 50973,
+      "pushedAt": "2026-12-07T11:37:12Z",
+      "contentHash": "6e1aae77abf9f55a13d0",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-06T10:29:08.555Z",
+      "lastSeenAt": "2026-12-07T11:40:44.089Z",
+      "seenDays": 2,
+      "qualityScore": 81,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "C",
+      "securityScore": 66,
+      "securityFindings": [
+        {
+          "name": "secret-access",
+          "severity": "high",
+          "weight": 18
+        },
+        {
+          "name": "network",
+          "severity": "medium",
+          "weight": 10
+        },
+        {
+          "name": "filesystem-write",
+          "severity": "medium",
+          "weight": 9
+        }
+      ],
+      "capabilities": {
+        "shell": true,
+        "network": true,
+        "secrets": true,
+        "packageInstall": false,
+        "filesystemWrite": true
+      },
+      "classifications": [
+        {
+          "domainId": "visual-communication",
+          "domainName": "视觉传达",
+          "relevance": 26,
+          "matched": [
+            "brand"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 16,
+          "matched": [
+            "brand",
+            "video"
+          ]
+        },
+        {
+          "domainId": "architecture-design",
+          "domainName": "建筑设计",
+          "relevance": 16,
+          "matched": [
+            "map",
+            "environment"
+          ]
+        },
+        {
+          "domainId": "environmental-design",
+          "domainName": "环艺设计",
+          "relevance": 11,
+          "matched": [
+            "environment"
+          ]
+        }
+      ],
       "signalScore": 61,
       "status": "active"
     },
     {
-      "id": "sickn33/agentic-awesome-skills/agent-evaluation-reporting",
-      "name": "agent-evaluation-reporting",
-      "slug": "agent-evaluation-reporting",
-      "source": "sickn33/agentic-awesome-skills",
-      "skillPath": "plugins/aasb-aas-ai-product-evaluation-ops/skills/agent-evaluation-reporting/SKILL.md",
-      "githubUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/aasb-aas-ai-product-evaluation-ops/skills/agent-evaluation-reporting/SKILL.md",
-      "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-      "summary": "Use when summarizing agent evaluations where autonomous, assisted, failed, timed-out, or invalid outcomes must remain distinct and comparable.",
+      "id": "heygen-com/hyperframes/seam-craft",
+      "name": "seam-craft",
+      "slug": "seam-craft",
+      "source": "heygen-com/hyperframes",
+      "skillPath": ".agents/skills/seam-craft/SKILL.md",
+      "githubUrl": "https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/seam-craft/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes",
+      "summary": "Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite correctly on the master timeline. Load when assembling the master timeline / index.html, when a white flash appears at a cut or crossfade seam (especially on dark films), when reasoning ",
       "tags": [
-        "product",
-        "map",
-        "environment"
+        "video",
+        "film",
+        "art",
+        "craft"
       ],
-      "repoStars": 50913,
-      "pushedAt": "2026-12-06T10:22:25Z",
-      "contentHash": "b11aaa1974c38fd0bf65",
+      "repoStars": 96900,
+      "pushedAt": "2026-12-07T11:39:14Z",
+      "contentHash": "c5aa27c6d6c088fa0bec",
       "discovery": "github-radar",
-      "firstSeenAt": "2026-12-06T10:29:31.090Z",
-      "lastSeenAt": "2026-12-06T10:29:31.091Z",
+      "firstSeenAt": "2026-12-07T11:40:34.039Z",
+      "lastSeenAt": "2026-12-07T11:40:34.039Z",
       "seenDays": 1,
-      "qualityScore": 81,
+      "qualityScore": 73,
       "maintenanceScore": 100,
       "popularityScore": 100,
       "security": "C",
@@ -4037,40 +5391,109 @@
       },
       "classifications": [
         {
-          "domainId": "operations-design",
-          "domainName": "运营设计",
-          "relevance": 26,
+          "domainId": "video-design",
+          "domainName": "视频设计",
+          "relevance": 31,
           "matched": [
-            "product"
+            "video",
+            "film"
           ]
         },
         {
-          "domainId": "architecture-design",
-          "domainName": "建筑设计",
-          "relevance": 16,
+          "domainId": "digital-media-film",
+          "domainName": "数媒影视",
+          "relevance": 13,
           "matched": [
-            "map",
-            "environment"
+            "film",
+            "video"
           ]
         },
         {
-          "domainId": "environmental-design",
-          "domainName": "环艺设计",
+          "domainId": "folk-art",
+          "domainName": "民间艺术",
+          "relevance": 13,
+          "matched": [
+            "art",
+            "craft"
+          ]
+        },
+        {
+          "domainId": "experience-design",
+          "domainName": "体验设计",
           "relevance": 11,
           "matched": [
-            "environment"
-          ]
-        },
-        {
-          "domainId": "industrial-design",
-          "domainName": "工业设计",
-          "relevance": 8,
-          "matched": [
-            "product"
+            "prototype"
           ]
         }
       ],
       "signalScore": 60,
+      "status": "active"
+    },
+    {
+      "id": "heygen-com/hyperframes/registry-pinned-command",
+      "name": "Registry Pinned Command",
+      "slug": "registry-pinned-command",
+      "source": "heygen-com/hyperframes",
+      "skillPath": "scripts/fixtures/registry-pinned-command/SKILL.md",
+      "githubUrl": "https://github.com/heygen-com/hyperframes/blob/main/scripts/fixtures/registry-pinned-command/SKILL.md",
+      "installUrl": "https://github.com/heygen-com/hyperframes",
+      "summary": "Open-source agent skill discovered by SkillRadar.",
+      "tags": [
+        "video"
+      ],
+      "repoStars": 96900,
+      "pushedAt": "2026-12-07T11:39:14Z",
+      "contentHash": "283249cb20387bf3a3f3",
+      "discovery": "github-radar",
+      "firstSeenAt": "2026-12-07T11:40:38.022Z",
+      "lastSeenAt": "2026-12-07T11:40:38.022Z",
+      "seenDays": 1,
+      "qualityScore": 35,
+      "maintenanceScore": 100,
+      "popularityScore": 100,
+      "security": "A",
+      "securityScore": 100,
+      "securityFindings": [],
+      "capabilities": {
+        "shell": true,
+        "network": false,
+        "secrets": false,
+        "packageInstall": false,
+        "filesystemWrite": false
+      },
+      "classifications": [
+        {
+          "domainId": "video-design",
+          "domainName": "视频设计",
+          "relevance": 26,
+          "matched": [
+            "video"
+          ]
+        },
+        {
+          "domainId": "operations-design",
+          "domainName": "运营设计",
+          "relevance": 8,
+          "matched": [
+            "video"
+          ]
+        },
+        {
+          "domainId": "digital-media-film",
+          "domainName": "数媒影视",
+          "relevance": 8,
+          "matched": [
+            "video"
+          ]
+        },
+        {
+          "domainId": "ui-design",
+          "domainName": "UI设计",
+          "relevance": 0,
+          "matched": []
+        }
+      ],
+      "signalScore": 59,
       "status": "active"
     }
   ]
