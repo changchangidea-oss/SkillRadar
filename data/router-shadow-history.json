@@ -1,64 +1,9 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T11:45:45.402Z",
+  "updatedAt": "2026-12-08T13:25:33.311Z",
   "requiredSnapshots": 3,
   "currentContentHashVersion": 2,
   "snapshots": [
-    {
-      "generatedAt": "2026-10-11T09:03:07.850Z",
-      "registrySnapshot": {
-        "contentHash": "3af1b629d8790c0b8078bb773c4c5d814735539222b1f402a26f896983119c2e",
-        "contentHashVersion": 2,
-        "generatedAt": "2026-10-11T09:02:35.179Z",
-        "totalCount": 393,
-        "mode": "local-bundled"
-      },
-      "evalVersion": 2,
-      "specificityPolicyVersion": 5,
-      "production": {
-        "profile": "ranking-v2.1",
-        "cases": 54,
-        "passed": 50,
-        "contractPassed": 10,
-        "contractCases": 10,
-        "coveragePassed": 40,
-        "coverageCases": 44,
-        "unsafeTop3": 0,
-        "lowEvidenceTop3": 0,
-        "specificityFailures": 3,
-        "capabilityGapCases": 33,
-        "averageRecommendationCount": 1.91,
-        "expectedHitsTotal": 31,
-        "signalHitsTotal": 130,
-        "anchorSignalHitsTotal": 31,
-        "averageTop1Score": 75.4
-      },
-      "candidate": {
-        "profile": "facet-heavy-rerank-v0.6-shadow",
-        "cases": 54,
-        "passed": 50,
-        "contractPassed": 10,
-        "contractCases": 10,
-        "coveragePassed": 40,
-        "coverageCases": 44,
-        "unsafeTop3": 0,
-        "lowEvidenceTop3": 1,
-        "specificityFailures": 3,
-        "capabilityGapCases": 32,
-        "averageRecommendationCount": 1.94,
-        "expectedHitsTotal": 31,
-        "signalHitsTotal": 130,
-        "anchorSignalHitsTotal": 31,
-        "averageTop1Score": 75.4
-      },
-      "gates": {
-        "safetyPass": true,
-        "contractNonRegression": true,
-        "coverageNonRegression": true,
-        "evidenceDelta": -1
-      },
-      "decision": "hold"
-    },
     {
       "generatedAt": "2026-10-12T09:23:39.421Z",
       "registrySnapshot": {
@@ -1095,6 +1040,61 @@
         "signalHitsTotal": 124,
         "anchorSignalHitsTotal": 27,
         "averageTop1Score": 72.1
+      },
+      "gates": {
+        "safetyPass": true,
+        "contractNonRegression": true,
+        "coverageNonRegression": true,
+        "evidenceDelta": -1
+      },
+      "decision": "hold"
+    },
+    {
+      "generatedAt": "2026-12-08T13:25:33.311Z",
+      "registrySnapshot": {
+        "contentHash": "8389447c535f43808ab13d22666e8117e52562c128b6f8a7762e03cca8c4766b",
+        "contentHashVersion": 2,
+        "generatedAt": "2026-12-08T13:25:06.024Z",
+        "totalCount": 411,
+        "mode": "local-bundled"
+      },
+      "evalVersion": 2,
+      "specificityPolicyVersion": 5,
+      "production": {
+        "profile": "ranking-v2.1",
+        "cases": 54,
+        "passed": 46,
+        "contractPassed": 10,
+        "contractCases": 10,
+        "coveragePassed": 36,
+        "coverageCases": 44,
+        "unsafeTop3": 0,
+        "lowEvidenceTop3": 0,
+        "specificityFailures": 7,
+        "capabilityGapCases": 35,
+        "averageRecommendationCount": 1.78,
+        "expectedHitsTotal": 31,
+        "signalHitsTotal": 124,
+        "anchorSignalHitsTotal": 27,
+        "averageTop1Score": 72.2
+      },
+      "candidate": {
+        "profile": "facet-heavy-rerank-v0.6-shadow",
+        "cases": 54,
+        "passed": 46,
+        "contractPassed": 10,
+        "contractCases": 10,
+        "coveragePassed": 36,
+        "coverageCases": 44,
+        "unsafeTop3": 0,
+        "lowEvidenceTop3": 1,
+        "specificityFailures": 7,
+        "capabilityGapCases": 34,
+        "averageRecommendationCount": 1.8,
+        "expectedHitsTotal": 31,
+        "signalHitsTotal": 124,
+        "anchorSignalHitsTotal": 27,
+        "averageTop1Score": 72.2
       },
       "gates": {
         "safetyPass": true,

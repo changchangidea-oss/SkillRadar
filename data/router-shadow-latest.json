@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T11:45:45.402Z",
+  "generatedAt": "2026-12-08T13:25:33.311Z",
   "evalVersion": 2,
   "specificityPolicyVersion": 5,
   "registrySnapshot": {
-    "contentHash": "40810fe8b11d5351d7558460566fb494e3c36d9c8e572acbacdb744e55094412",
+    "contentHash": "8389447c535f43808ab13d22666e8117e52562c128b6f8a7762e03cca8c4766b",
     "contentHashVersion": 2,
-    "generatedAt": "2026-12-07T11:45:10.908Z",
-    "totalCount": 408,
+    "generatedAt": "2026-12-08T13:25:06.024Z",
+    "totalCount": 411,
     "mode": "local-bundled"
   },
   "production": {
@@ -21,11 +21,11 @@
     "lowEvidenceTop3": 0,
     "specificityFailures": 7,
     "capabilityGapCases": 35,
-    "averageRecommendationCount": 1.8,
+    "averageRecommendationCount": 1.78,
     "expectedHitsTotal": 31,
     "signalHitsTotal": 124,
     "anchorSignalHitsTotal": 27,
-    "averageTop1Score": 72.1
+    "averageTop1Score": 72.2
   },
   "candidate": {
     "profile": "facet-heavy-rerank-v0.6-shadow",
@@ -39,11 +39,11 @@
     "lowEvidenceTop3": 1,
     "specificityFailures": 7,
     "capabilityGapCases": 34,
-    "averageRecommendationCount": 1.81,
+    "averageRecommendationCount": 1.8,
     "expectedHitsTotal": 31,
     "signalHitsTotal": 124,
     "anchorSignalHitsTotal": 27,
-    "averageTop1Score": 72.1
+    "averageTop1Score": 72.2
   },
   "gates": {
     "safetyPass": true,
@@ -249,12 +249,12 @@
       "productionTop3": [
         "langgenius/dify/frontend-testing-c86f15",
         "langgenius/dify/e2e-cucumber-playwright-1de203",
-        "langgenius/dify/frontend-data-fetching-9b9cbd"
+        "ModelEngine-Group/nexent/skills-2f5105"
       ],
       "candidateTop3": [
         "langgenius/dify/frontend-testing-c86f15",
         "langgenius/dify/e2e-cucumber-playwright-1de203",
-        "langgenius/dify/frontend-data-fetching-9b9cbd"
+        "ModelEngine-Group/nexent/skills-2f5105"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -270,13 +270,13 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "sickn33/agentic-awesome-skills/rag-implementation-f48448",
         "ai-sdk",
+        "sickn33/agentic-awesome-skills/rag-implementation-f48448",
         "sickn33/agentic-awesome-skills/agent-memory-systems-e914d8"
       ],
       "candidateTop3": [
-        "sickn33/agentic-awesome-skills/rag-implementation-f48448",
         "ai-sdk",
+        "sickn33/agentic-awesome-skills/rag-implementation-f48448",
         "sickn33/agentic-awesome-skills/agent-memory-systems-e914d8"
       ],
       "productionRecommendationCount": 3,
@@ -293,14 +293,14 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "sickn33/agentic-awesome-skills/mcp-builder-05e67f",
+        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631",
         "cheaper-inference/OmniRoute/cli-mcp-d93c28",
-        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631"
+        "sickn33/agentic-awesome-skills/mcp-builder-05e67f"
       ],
       "candidateTop3": [
-        "sickn33/agentic-awesome-skills/mcp-builder-05e67f",
+        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631",
         "cheaper-inference/OmniRoute/cli-mcp-d93c28",
-        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631"
+        "sickn33/agentic-awesome-skills/mcp-builder-05e67f"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -805,15 +805,13 @@
       "productionSpecificityPass": false,
       "candidateSpecificityPass": false,
       "productionTop3": [
-        "sickn33/agentic-awesome-skills/skill-security-audit-48c7c5",
         "garrytan/gbrain/mcp-access-bfadc8"
       ],
       "candidateTop3": [
-        "sickn33/agentic-awesome-skills/skill-security-audit-48c7c5",
         "garrytan/gbrain/mcp-access-bfadc8"
       ],
-      "productionRecommendationCount": 2,
-      "candidateRecommendationCount": 2,
+      "productionRecommendationCount": 1,
+      "candidateRecommendationCount": 1,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -864,14 +862,14 @@
       "productionSpecificityPass": false,
       "candidateSpecificityPass": false,
       "productionTop3": [
+        "gmh5225/awesome-game-security/mobile-security-9abeca",
         "callstackincubator/agent-skills/agent-device-f62531",
-        "milind-soni/OpenMausBot/phone-harness-a191aa",
-        "callstackincubator/agent-skills/assess-react-native-migration-43ffb6"
+        "milind-soni/OpenMausBot/phone-harness-a191aa"
       ],
       "candidateTop3": [
+        "gmh5225/awesome-game-security/mobile-security-9abeca",
         "callstackincubator/agent-skills/agent-device-f62531",
-        "milind-soni/OpenMausBot/phone-harness-a191aa",
-        "callstackincubator/agent-skills/assess-react-native-migration-43ffb6"
+        "milind-soni/OpenMausBot/phone-harness-a191aa"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -1121,12 +1119,12 @@
       "candidateSpecificityPass": true,
       "productionTop3": [
         "remotion-dev/skills/remotion-best-practices",
-        "heygen-com/hyperframes/motion-doctrine",
+        "heygen-com/hyperframes/remotion-to-hyperframes-2b3c61",
         "remotion-dev/skills/remotion-multimedia"
       ],
       "candidateTop3": [
         "remotion-dev/skills/remotion-best-practices",
-        "heygen-com/hyperframes/motion-doctrine",
+        "heygen-com/hyperframes/remotion-to-hyperframes-2b3c61",
         "remotion-dev/skills/remotion-multimedia"
       ],
       "productionRecommendationCount": 3,
@@ -1143,14 +1141,14 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "sickn33/agentic-awesome-skills/rust-vectored-short-writes",
-        "mitsuhiko/agent-stuff/openscad",
-        "sickn33/agentic-awesome-skills/azure-communication-chat-java"
+        "sickn33/agentic-awesome-skills/advanced-evaluation",
+        "sickn33/agentic-awesome-skills/analytics-product",
+        "sickn33/agentic-awesome-skills/rust-vectored-short-writes"
       ],
       "candidateTop3": [
-        "sickn33/agentic-awesome-skills/rust-vectored-short-writes",
-        "mitsuhiko/agent-stuff/openscad",
-        "sickn33/agentic-awesome-skills/azure-communication-chat-java"
+        "sickn33/agentic-awesome-skills/advanced-evaluation",
+        "sickn33/agentic-awesome-skills/analytics-product",
+        "sickn33/agentic-awesome-skills/rust-vectored-short-writes"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
