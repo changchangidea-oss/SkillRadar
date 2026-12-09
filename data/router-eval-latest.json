@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T13:25:16.930Z",
+  "generatedAt": "2026-12-09T15:02:49.107Z",
   "evalVersion": 2,
   "specificityPolicyVersion": 5,
   "rankingVersion": "2.1",
   "cases": 54,
-  "passed": 46,
-  "passRate": 0.852,
+  "passed": 47,
+  "passRate": 0.87,
   "contract": {
     "cases": 10,
     "passed": 10,
@@ -13,20 +13,20 @@
   },
   "coverage": {
     "cases": 44,
-    "passed": 36,
-    "passRate": 0.818
+    "passed": 37,
+    "passRate": 0.841
   },
   "unsafeTop3": 0,
   "lowEvidenceTop3": 0,
   "candidateEvidenceFailures": 0,
-  "specificityFailures": 7,
+  "specificityFailures": 6,
   "capabilityGapCases": 35,
   "averageRecommendationCount": 1.78,
   "averageRelevantTop3": 1.78,
   "averageTop1Score": 72.2,
   "expectedHitsTotal": 31,
-  "signalHitsTotal": 124,
-  "anchorSignalHitsTotal": 27,
+  "signalHitsTotal": 125,
+  "anchorSignalHitsTotal": 28,
   "byDomain": {
     "AI Agents": {
       "cases": 6,
@@ -46,7 +46,7 @@
       "specificityFailures": 0,
       "capabilityGapCases": 7,
       "passRate": 1,
-      "averageRecommendationCount": 1.38
+      "averageRecommendationCount": 1.25
     },
     "Design & Media": {
       "cases": 5,
@@ -76,7 +76,7 @@
       "specificityFailures": 1,
       "capabilityGapCases": 5,
       "passRate": 0.8,
-      "averageRecommendationCount": 1.2
+      "averageRecommendationCount": 1.4
     },
     "Testing & Quality": {
       "cases": 5,
@@ -110,12 +110,12 @@
     },
     "Mobile": {
       "cases": 4,
-      "passed": 1,
+      "passed": 2,
       "lowEvidenceTop3": 0,
       "candidateEvidenceFailures": 0,
-      "specificityFailures": 3,
+      "specificityFailures": 2,
       "capabilityGapCases": 1,
-      "passRate": 0.25,
+      "passRate": 0.5,
       "averageRecommendationCount": 2.25
     },
     "Automation & Integrations": {
@@ -325,10 +325,9 @@
       "tier": "contract",
       "pass": true,
       "top3": [
-        "shadcn",
-        "sickn33/agentic-awesome-skills/brand-vibes"
+        "shadcn"
       ],
-      "recommendation_count": 2,
+      "recommendation_count": 1,
       "capability_gap": true,
       "top1_score": 89,
       "expected_hits": 1,
@@ -337,7 +336,7 @@
       "anchor_candidate_count": 0,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 2,
+      "relevant_top3": 1,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -357,30 +356,13 @@
             "accessible",
             "dashboard"
           ]
-        },
-        {
-          "id": "sickn33/agentic-awesome-skills/brand-vibes",
-          "score": 69,
-          "coverage": 0.57,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 2,
-          "anchor_hits": 0,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "shadcn",
-            "design-system"
-          ]
         }
       ],
       "signals": [
         "shadcn",
         "design-system",
         "accessible",
-        "dashboard",
-        "sickn33-agentic-awesome-skills-brand-vibes",
-        "brand-vibes"
+        "dashboard"
       ]
     },
     {
@@ -1318,7 +1300,7 @@
         },
         {
           "id": "fastapi/fastapi/fastapi-5a4493",
-          "score": 67,
+          "score": 68,
           "coverage": 0.6,
           "expected": false,
           "relevant": true,
@@ -2109,18 +2091,19 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "github"
+        "github",
+        "callstackincubator/agent-skills/github-actions-53c661"
       ],
-      "recommendation_count": 1,
+      "recommendation_count": 2,
       "capability_gap": true,
       "top1_score": 78,
       "expected_hits": 1,
       "signal_hits": 2,
       "anchor_signal_hits": 1,
-      "anchor_candidate_count": 1,
+      "anchor_candidate_count": 2,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 1,
+      "relevant_top3": 2,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -2140,13 +2123,31 @@
             "workflow",
             "repository"
           ]
+        },
+        {
+          "id": "callstackincubator/agent-skills/github-actions-53c661",
+          "score": 58,
+          "coverage": 0.46,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 1,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "github",
+            "ci",
+            "workflow"
+          ]
         }
       ],
       "signals": [
         "github",
         "ci",
         "workflow",
-        "repository"
+        "repository",
+        "callstackincubator-agent-skills-github-actions-53c661",
+        "github-actions"
       ]
     },
     {
@@ -2363,25 +2364,41 @@
       "id": "react-native-expo",
       "domain": "Mobile",
       "tier": "coverage",
-      "pass": false,
+      "pass": true,
       "top3": [
+        "callstackincubator/agent-skills/react-native-brownfield-migration-d1e8d7",
         "callstackincubator/agent-skills/react-native-testing-6ef74d",
-        "callstackincubator/agent-skills/assess-react-native-migration-43ffb6",
-        "callstackincubator/agent-skills/react-native-best-practices-260d4b"
+        "callstackincubator/agent-skills/create-react-native-library-5131b0"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
-      "top1_score": 82,
+      "top1_score": 92,
       "expected_hits": 0,
-      "signal_hits": 2,
-      "anchor_signal_hits": 1,
+      "signal_hits": 3,
+      "anchor_signal_hits": 2,
       "anchor_candidate_count": 3,
       "candidate_evidence_failures": 0,
-      "specificity_pass": false,
+      "specificity_pass": true,
       "relevant_top3": 3,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
+        {
+          "id": "callstackincubator/agent-skills/react-native-brownfield-migration-d1e8d7",
+          "score": 92,
+          "coverage": 1,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 3,
+          "anchor_hits": 2,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "react-native",
+            "expo",
+            "mobile"
+          ]
+        },
         {
           "id": "callstackincubator/agent-skills/react-native-testing-6ef74d",
           "score": 82,
@@ -2398,23 +2415,8 @@
           ]
         },
         {
-          "id": "callstackincubator/agent-skills/assess-react-native-migration-43ffb6",
-          "score": 78,
-          "coverage": 0.78,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 2,
-          "anchor_hits": 1,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "react-native",
-            "mobile"
-          ]
-        },
-        {
-          "id": "callstackincubator/agent-skills/react-native-best-practices-260d4b",
-          "score": 80,
+          "id": "callstackincubator/agent-skills/create-react-native-library-5131b0",
+          "score": 82,
           "coverage": 0.78,
           "expected": false,
           "relevant": true,
@@ -2430,13 +2432,14 @@
       ],
       "signals": [
         "react-native",
+        "expo",
         "mobile",
+        "callstackincubator-agent-skills-react-native-brownfield-migration-d1e8d7",
+        "react-native-brownfield-migration",
         "callstackincubator-agent-skills-react-native-testing-6ef74d",
         "react-native-testing",
-        "callstackincubator-agent-skills-assess-react-native-migration-43ffb6",
-        "assess-react-native-migration",
-        "callstackincubator-agent-skills-react-native-best-practices-260d4b",
-        "react-native-best-practices"
+        "callstackincubator-agent-skills-create-react-native-library-5131b0",
+        "create-react-native-library"
       ]
     },
     {
@@ -2468,7 +2471,7 @@
       "top3": [
         "gmh5225/awesome-game-security/mobile-security-9abeca",
         "callstackincubator/agent-skills/agent-device-f62531",
-        "milind-soni/OpenMausBot/phone-harness-a191aa"
+        "callstackincubator/agent-skills/react-native-brownfield-migration-d1e8d7"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -2514,7 +2517,7 @@
           ]
         },
         {
-          "id": "milind-soni/OpenMausBot/phone-harness-a191aa",
+          "id": "callstackincubator/agent-skills/react-native-brownfield-migration-d1e8d7",
           "score": 39,
           "coverage": 0.23,
           "expected": false,
@@ -2536,8 +2539,8 @@
         "mobile-security",
         "callstackincubator-agent-skills-agent-device-f62531",
         "agent-device",
-        "milind-soni-openmausbot-phone-harness-a191aa",
-        "phone-harness"
+        "callstackincubator-agent-skills-react-native-brownfield-migration-d1e8d7",
+        "react-native-brownfield-migration"
       ]
     },
     {
@@ -2548,7 +2551,7 @@
       "top3": [
         "flutter/agent-plugins/flutter-build-responsive-layout-ea3d50",
         "flutter/agent-plugins/flutter-add-widget-preview-8e7a10",
-        "flutter/agent-plugins/flutter-apply-architecture-best-practices-c5e4dd"
+        "flutter/agent-plugins/flutter-fix-layout-issues-4a82b9"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -2594,7 +2597,7 @@
           ]
         },
         {
-          "id": "flutter/agent-plugins/flutter-apply-architecture-best-practices-c5e4dd",
+          "id": "flutter/agent-plugins/flutter-fix-layout-issues-4a82b9",
           "score": 64,
           "coverage": 0.61,
           "expected": false,
@@ -2616,8 +2619,8 @@
         "flutter-build-responsive-layout",
         "flutter-agent-plugins-flutter-add-widget-preview-8e7a10",
         "flutter-add-widget-preview",
-        "flutter-agent-plugins-flutter-apply-architecture-best-practices-c5e4dd",
-        "flutter-apply-architecture-best-practices"
+        "flutter-agent-plugins-flutter-fix-layout-issues-4a82b9",
+        "flutter-fix-layout-issues"
       ]
     },
     {
@@ -3012,7 +3015,7 @@
         },
         {
           "id": "flutter/agent-plugins/dart-write-documentation-4c8bb5",
-          "score": 53,
+          "score": 54,
           "coverage": 0.32,
           "expected": false,
           "relevant": true,
@@ -3047,7 +3050,7 @@
       "top3": [
         "figma",
         "figma/mcp-server-guide/figma-design-to-code",
-        "figma/mcp-server-guide/figma-generate-design"
+        "vinutama/ai-prerequisites/goal-loop"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -3097,8 +3100,8 @@
           ]
         },
         {
-          "id": "figma/mcp-server-guide/figma-generate-design",
-          "score": 64,
+          "id": "vinutama/ai-prerequisites/goal-loop",
+          "score": 61,
           "coverage": 0.46,
           "expected": false,
           "relevant": true,
@@ -3121,8 +3124,8 @@
         "it",
         "figma-mcp-server-guide-figma-design-to-code",
         "figma-design-to-code",
-        "figma-mcp-server-guide-figma-generate-design",
-        "figma-generate-design"
+        "vinutama-ai-prerequisites-goal-loop",
+        "goal-loop"
       ]
     },
     {
@@ -3133,7 +3136,7 @@
       "top3": [
         "borghei/claude-skills/product-designer",
         "curiositech/some_claude_skills/ux-friction-analyzer",
-        "sickn33/agentic-awesome-skills/high-end-visual-design"
+        "vinutama/ai-prerequisites/agy-init-skills"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -3181,8 +3184,8 @@
           ]
         },
         {
-          "id": "sickn33/agentic-awesome-skills/high-end-visual-design",
-          "score": 79,
+          "id": "vinutama/ai-prerequisites/agy-init-skills",
+          "score": 72,
           "coverage": 0.67,
           "expected": false,
           "relevant": true,
@@ -3204,8 +3207,8 @@
         "product-designer",
         "curiositech-some-claude-skills-ux-friction-analyzer",
         "ux-friction-analyzer",
-        "sickn33-agentic-awesome-skills-high-end-visual-design",
-        "high-end-visual-design"
+        "vinutama-ai-prerequisites-agy-init-skills",
+        "agy-init-skills"
       ]
     },
     {
@@ -3381,13 +3384,13 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "sickn33/agentic-awesome-skills/advanced-evaluation",
-        "sickn33/agentic-awesome-skills/analytics-product",
-        "sickn33/agentic-awesome-skills/rust-vectored-short-writes"
+        "skills-on-ai/skills-on-ai/crisis-communication-plan",
+        "calesthio/generative-media-skills/ecommerce-product-imagery",
+        "mitsuhiko/agent-stuff/openscad"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
-      "top1_score": 91,
+      "top1_score": 82,
       "expected_hits": 0,
       "signal_hits": 3,
       "anchor_signal_hits": 0,
@@ -3399,45 +3402,9 @@
       "unsafe_top3": 0,
       "candidates": [
         {
-          "id": "sickn33/agentic-awesome-skills/advanced-evaluation",
-          "score": 91,
-          "coverage": 1,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 3,
-          "anchor_hits": 0,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "cad",
-            "industrial-design",
-            "industrial",
-            "product",
-            "cad"
-          ]
-        },
-        {
-          "id": "sickn33/agentic-awesome-skills/analytics-product",
-          "score": 91,
-          "coverage": 1,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 3,
-          "anchor_hits": 0,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "cad",
-            "industrial-design",
-            "industrial",
-            "product",
-            "cad"
-          ]
-        },
-        {
-          "id": "sickn33/agentic-awesome-skills/rust-vectored-short-writes",
-          "score": 75,
-          "coverage": 0.67,
+          "id": "skills-on-ai/skills-on-ai/crisis-communication-plan",
+          "score": 82,
+          "coverage": 0.78,
           "expected": false,
           "relevant": true,
           "candidate_evidence_pass": true,
@@ -3445,9 +3412,41 @@
           "anchor_hits": 0,
           "identity_anchor_hits": 0,
           "signals": [
+            "cad",
             "industrial-design",
             "industrial",
+            "cad"
+          ]
+        },
+        {
+          "id": "calesthio/generative-media-skills/ecommerce-product-imagery",
+          "score": 60,
+          "coverage": 0.44,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 0,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "industrial",
             "product"
+          ]
+        },
+        {
+          "id": "mitsuhiko/agent-stuff/openscad",
+          "score": 68,
+          "coverage": 0.56,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 0,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "cad",
+            "industrial",
+            "cad"
           ]
         }
       ],
@@ -3455,13 +3454,13 @@
         "cad",
         "industrial-design",
         "industrial",
+        "skills-on-ai-skills-on-ai-crisis-communication-plan",
+        "crisis-communication-plan",
         "product",
-        "sickn33-agentic-awesome-skills-advanced-evaluation",
-        "advanced-evaluation",
-        "sickn33-agentic-awesome-skills-analytics-product",
-        "analytics-product",
-        "sickn33-agentic-awesome-skills-rust-vectored-short-writes",
-        "rust-vectored-short-writes"
+        "calesthio-generative-media-skills-ecommerce-product-imagery",
+        "e-commerce-product-imagery",
+        "mitsuhiko-agent-stuff-openscad",
+        "openscad"
       ]
     }
   ]
