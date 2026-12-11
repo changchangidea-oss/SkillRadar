@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T17:01:15.881Z",
+  "generatedAt": "2026-12-11T18:21:28.659Z",
   "evalVersion": 2,
   "specificityPolicyVersion": 5,
   "rankingVersion": "2.1",
   "cases": 54,
-  "passed": 47,
-  "passRate": 0.87,
+  "passed": 48,
+  "passRate": 0.889,
   "contract": {
     "cases": 10,
     "passed": 10,
@@ -13,20 +13,20 @@
   },
   "coverage": {
     "cases": 44,
-    "passed": 37,
-    "passRate": 0.841
+    "passed": 38,
+    "passRate": 0.864
   },
   "unsafeTop3": 0,
   "lowEvidenceTop3": 0,
   "candidateEvidenceFailures": 0,
-  "specificityFailures": 6,
+  "specificityFailures": 5,
   "capabilityGapCases": 35,
-  "averageRecommendationCount": 1.78,
-  "averageRelevantTop3": 1.78,
-  "averageTop1Score": 72.1,
+  "averageRecommendationCount": 1.87,
+  "averageRelevantTop3": 1.87,
+  "averageTop1Score": 74,
   "expectedHitsTotal": 31,
-  "signalHitsTotal": 125,
-  "anchorSignalHitsTotal": 28,
+  "signalHitsTotal": 127,
+  "anchorSignalHitsTotal": 29,
   "byDomain": {
     "AI Agents": {
       "cases": 6,
@@ -46,7 +46,7 @@
       "specificityFailures": 0,
       "capabilityGapCases": 7,
       "passRate": 1,
-      "averageRecommendationCount": 1.38
+      "averageRecommendationCount": 1.5
     },
     "Design & Media": {
       "cases": 5,
@@ -86,17 +86,17 @@
       "specificityFailures": 0,
       "capabilityGapCases": 3,
       "passRate": 1,
-      "averageRecommendationCount": 2
+      "averageRecommendationCount": 2.2
     },
     "Backend & API": {
       "cases": 4,
-      "passed": 3,
+      "passed": 4,
       "lowEvidenceTop3": 0,
       "candidateEvidenceFailures": 0,
-      "specificityFailures": 1,
+      "specificityFailures": 0,
       "capabilityGapCases": 3,
-      "passRate": 0.75,
-      "averageRecommendationCount": 1.5
+      "passRate": 1,
+      "averageRecommendationCount": 2
     },
     "Security": {
       "cases": 4,
@@ -106,7 +106,7 @@
       "specificityFailures": 2,
       "capabilityGapCases": 4,
       "passRate": 0.5,
-      "averageRecommendationCount": 0.75
+      "averageRecommendationCount": 1
     },
     "Mobile": {
       "cases": 4,
@@ -325,10 +325,9 @@
       "tier": "contract",
       "pass": true,
       "top3": [
-        "shadcn",
-        "ltdambern/ambern-skills/brand-vibes"
+        "shadcn"
       ],
-      "recommendation_count": 2,
+      "recommendation_count": 1,
       "capability_gap": true,
       "top1_score": 89,
       "expected_hits": 1,
@@ -337,7 +336,7 @@
       "anchor_candidate_count": 0,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 2,
+      "relevant_top3": 1,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -357,30 +356,13 @@
             "accessible",
             "dashboard"
           ]
-        },
-        {
-          "id": "ltdambern/ambern-skills/brand-vibes",
-          "score": 67,
-          "coverage": 0.57,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 2,
-          "anchor_hits": 0,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "shadcn",
-            "design-system"
-          ]
         }
       ],
       "signals": [
         "shadcn",
         "design-system",
         "accessible",
-        "dashboard",
-        "ltdambern-ambern-skills-brand-vibes",
-        "brand-vibes"
+        "dashboard"
       ]
     },
     {
@@ -391,7 +373,7 @@
       "top3": [
         "react-best-practices",
         "langgenius/dify/how-to-write-component-43f895",
-        "ModelEngine-Group/nexent/nexent-frontend-f5dc57"
+        "getnothing/ui/vercel-react-best-practices"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -442,8 +424,8 @@
           ]
         },
         {
-          "id": "ModelEngine-Group/nexent/nexent-frontend-f5dc57",
-          "score": 67,
+          "id": "getnothing/ui/vercel-react-best-practices",
+          "score": 65,
           "coverage": 0.54,
           "expected": false,
           "relevant": true,
@@ -454,8 +436,8 @@
           "signals": [
             "review",
             "react",
-            "typescript",
-            "component"
+            "component",
+            "performance"
           ]
         }
       ],
@@ -468,8 +450,8 @@
         "react-best-practices",
         "langgenius-dify-how-to-write-component-43f895",
         "how-to-write-component",
-        "modelengine-group-nexent-nexent-frontend-f5dc57",
-        "nexent-frontend"
+        "getnothing-ui-vercel-react-best-practices",
+        "vercel-react-best-practices"
       ]
     },
     {
@@ -478,9 +460,10 @@
       "tier": "contract",
       "pass": true,
       "top3": [
-        "frontend-design"
+        "frontend-design",
+        "ImpendingDoom28/layer-containment/frontend-design"
       ],
-      "recommendation_count": 1,
+      "recommendation_count": 2,
       "capability_gap": true,
       "top1_score": 87,
       "expected_hits": 1,
@@ -489,7 +472,7 @@
       "anchor_candidate_count": 0,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 1,
+      "relevant_top3": 2,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -511,6 +494,25 @@
             "dashboard",
             "interface"
           ]
+        },
+        {
+          "id": "ImpendingDoom28/layer-containment/frontend-design",
+          "score": 84,
+          "coverage": 0.78,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 0,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "visual",
+            "quality",
+            "production",
+            "react",
+            "dashboard",
+            "interface"
+          ]
         }
       ],
       "signals": [
@@ -520,7 +522,9 @@
         "react",
         "dashboard",
         "interface",
-        "frontend-design"
+        "frontend-design",
+        "quality",
+        "impendingdoom28-layer-containment-frontend-design"
       ]
     },
     {
@@ -1182,9 +1186,10 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "frontend-design"
+        "frontend-design",
+        "ImpendingDoom28/layer-containment/frontend-design"
       ],
-      "recommendation_count": 1,
+      "recommendation_count": 2,
       "capability_gap": true,
       "top1_score": 92,
       "expected_hits": 1,
@@ -1193,7 +1198,7 @@
       "anchor_candidate_count": 0,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 1,
+      "relevant_top3": 2,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -1215,6 +1220,24 @@
             "web",
             "landing"
           ]
+        },
+        {
+          "id": "ImpendingDoom28/layer-containment/frontend-design",
+          "score": 80,
+          "coverage": 0.7,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 0,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "design",
+            "production",
+            "react",
+            "web",
+            "landing"
+          ]
         }
       ],
       "signals": [
@@ -1224,7 +1247,8 @@
         "react",
         "web",
         "landing",
-        "frontend-design"
+        "frontend-design",
+        "impendingdoom28-layer-containment-frontend-design"
       ]
     },
     {
@@ -1431,22 +1455,68 @@
       "id": "graphql-server",
       "domain": "Backend & API",
       "tier": "coverage",
-      "pass": false,
-      "top3": [],
-      "recommendation_count": 0,
+      "pass": true,
+      "top3": [
+        "nguywnben/red2pr/api-and-interface-design",
+        "dclaumanndeveloper/mega-skills/graphql-api-design-and-security"
+      ],
+      "recommendation_count": 2,
       "capability_gap": true,
-      "top1_score": 0,
+      "top1_score": 83,
       "expected_hits": 0,
-      "signal_hits": 0,
-      "anchor_signal_hits": 0,
-      "anchor_candidate_count": 0,
+      "signal_hits": 2,
+      "anchor_signal_hits": 1,
+      "anchor_candidate_count": 2,
       "candidate_evidence_failures": 0,
-      "specificity_pass": false,
-      "relevant_top3": 0,
+      "specificity_pass": true,
+      "relevant_top3": 2,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
-      "candidates": [],
-      "signals": []
+      "candidates": [
+        {
+          "id": "nguywnben/red2pr/api-and-interface-design",
+          "score": 83,
+          "coverage": 0.8,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 1,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "design",
+            "graphql",
+            "api",
+            "backend"
+          ]
+        },
+        {
+          "id": "dclaumanndeveloper/mega-skills/graphql-api-design-and-security",
+          "score": 72,
+          "coverage": 0.6,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 1,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "design",
+            "graphql",
+            "api"
+          ]
+        }
+      ],
+      "signals": [
+        "design",
+        "graphql",
+        "api",
+        "backend",
+        "nguywnben-red2pr-api-and-interface-design",
+        "api-and-interface-design",
+        "dclaumanndeveloper-mega-skills-graphql-api-design-and-security",
+        "graphql-api-design-and-security"
+      ]
     },
     {
       "id": "root-cause-api-debug",
@@ -1815,7 +1885,7 @@
       "top3": [
         "react-best-practices",
         "flutter/agent-plugins/code-review-e26d76",
-        "cheaper-inference/OmniRoute/validate-release-green-adb7bb"
+        "getnothing/ui/vercel-react-best-practices"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -1865,9 +1935,9 @@
           ]
         },
         {
-          "id": "cheaper-inference/OmniRoute/validate-release-green-adb7bb",
-          "score": 59,
-          "coverage": 0.39,
+          "id": "getnothing/ui/vercel-react-best-practices",
+          "score": 62,
+          "coverage": 0.57,
           "expected": false,
           "relevant": true,
           "candidate_evidence_pass": true,
@@ -1875,9 +1945,10 @@
           "anchor_hits": 0,
           "identity_anchor_hits": 0,
           "signals": [
+            "perform",
             "code",
             "review",
-            "quality"
+            "refactor"
           ]
         }
       ],
@@ -1890,8 +1961,8 @@
         "quality",
         "flutter-agent-plugins-code-review-e26d76",
         "code-review",
-        "cheaper-inference-omniroute-validate-release-green-adb7bb",
-        "validate-release-green"
+        "getnothing-ui-vercel-react-best-practices",
+        "vercel-react-best-practices"
       ]
     },
     {
@@ -1900,18 +1971,19 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "antfu/skills/vitest-8d8886"
+        "antfu/skills/vitest-8d8886",
+        "getnothing/ui/vitest"
       ],
-      "recommendation_count": 1,
+      "recommendation_count": 2,
       "capability_gap": true,
       "top1_score": 95,
       "expected_hits": 0,
       "signal_hits": 2,
       "anchor_signal_hits": 1,
-      "anchor_candidate_count": 1,
+      "anchor_candidate_count": 2,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 1,
+      "relevant_top3": 2,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -1931,6 +2003,22 @@
             "integration",
             "tests"
           ]
+        },
+        {
+          "id": "getnothing/ui/vitest",
+          "score": 68,
+          "coverage": 0.7,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 1,
+          "identity_anchor_hits": 1,
+          "signals": [
+            "vitest",
+            "unit",
+            "tests"
+          ]
         }
       ],
       "signals": [
@@ -1938,7 +2026,8 @@
         "unit",
         "integration",
         "tests",
-        "antfu-skills-vitest-8d8886"
+        "antfu-skills-vitest-8d8886",
+        "getnothing-ui-vitest"
       ]
     },
     {
@@ -2325,18 +2414,19 @@
       "tier": "coverage",
       "pass": false,
       "top3": [
-        "garrytan/gbrain/mcp-access-bfadc8"
+        "garrytan/gbrain/mcp-access-bfadc8",
+        "PAImouxing/Coco-Multi-Agent-Workbench/orca-emulator-android"
       ],
-      "recommendation_count": 1,
+      "recommendation_count": 2,
       "capability_gap": true,
       "top1_score": 35,
       "expected_hits": 0,
       "signal_hits": 1,
       "anchor_signal_hits": 1,
-      "anchor_candidate_count": 1,
+      "anchor_candidate_count": 2,
       "candidate_evidence_failures": 0,
       "specificity_pass": false,
-      "relevant_top3": 1,
+      "relevant_top3": 2,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -2353,12 +2443,28 @@
           "signals": [
             "permissions"
           ]
+        },
+        {
+          "id": "PAImouxing/Coco-Multi-Agent-Workbench/orca-emulator-android",
+          "score": 34,
+          "coverage": 0.22,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 1,
+          "anchor_hits": 1,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "permissions"
+          ]
         }
       ],
       "signals": [
         "permissions",
         "garrytan-gbrain-mcp-access-bfadc8",
-        "mcp-access"
+        "mcp-access",
+        "paimouxing-coco-multi-agent-workbench-orca-emulator-android",
+        "orca-emulator-android"
       ]
     },
     {
@@ -2476,7 +2582,7 @@
       ],
       "recommendation_count": 3,
       "capability_gap": false,
-      "top1_score": 45,
+      "top1_score": 44,
       "expected_hits": 0,
       "signal_hits": 2,
       "anchor_signal_hits": 1,
@@ -2489,7 +2595,7 @@
       "candidates": [
         {
           "id": "gmh5225/awesome-game-security/mobile-security-9abeca",
-          "score": 45,
+          "score": 44,
           "coverage": 0.23,
           "expected": false,
           "relevant": true,
@@ -2766,7 +2872,7 @@
       "top3": [
         "milind-soni/OpenMausBot/connected-app-pages-1a5dc0",
         "googleworkspace/cli/gws-calendar-03339c",
-        "nano-muse/nanoMuse/trip-plan-679523"
+        "googleworkspace/cli/gws-calendar-agenda-c125ff"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -2799,7 +2905,7 @@
         },
         {
           "id": "googleworkspace/cli/gws-calendar-03339c",
-          "score": 58,
+          "score": 59,
           "coverage": 0.42,
           "expected": false,
           "relevant": true,
@@ -2813,8 +2919,8 @@
           ]
         },
         {
-          "id": "nano-muse/nanoMuse/trip-plan-679523",
-          "score": 56,
+          "id": "googleworkspace/cli/gws-calendar-agenda-c125ff",
+          "score": 59,
           "coverage": 0.42,
           "expected": false,
           "relevant": true,
@@ -2836,8 +2942,8 @@
         "connected-app-pages",
         "googleworkspace-cli-gws-calendar-03339c",
         "gws-calendar",
-        "nano-muse-nanomuse-trip-plan-679523",
-        "trip-plan"
+        "googleworkspace-cli-gws-calendar-agenda-c125ff",
+        "gws-calendar-agenda"
       ]
     },
     {
@@ -3135,13 +3241,13 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
+        "dclaumanndeveloper/mega-skills/ui-prototyping-and-design-handoff",
         "borghei/claude-skills/product-designer",
-        "curiositech/some_claude_skills/ux-friction-analyzer",
-        "ltdambern/ambern-skills/high-end-visual-design"
+        "dclaumanndeveloper/mega-skills/requirements-discovery-and-solution-design"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
-      "top1_score": 95,
+      "top1_score": 96,
       "expected_hits": 0,
       "signal_hits": 3,
       "anchor_signal_hits": 0,
@@ -3152,6 +3258,22 @@
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
+        {
+          "id": "dclaumanndeveloper/mega-skills/ui-prototyping-and-design-handoff",
+          "score": 96,
+          "coverage": 1,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 3,
+          "anchor_hits": 0,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "ux",
+            "research",
+            "usability"
+          ]
+        },
         {
           "id": "borghei/claude-skills/product-designer",
           "score": 95,
@@ -3169,8 +3291,8 @@
           ]
         },
         {
-          "id": "curiositech/some_claude_skills/ux-friction-analyzer",
-          "score": 92,
+          "id": "dclaumanndeveloper/mega-skills/requirements-discovery-and-solution-design",
+          "score": 93,
           "coverage": 1,
           "expected": false,
           "relevant": true,
@@ -3183,33 +3305,18 @@
             "research",
             "usability"
           ]
-        },
-        {
-          "id": "ltdambern/ambern-skills/high-end-visual-design",
-          "score": 78,
-          "coverage": 0.67,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 2,
-          "anchor_hits": 0,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "ux",
-            "research"
-          ]
         }
       ],
       "signals": [
         "ux",
         "research",
         "usability",
+        "dclaumanndeveloper-mega-skills-ui-prototyping-and-design-handoff",
+        "ui-prototyping-and-design-handoff",
         "borghei-claude-skills-product-designer",
         "product-designer",
-        "curiositech-some-claude-skills-ux-friction-analyzer",
-        "ux-friction-analyzer",
-        "ltdambern-ambern-skills-high-end-visual-design",
-        "high-end-visual-design"
+        "dclaumanndeveloper-mega-skills-requirements-discovery-and-solution-design",
+        "requirements-discovery-and-solution-design"
       ]
     },
     {
@@ -3385,13 +3492,13 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "nightly-labs/openbot/principle-exhaust-the-design-space",
-        "mitsuhiko/agent-stuff/openscad",
-        "nightly-labs/openbot/agent-designer"
+        "muhaiminulhasananas/acc-skills/brand-voice",
+        "muhaiminulhasananas/acc-skills/voice",
+        "muhaiminulhasananas/acc-skills/brand-discovery"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
-      "top1_score": 77,
+      "top1_score": 94,
       "expected_hits": 0,
       "signal_hits": 3,
       "anchor_signal_hits": 0,
@@ -3403,8 +3510,26 @@
       "unsafe_top3": 0,
       "candidates": [
         {
-          "id": "nightly-labs/openbot/principle-exhaust-the-design-space",
-          "score": 77,
+          "id": "muhaiminulhasananas/acc-skills/brand-voice",
+          "score": 94,
+          "coverage": 1,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 3,
+          "anchor_hits": 0,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "cad",
+            "industrial-design",
+            "industrial",
+            "product",
+            "cad"
+          ]
+        },
+        {
+          "id": "muhaiminulhasananas/acc-skills/voice",
+          "score": 76,
           "coverage": 0.67,
           "expected": false,
           "relevant": true,
@@ -3419,24 +3544,8 @@
           ]
         },
         {
-          "id": "mitsuhiko/agent-stuff/openscad",
-          "score": 68,
-          "coverage": 0.56,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 2,
-          "anchor_hits": 0,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "cad",
-            "industrial",
-            "cad"
-          ]
-        },
-        {
-          "id": "nightly-labs/openbot/agent-designer",
-          "score": 77,
+          "id": "muhaiminulhasananas/acc-skills/brand-discovery",
+          "score": 76,
           "coverage": 0.67,
           "expected": false,
           "relevant": true,
@@ -3452,16 +3561,16 @@
         }
       ],
       "signals": [
+        "cad",
         "industrial-design",
         "industrial",
         "product",
-        "nightly-labs-openbot-principle-exhaust-the-design-space",
-        "principle-exhaust-the-design-space",
-        "cad",
-        "mitsuhiko-agent-stuff-openscad",
-        "openscad",
-        "nightly-labs-openbot-agent-designer",
-        "agent-designer"
+        "muhaiminulhasananas-acc-skills-brand-voice",
+        "brand-voice",
+        "muhaiminulhasananas-acc-skills-voice",
+        "brand-guidelines-voice",
+        "muhaiminulhasananas-acc-skills-brand-discovery",
+        "brand-discovery"
       ]
     }
   ]
