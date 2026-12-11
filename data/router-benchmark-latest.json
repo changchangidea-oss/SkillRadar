@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T18:51:13.738Z",
+  "generatedAt": "2026-12-11T20:01:45.816Z",
   "benchmarkVersion": 1,
   "rankingVersion": "2.1",
   "cases": 7,
@@ -92,10 +92,9 @@
       "id": "shadcn-system",
       "pass": true,
       "top3": [
-        "shadcn",
-        "ltdambern/ambern-skills/brand-vibes"
+        "shadcn"
       ],
-      "recommendation_count": 2,
+      "recommendation_count": 1,
       "capability_gap": true,
       "top1_score": 89,
       "expected_hits": 1,
@@ -118,7 +117,7 @@
       "top3": [
         "react-best-practices",
         "langgenius/dify/how-to-write-component-43f895",
-        "ModelEngine-Group/nexent/nexent-frontend-f5dc57"
+        "getnothing/ui/vercel-react-best-practices"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -142,9 +141,10 @@
       "id": "frontend-polish",
       "pass": true,
       "top3": [
-        "frontend-design"
+        "frontend-design",
+        "ImpendingDoom28/layer-containment/frontend-design"
       ],
-      "recommendation_count": 1,
+      "recommendation_count": 2,
       "capability_gap": true,
       "top1_score": 87,
       "expected_hits": 1,
@@ -155,7 +155,8 @@
         "polish",
         "react",
         "dashboard",
-        "interface"
+        "interface",
+        "quality"
       ],
       "context": {
         "mode": "task-only",
