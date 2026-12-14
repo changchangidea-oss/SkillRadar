@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-13T16:09:06.733Z",
+  "generatedAt": "2026-12-14T17:40:50.483Z",
   "evalVersion": 2,
   "specificityPolicyVersion": 5,
   "rankingVersion": "2.1",
   "cases": 54,
-  "passed": 50,
-  "passRate": 0.926,
+  "passed": 49,
+  "passRate": 0.907,
   "contract": {
     "cases": 10,
     "passed": 10,
@@ -13,20 +13,20 @@
   },
   "coverage": {
     "cases": 44,
-    "passed": 40,
-    "passRate": 0.909
+    "passed": 39,
+    "passRate": 0.886
   },
   "unsafeTop3": 0,
   "lowEvidenceTop3": 0,
   "candidateEvidenceFailures": 0,
-  "specificityFailures": 3,
-  "capabilityGapCases": 35,
-  "averageRecommendationCount": 1.81,
-  "averageRelevantTop3": 1.81,
-  "averageTop1Score": 74.3,
+  "specificityFailures": 4,
+  "capabilityGapCases": 36,
+  "averageRecommendationCount": 1.8,
+  "averageRelevantTop3": 1.8,
+  "averageTop1Score": 73.4,
   "expectedHitsTotal": 31,
-  "signalHitsTotal": 130,
-  "anchorSignalHitsTotal": 31,
+  "signalHitsTotal": 128,
+  "anchorSignalHitsTotal": 30,
   "byDomain": {
     "AI Agents": {
       "cases": 6,
@@ -46,7 +46,7 @@
       "specificityFailures": 0,
       "capabilityGapCases": 7,
       "passRate": 1,
-      "averageRecommendationCount": 1.25
+      "averageRecommendationCount": 1.38
     },
     "Design & Media": {
       "cases": 5,
@@ -90,13 +90,13 @@
     },
     "Backend & API": {
       "cases": 4,
-      "passed": 4,
+      "passed": 3,
       "lowEvidenceTop3": 0,
       "candidateEvidenceFailures": 0,
-      "specificityFailures": 0,
-      "capabilityGapCases": 2,
-      "passRate": 1,
-      "averageRecommendationCount": 2
+      "specificityFailures": 1,
+      "capabilityGapCases": 3,
+      "passRate": 0.75,
+      "averageRecommendationCount": 1.5
     },
     "Security": {
       "cases": 4,
@@ -106,7 +106,7 @@
       "specificityFailures": 2,
       "capabilityGapCases": 4,
       "passRate": 0.5,
-      "averageRecommendationCount": 1
+      "averageRecommendationCount": 0.75
     },
     "Mobile": {
       "cases": 4,
@@ -116,7 +116,7 @@
       "specificityFailures": 1,
       "capabilityGapCases": 1,
       "passRate": 0.75,
-      "averageRecommendationCount": 2.25
+      "averageRecommendationCount": 2.5
     },
     "Automation & Integrations": {
       "cases": 4,
@@ -460,9 +460,10 @@
       "tier": "contract",
       "pass": true,
       "top3": [
-        "frontend-design"
+        "frontend-design",
+        "ceorkm/mobile-app-ui-design/mobile-app-ui-design-0e95f5"
       ],
-      "recommendation_count": 1,
+      "recommendation_count": 2,
       "capability_gap": true,
       "top1_score": 87,
       "expected_hits": 1,
@@ -471,7 +472,7 @@
       "anchor_candidate_count": 0,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 1,
+      "relevant_top3": 2,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -493,6 +494,24 @@
             "dashboard",
             "interface"
           ]
+        },
+        {
+          "id": "ceorkm/mobile-app-ui-design/mobile-app-ui-design-0e95f5",
+          "score": 73,
+          "coverage": 0.6,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 1,
+          "anchor_hits": 0,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "improve",
+            "visual",
+            "quality",
+            "react",
+            "interface"
+          ]
         }
       ],
       "signals": [
@@ -502,7 +521,11 @@
         "react",
         "dashboard",
         "interface",
-        "frontend-design"
+        "frontend-design",
+        "improve",
+        "quality",
+        "ceorkm-mobile-app-ui-design-mobile-app-ui-design-0e95f5",
+        "mobile-app-ui-design"
       ]
     },
     {
@@ -511,13 +534,13 @@
       "tier": "contract",
       "pass": true,
       "top3": [
-        "wuyoscar/GPT-Image2-Skill/get-prompt-from-image",
         "curiositech/some_claude_skills/interior-design-expert",
-        "ilyamk/agentbros/colour-grading"
+        "roble3/cc-blender-skill/blender-rendering",
+        "calesthio/generative-media-skills/neural-reality-capture"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
-      "top1_score": 84,
+      "top1_score": 80,
       "expected_hits": 0,
       "signal_hits": 4,
       "anchor_signal_hits": 0,
@@ -528,22 +551,6 @@
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
-        {
-          "id": "wuyoscar/GPT-Image2-Skill/get-prompt-from-image",
-          "score": 84,
-          "coverage": 0.75,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 3,
-          "anchor_hits": 0,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "architecture",
-            "rendering",
-            "spatial"
-          ]
-        },
         {
           "id": "curiositech/some_claude_skills/interior-design-expert",
           "score": 80,
@@ -561,8 +568,8 @@
           ]
         },
         {
-          "id": "ilyamk/agentbros/colour-grading",
-          "score": 81,
+          "id": "roble3/cc-blender-skill/blender-rendering",
+          "score": 79,
           "coverage": 0.75,
           "expected": false,
           "relevant": true,
@@ -573,21 +580,37 @@
           "signals": [
             "architecture",
             "rendering",
+            "interior"
+          ]
+        },
+        {
+          "id": "calesthio/generative-media-skills/neural-reality-capture",
+          "score": 77,
+          "coverage": 0.75,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 3,
+          "anchor_hits": 0,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "architecture",
+            "interior",
             "spatial"
           ]
         }
       ],
       "signals": [
         "architecture",
-        "rendering",
-        "spatial",
-        "wuyoscar-gpt-image2-skill-get-prompt-from-image",
-        "get-prompt-from-image",
         "interior",
+        "spatial",
         "curiositech-some-claude-skills-interior-design-expert",
         "interior-design-expert",
-        "ilyamk-agentbros-colour-grading",
-        "colour-grading"
+        "rendering",
+        "roble3-cc-blender-skill-blender-rendering",
+        "blender-rendering",
+        "calesthio-generative-media-skills-neural-reality-capture",
+        "neural-reality-capture"
       ]
     },
     {
@@ -866,8 +889,8 @@
       "pass": true,
       "top3": [
         "sickn33/agentic-awesome-skills/mcp-tool-developer-737631",
-        "cheaper-inference/OmniRoute/cli-mcp-d93c28",
-        "garrytan/gbrain/mcp-access-bfadc8"
+        "sickn33/agentic-awesome-skills/mcp-builder-05e67f",
+        "sickn33/agentic-awesome-skills/chartquery-mcp"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -899,8 +922,8 @@
           ]
         },
         {
-          "id": "cheaper-inference/OmniRoute/cli-mcp-d93c28",
-          "score": 56,
+          "id": "sickn33/agentic-awesome-skills/mcp-builder-05e67f",
+          "score": 57,
           "coverage": 0.39,
           "expected": false,
           "relevant": true,
@@ -915,8 +938,8 @@
           ]
         },
         {
-          "id": "garrytan/gbrain/mcp-access-bfadc8",
-          "score": 41,
+          "id": "sickn33/agentic-awesome-skills/chartquery-mcp",
+          "score": 43,
           "coverage": 0.26,
           "expected": false,
           "relevant": true,
@@ -936,10 +959,10 @@
         "tools",
         "sickn33-agentic-awesome-skills-mcp-tool-developer-737631",
         "mcp-tool-developer",
-        "cheaper-inference-omniroute-cli-mcp-d93c28",
-        "cli-mcp",
-        "garrytan-gbrain-mcp-access-bfadc8",
-        "mcp-access"
+        "sickn33-agentic-awesome-skills-mcp-builder-05e67f",
+        "mcp-builder",
+        "sickn33-agentic-awesome-skills-chartquery-mcp",
+        "chartquery-mcp"
       ]
     },
     {
@@ -1266,13 +1289,13 @@
       "top3": [
         "ModelEngine-Group/nexent/nexent-backend-936800",
         "fastapi/fastapi/fastapi-5a4493",
-        "anandartin/celestial-skills/python-ml-service-engineering"
+        "hookdeck/webhook-skills/webhook-handler-patterns-60609e"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
       "top1_score": 71,
       "expected_hits": 0,
-      "signal_hits": 3,
+      "signal_hits": 2,
       "anchor_signal_hits": 1,
       "anchor_candidate_count": 3,
       "candidate_evidence_failures": 0,
@@ -1299,7 +1322,7 @@
         },
         {
           "id": "fastapi/fastapi/fastapi-5a4493",
-          "score": 68,
+          "score": 67,
           "coverage": 0.6,
           "expected": false,
           "relevant": true,
@@ -1314,18 +1337,18 @@
           ]
         },
         {
-          "id": "anandartin/celestial-skills/python-ml-service-engineering",
-          "score": 61,
+          "id": "hookdeck/webhook-skills/webhook-handler-patterns-60609e",
+          "score": 65,
           "coverage": 0.6,
           "expected": false,
           "relevant": true,
           "candidate_evidence_pass": true,
-          "required_hits": 3,
+          "required_hits": 2,
           "anchor_hits": 1,
           "identity_anchor_hits": 0,
           "signals": [
-            "python",
             "fastapi",
+            "backend",
             "api"
           ]
         }
@@ -1337,9 +1360,8 @@
         "modelengine-group-nexent-nexent-backend-936800",
         "nexent-backend",
         "fastapi-fastapi-fastapi-5a4493",
-        "python",
-        "anandartin-celestial-skills-python-ml-service-engineering",
-        "python-ml-service-engineering"
+        "hookdeck-webhook-skills-webhook-handler-patterns-60609e",
+        "webhook-handler-patterns"
       ]
     },
     {
@@ -1349,19 +1371,18 @@
       "pass": true,
       "top3": [
         "antfu/skills/nitro-4dd2bd",
-        "anandartin/celestial-skills/graphql-api-engineering",
         "antfu/skills/pnpm-6f233e"
       ],
-      "recommendation_count": 3,
-      "capability_gap": false,
+      "recommendation_count": 2,
+      "capability_gap": true,
       "top1_score": 80,
       "expected_hits": 0,
       "signal_hits": 3,
       "anchor_signal_hits": 1,
-      "anchor_candidate_count": 3,
+      "anchor_candidate_count": 2,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 3,
+      "relevant_top3": 2,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -1380,23 +1401,6 @@
             "server",
             "api",
             "backend"
-          ]
-        },
-        {
-          "id": "anandartin/celestial-skills/graphql-api-engineering",
-          "score": 78,
-          "coverage": 0.81,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 2,
-          "anchor_hits": 1,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "node",
-            "server",
-            "api",
-            "architecture"
           ]
         },
         {
@@ -1423,9 +1427,6 @@
         "backend",
         "antfu-skills-nitro-4dd2bd",
         "nitro",
-        "architecture",
-        "anandartin-celestial-skills-graphql-api-engineering",
-        "graphql-api-engineering",
         "antfu-skills-pnpm-6f233e",
         "pnpm"
       ]
@@ -1434,49 +1435,22 @@
       "id": "graphql-server",
       "domain": "Backend & API",
       "tier": "coverage",
-      "pass": true,
-      "top3": [
-        "anandartin/celestial-skills/graphql-api-engineering"
-      ],
-      "recommendation_count": 1,
+      "pass": false,
+      "top3": [],
+      "recommendation_count": 0,
       "capability_gap": true,
-      "top1_score": 79,
+      "top1_score": 0,
       "expected_hits": 0,
-      "signal_hits": 3,
-      "anchor_signal_hits": 1,
-      "anchor_candidate_count": 1,
+      "signal_hits": 0,
+      "anchor_signal_hits": 0,
+      "anchor_candidate_count": 0,
       "candidate_evidence_failures": 0,
-      "specificity_pass": true,
-      "relevant_top3": 1,
+      "specificity_pass": false,
+      "relevant_top3": 0,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
-      "candidates": [
-        {
-          "id": "anandartin/celestial-skills/graphql-api-engineering",
-          "score": 79,
-          "coverage": 0.8,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 3,
-          "anchor_hits": 1,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "design",
-            "graphql",
-            "server",
-            "api"
-          ]
-        }
-      ],
-      "signals": [
-        "design",
-        "graphql",
-        "server",
-        "api",
-        "anandartin-celestial-skills-graphql-api-engineering",
-        "graphql-api-engineering"
-      ]
+      "candidates": [],
+      "signals": []
     },
     {
       "id": "root-cause-api-debug",
@@ -1845,7 +1819,7 @@
       "top3": [
         "react-best-practices",
         "flutter/agent-plugins/code-review-e26d76",
-        "cheaper-inference/OmniRoute/validate-release-green-adb7bb"
+        "langgenius/dify/frontend-testing-c86f15"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -1895,7 +1869,7 @@
           ]
         },
         {
-          "id": "cheaper-inference/OmniRoute/validate-release-green-adb7bb",
+          "id": "langgenius/dify/frontend-testing-c86f15",
           "score": 59,
           "coverage": 0.39,
           "expected": false,
@@ -1920,8 +1894,8 @@
         "quality",
         "flutter-agent-plugins-code-review-e26d76",
         "code-review",
-        "cheaper-inference-omniroute-validate-release-green-adb7bb",
-        "validate-release-green"
+        "langgenius-dify-frontend-testing-c86f15",
+        "frontend-testing"
       ]
     },
     {
@@ -2079,13 +2053,13 @@
       "pass": true,
       "top3": [
         "garrytan/gbrain/postgres-adopt-833102",
-        "anandartin/celestial-skills/kubernetes-helm-engineering"
+        "sickn33/agentic-awesome-skills/helm-chart-scaffolding"
       ],
       "recommendation_count": 2,
       "capability_gap": true,
       "top1_score": 42,
       "expected_hits": 0,
-      "signal_hits": 2,
+      "signal_hits": 3,
       "anchor_signal_hits": 2,
       "anchor_candidate_count": 2,
       "candidate_evidence_failures": 0,
@@ -2110,16 +2084,17 @@
           ]
         },
         {
-          "id": "anandartin/celestial-skills/kubernetes-helm-engineering",
-          "score": 34,
-          "coverage": 0.2,
+          "id": "sickn33/agentic-awesome-skills/helm-chart-scaffolding",
+          "score": 41,
+          "coverage": 0.35,
           "expected": false,
           "relevant": true,
           "candidate_evidence_pass": true,
-          "required_hits": 1,
+          "required_hits": 2,
           "anchor_hits": 1,
           "identity_anchor_hits": 0,
           "signals": [
+            "deploy",
             "kubernetes"
           ]
         }
@@ -2129,9 +2104,10 @@
         "cloud",
         "garrytan-gbrain-postgres-adopt-833102",
         "postgres-adopt",
+        "deploy",
         "kubernetes",
-        "anandartin-celestial-skills-kubernetes-helm-engineering",
-        "kubernetes-helm-engineering"
+        "sickn33-agentic-awesome-skills-helm-chart-scaffolding",
+        "helm-chart-scaffolding"
       ]
     },
     {
@@ -2373,36 +2349,21 @@
       "tier": "coverage",
       "pass": false,
       "top3": [
-        "anandartin/celestial-skills/file-sharing-and-permissions-experience",
         "garrytan/gbrain/mcp-access-bfadc8"
       ],
-      "recommendation_count": 2,
+      "recommendation_count": 1,
       "capability_gap": true,
-      "top1_score": 40,
+      "top1_score": 35,
       "expected_hits": 0,
       "signal_hits": 1,
       "anchor_signal_hits": 1,
-      "anchor_candidate_count": 2,
+      "anchor_candidate_count": 1,
       "candidate_evidence_failures": 0,
       "specificity_pass": false,
-      "relevant_top3": 2,
+      "relevant_top3": 1,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
-        {
-          "id": "anandartin/celestial-skills/file-sharing-and-permissions-experience",
-          "score": 40,
-          "coverage": 0.22,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 1,
-          "anchor_hits": 1,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "permissions"
-          ]
-        },
         {
           "id": "garrytan/gbrain/mcp-access-bfadc8",
           "score": 35,
@@ -2420,8 +2381,6 @@
       ],
       "signals": [
         "permissions",
-        "anandartin-celestial-skills-file-sharing-and-permissions-experience",
-        "file-sharing-and-permissions-experience",
         "garrytan-gbrain-mcp-access-bfadc8",
         "mcp-access"
       ]
@@ -2433,8 +2392,8 @@
       "pass": true,
       "top3": [
         "callstackincubator/agent-skills/react-native-brownfield-migration-d1e8d7",
-        "callstackincubator/agent-skills/react-native-testing-6ef74d",
-        "anandartin/celestial-skills/expo-react-native-app-engineering"
+        "callstackincubator/agent-skills/react-native-tv-best-practices-a5fe43",
+        "callstackincubator/agent-skills/upgrading-react-native-5bab40"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -2466,33 +2425,35 @@
           ]
         },
         {
-          "id": "callstackincubator/agent-skills/react-native-testing-6ef74d",
-          "score": 82,
-          "coverage": 0.78,
+          "id": "callstackincubator/agent-skills/react-native-tv-best-practices-a5fe43",
+          "score": 89,
+          "coverage": 1,
           "expected": false,
           "relevant": true,
           "candidate_evidence_pass": true,
-          "required_hits": 2,
-          "anchor_hits": 1,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "react-native",
-            "mobile"
-          ]
-        },
-        {
-          "id": "anandartin/celestial-skills/expo-react-native-app-engineering",
-          "score": 78,
-          "coverage": 0.78,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 2,
+          "required_hits": 3,
           "anchor_hits": 2,
           "identity_anchor_hits": 0,
           "signals": [
             "react-native",
-            "expo"
+            "expo",
+            "mobile"
+          ]
+        },
+        {
+          "id": "callstackincubator/agent-skills/upgrading-react-native-5bab40",
+          "score": 89,
+          "coverage": 1,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 3,
+          "anchor_hits": 2,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "react-native",
+            "expo",
+            "mobile"
           ]
         }
       ],
@@ -2502,72 +2463,81 @@
         "mobile",
         "callstackincubator-agent-skills-react-native-brownfield-migration-d1e8d7",
         "react-native-brownfield-migration",
-        "callstackincubator-agent-skills-react-native-testing-6ef74d",
-        "react-native-testing",
-        "anandartin-celestial-skills-expo-react-native-app-engineering",
-        "expo-react-native-app-engineering"
+        "callstackincubator-agent-skills-react-native-tv-best-practices-a5fe43",
+        "react-native-tv-best-practices",
+        "callstackincubator-agent-skills-upgrading-react-native-5bab40",
+        "upgrading-react-native"
       ]
     },
     {
       "id": "swiftui-ios",
       "domain": "Mobile",
       "tier": "coverage",
-      "pass": false,
-      "top3": [],
-      "recommendation_count": 0,
+      "pass": true,
+      "top3": [
+        "ceorkm/mobile-app-ui-design/mobile-app-ui-design-0e95f5"
+      ],
+      "recommendation_count": 1,
       "capability_gap": true,
-      "top1_score": 0,
+      "top1_score": 69,
       "expected_hits": 0,
-      "signal_hits": 0,
-      "anchor_signal_hits": 0,
-      "anchor_candidate_count": 0,
+      "signal_hits": 2,
+      "anchor_signal_hits": 1,
+      "anchor_candidate_count": 1,
       "candidate_evidence_failures": 0,
-      "specificity_pass": false,
-      "relevant_top3": 0,
+      "specificity_pass": true,
+      "relevant_top3": 1,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
-      "candidates": [],
-      "signals": []
+      "candidates": [
+        {
+          "id": "ceorkm/mobile-app-ui-design/mobile-app-ui-design-0e95f5",
+          "score": 69,
+          "coverage": 0.59,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 1,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "interface",
+            "swiftui",
+            "mobile"
+          ]
+        }
+      ],
+      "signals": [
+        "interface",
+        "swiftui",
+        "mobile",
+        "ceorkm-mobile-app-ui-design-mobile-app-ui-design-0e95f5",
+        "mobile-app-ui-design"
+      ]
     },
     {
       "id": "android-kotlin",
       "domain": "Mobile",
       "tier": "coverage",
-      "pass": true,
+      "pass": false,
       "top3": [
-        "anandartin/celestial-skills/compose-android-app-engineering",
         "gmh5225/awesome-game-security/mobile-security-9abeca",
-        "callstackincubator/agent-skills/agent-device-f62531"
+        "callstackincubator/agent-skills/agent-device-f62531",
+        "callstackincubator/agent-skills/react-native-brownfield-migration-d1e8d7"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
-      "top1_score": 49,
+      "top1_score": 44,
       "expected_hits": 0,
-      "signal_hits": 3,
-      "anchor_signal_hits": 2,
+      "signal_hits": 2,
+      "anchor_signal_hits": 1,
       "anchor_candidate_count": 3,
       "candidate_evidence_failures": 0,
-      "specificity_pass": true,
+      "specificity_pass": false,
       "relevant_top3": 3,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
-        {
-          "id": "anandartin/celestial-skills/compose-android-app-engineering",
-          "score": 49,
-          "coverage": 0.34,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 3,
-          "anchor_hits": 2,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "android",
-            "kotlin",
-            "mobile"
-          ]
-        },
         {
           "id": "gmh5225/awesome-game-security/mobile-security-9abeca",
           "score": 44,
@@ -2597,18 +2567,32 @@
             "android",
             "mobile"
           ]
+        },
+        {
+          "id": "callstackincubator/agent-skills/react-native-brownfield-migration-d1e8d7",
+          "score": 39,
+          "coverage": 0.23,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 1,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "android",
+            "mobile"
+          ]
         }
       ],
       "signals": [
         "android",
-        "kotlin",
         "mobile",
-        "anandartin-celestial-skills-compose-android-app-engineering",
-        "compose-android-app-engineering",
         "gmh5225-awesome-game-security-mobile-security-9abeca",
         "mobile-security",
         "callstackincubator-agent-skills-agent-device-f62531",
-        "agent-device"
+        "agent-device",
+        "callstackincubator-agent-skills-react-native-brownfield-migration-d1e8d7",
+        "react-native-brownfield-migration"
       ]
     },
     {
@@ -3118,7 +3102,7 @@
       "top3": [
         "figma",
         "figma/mcp-server-guide/figma-design-to-code",
-        "anandartin/celestial-skills/nova-design"
+        "figma/mcp-server-guide/figma-generate-design"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -3168,8 +3152,8 @@
           ]
         },
         {
-          "id": "anandartin/celestial-skills/nova-design",
-          "score": 62,
+          "id": "figma/mcp-server-guide/figma-generate-design",
+          "score": 64,
           "coverage": 0.46,
           "expected": false,
           "relevant": true,
@@ -3192,8 +3176,8 @@
         "it",
         "figma-mcp-server-guide-figma-design-to-code",
         "figma-design-to-code",
-        "anandartin-celestial-skills-nova-design",
-        "nova-design"
+        "figma-mcp-server-guide-figma-generate-design",
+        "figma-generate-design"
       ]
     },
     {
@@ -3204,7 +3188,7 @@
       "top3": [
         "borghei/claude-skills/product-designer",
         "curiositech/some_claude_skills/ux-friction-analyzer",
-        "awesome-dsh-plugin/awesome-dsh-plugin/ui-ux-pro-max"
+        "sickn33/agentic-awesome-skills/startup-financial-modeling"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -3252,8 +3236,8 @@
           ]
         },
         {
-          "id": "awesome-dsh-plugin/awesome-dsh-plugin/ui-ux-pro-max",
-          "score": 74,
+          "id": "sickn33/agentic-awesome-skills/startup-financial-modeling",
+          "score": 77,
           "coverage": 0.67,
           "expected": false,
           "relevant": true,
@@ -3263,7 +3247,7 @@
           "identity_anchor_hits": 0,
           "signals": [
             "ux",
-            "usability"
+            "research"
           ]
         }
       ],
@@ -3275,8 +3259,8 @@
         "product-designer",
         "curiositech-some-claude-skills-ux-friction-analyzer",
         "ux-friction-analyzer",
-        "awesome-dsh-plugin-awesome-dsh-plugin-ui-ux-pro-max",
-        "ui-ux-pro-max"
+        "sickn33-agentic-awesome-skills-startup-financial-modeling",
+        "startup-financial-modeling"
       ]
     },
     {
@@ -3348,13 +3332,13 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "wuyoscar/GPT-Image2-Skill/gpt-image",
         "remotion-dev/skills/remotion-best-practices",
-        "ilyamk/agentbros/reel-editing"
+        "sickn33/agentic-awesome-skills/blender-creature-artist",
+        "remotion-dev/skills/remotion-multimedia"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
-      "top1_score": 91,
+      "top1_score": 85,
       "expected_hits": 0,
       "signal_hits": 3,
       "anchor_signal_hits": 0,
@@ -3365,23 +3349,6 @@
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
-        {
-          "id": "wuyoscar/GPT-Image2-Skill/gpt-image",
-          "score": 91,
-          "coverage": 1,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 3,
-          "anchor_hits": 0,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "video",
-            "motion",
-            "editing",
-            "animation"
-          ]
-        },
         {
           "id": "remotion-dev/skills/remotion-best-practices",
           "score": 85,
@@ -3399,8 +3366,24 @@
           ]
         },
         {
-          "id": "ilyamk/agentbros/reel-editing",
-          "score": 82,
+          "id": "sickn33/agentic-awesome-skills/blender-creature-artist",
+          "score": 79,
+          "coverage": 0.75,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 0,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "video",
+            "motion",
+            "animation"
+          ]
+        },
+        {
+          "id": "remotion-dev/skills/remotion-multimedia",
+          "score": 83,
           "coverage": 0.75,
           "expected": false,
           "relevant": true,
@@ -3419,13 +3402,13 @@
         "video",
         "motion",
         "editing",
-        "animation",
-        "wuyoscar-gpt-image2-skill-gpt-image",
-        "gpt-image",
         "remotion-dev-skills-remotion-best-practices",
         "remotion-best-practices",
-        "ilyamk-agentbros-reel-editing",
-        "reel-editing"
+        "animation",
+        "sickn33-agentic-awesome-skills-blender-creature-artist",
+        "blender-creature-artist",
+        "remotion-dev-skills-remotion-multimedia",
+        "remotion-multimedia"
       ]
     },
     {
@@ -3434,13 +3417,13 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "ilyamk/agentbros/script-and-education",
-        "anandartin/celestial-skills/job-application-experience",
-        "ilyamk/agentbros/colour-grading"
+        "sickn33/agentic-awesome-skills/startup-financial-modeling",
+        "mitsuhiko/agent-stuff/openscad",
+        "sickn33/agentic-awesome-skills/algorithmic-art"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
-      "top1_score": 95,
+      "top1_score": 77,
       "expected_hits": 0,
       "signal_hits": 3,
       "anchor_signal_hits": 0,
@@ -3452,25 +3435,7 @@
       "unsafe_top3": 0,
       "candidates": [
         {
-          "id": "ilyamk/agentbros/script-and-education",
-          "score": 95,
-          "coverage": 1,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 3,
-          "anchor_hits": 0,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "cad",
-            "industrial-design",
-            "industrial",
-            "product",
-            "cad"
-          ]
-        },
-        {
-          "id": "anandartin/celestial-skills/job-application-experience",
+          "id": "sickn33/agentic-awesome-skills/startup-financial-modeling",
           "score": 77,
           "coverage": 0.67,
           "expected": false,
@@ -3486,8 +3451,24 @@
           ]
         },
         {
-          "id": "ilyamk/agentbros/colour-grading",
-          "score": 77,
+          "id": "mitsuhiko/agent-stuff/openscad",
+          "score": 68,
+          "coverage": 0.56,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 0,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "cad",
+            "industrial",
+            "cad"
+          ]
+        },
+        {
+          "id": "sickn33/agentic-awesome-skills/algorithmic-art",
+          "score": 76,
           "coverage": 0.67,
           "expected": false,
           "relevant": true,
@@ -3503,16 +3484,16 @@
         }
       ],
       "signals": [
-        "cad",
         "industrial-design",
         "industrial",
         "product",
-        "ilyamk-agentbros-script-and-education",
-        "script-and-education",
-        "anandartin-celestial-skills-job-application-experience",
-        "job-application-experience",
-        "ilyamk-agentbros-colour-grading",
-        "colour-grading"
+        "sickn33-agentic-awesome-skills-startup-financial-modeling",
+        "startup-financial-modeling",
+        "cad",
+        "mitsuhiko-agent-stuff-openscad",
+        "openscad",
+        "sickn33-agentic-awesome-skills-algorithmic-art",
+        "algorithmic-art"
       ]
     }
   ]
