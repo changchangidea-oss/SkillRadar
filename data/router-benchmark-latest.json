@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T18:21:46.736Z",
+  "generatedAt": "2026-12-14T19:57:32.286Z",
   "benchmarkVersion": 1,
   "rankingVersion": "2.1",
   "cases": 7,
@@ -7,8 +7,8 @@
   "passRate": 1,
   "unsafeTop3": 0,
   "capabilityGapCases": 4,
-  "averageRecommendationCount": 1.86,
-  "averageTop1Score": 84.7,
+  "averageRecommendationCount": 2,
+  "averageTop1Score": 84.1,
   "projectContextFixture": "passed",
   "results": [
     {
@@ -141,9 +141,10 @@
       "id": "frontend-polish",
       "pass": true,
       "top3": [
-        "frontend-design"
+        "frontend-design",
+        "ceorkm/mobile-app-ui-design/mobile-app-ui-design-0e95f5"
       ],
-      "recommendation_count": 1,
+      "recommendation_count": 2,
       "capability_gap": true,
       "top1_score": 87,
       "expected_hits": 1,
@@ -154,7 +155,9 @@
         "polish",
         "react",
         "dashboard",
-        "interface"
+        "interface",
+        "improve",
+        "quality"
       ],
       "context": {
         "mode": "task-only",
@@ -166,20 +169,20 @@
       "id": "zh-spatial-rendering",
       "pass": true,
       "top3": [
-        "wuyoscar/GPT-Image2-Skill/get-prompt-from-image",
         "curiositech/some_claude_skills/interior-design-expert",
-        "ilyamk/agentbros/colour-grading"
+        "roble3/cc-blender-skill/blender-rendering",
+        "calesthio/generative-media-skills/neural-reality-capture"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
-      "top1_score": 84,
+      "top1_score": 80,
       "expected_hits": 0,
       "signal_hits": 4,
       "signals": [
         "-architecture",
-        "-rendering",
+        "-interior",
         "-spatial",
-        "-interior"
+        "-rendering"
       ],
       "context": {
         "mode": "task-only",
