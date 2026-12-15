@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-14T17:40:50.483Z",
+  "generatedAt": "2026-12-15T21:49:55.572Z",
   "evalVersion": 2,
   "specificityPolicyVersion": 5,
   "rankingVersion": "2.1",
   "cases": 54,
-  "passed": 49,
-  "passRate": 0.907,
+  "passed": 48,
+  "passRate": 0.889,
   "contract": {
     "cases": 10,
     "passed": 10,
@@ -13,20 +13,20 @@
   },
   "coverage": {
     "cases": 44,
-    "passed": 39,
-    "passRate": 0.886
+    "passed": 38,
+    "passRate": 0.864
   },
   "unsafeTop3": 0,
   "lowEvidenceTop3": 0,
   "candidateEvidenceFailures": 0,
-  "specificityFailures": 4,
+  "specificityFailures": 5,
   "capabilityGapCases": 36,
-  "averageRecommendationCount": 1.8,
-  "averageRelevantTop3": 1.8,
-  "averageTop1Score": 73.4,
+  "averageRecommendationCount": 1.74,
+  "averageRelevantTop3": 1.74,
+  "averageTop1Score": 72.7,
   "expectedHitsTotal": 31,
-  "signalHitsTotal": 128,
-  "anchorSignalHitsTotal": 30,
+  "signalHitsTotal": 126,
+  "anchorSignalHitsTotal": 28,
   "byDomain": {
     "AI Agents": {
       "cases": 6,
@@ -66,17 +66,17 @@
       "specificityFailures": 0,
       "capabilityGapCases": 4,
       "passRate": 1,
-      "averageRecommendationCount": 1.6
+      "averageRecommendationCount": 1.4
     },
     "DevOps & Cloud": {
       "cases": 5,
-      "passed": 5,
+      "passed": 4,
       "lowEvidenceTop3": 0,
       "candidateEvidenceFailures": 0,
-      "specificityFailures": 0,
+      "specificityFailures": 1,
       "capabilityGapCases": 5,
-      "passRate": 1,
-      "averageRecommendationCount": 1.4
+      "passRate": 0.8,
+      "averageRecommendationCount": 1.2
     },
     "Testing & Quality": {
       "cases": 5,
@@ -106,7 +106,7 @@
       "specificityFailures": 2,
       "capabilityGapCases": 4,
       "passRate": 0.5,
-      "averageRecommendationCount": 0.75
+      "averageRecommendationCount": 0.5
     },
     "Mobile": {
       "cases": 4,
@@ -723,7 +723,7 @@
       "top3": [
         "langgenius/dify/frontend-testing-c86f15",
         "langgenius/dify/e2e-cucumber-playwright-1de203",
-        "langgenius/dify/frontend-data-fetching-9b9cbd"
+        "ModelEngine-Group/nexent/skills-2f5105"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -773,7 +773,7 @@
           ]
         },
         {
-          "id": "langgenius/dify/frontend-data-fetching-9b9cbd",
+          "id": "ModelEngine-Group/nexent/skills-2f5105",
           "score": 62,
           "coverage": 0.48,
           "expected": false,
@@ -798,8 +798,8 @@
         "browser",
         "langgenius-dify-e2e-cucumber-playwright-1de203",
         "e2e-cucumber-playwright",
-        "langgenius-dify-frontend-data-fetching-9b9cbd",
-        "frontend-data-fetching"
+        "modelengine-group-nexent-skills-2f5105",
+        "nexent-daily-test"
       ]
     },
     {
@@ -1552,19 +1552,18 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "supabase-postgres-best-practices",
-        "garrytan/gbrain/postgres-adopt-833102"
+        "supabase-postgres-best-practices"
       ],
-      "recommendation_count": 2,
+      "recommendation_count": 1,
       "capability_gap": true,
       "top1_score": 58,
       "expected_hits": 1,
       "signal_hits": 2,
       "anchor_signal_hits": 1,
-      "anchor_candidate_count": 2,
+      "anchor_candidate_count": 1,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 2,
+      "relevant_top3": 1,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -1582,29 +1581,12 @@
             "postgres",
             "database"
           ]
-        },
-        {
-          "id": "garrytan/gbrain/postgres-adopt-833102",
-          "score": 52,
-          "coverage": 0.39,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 2,
-          "anchor_hits": 1,
-          "identity_anchor_hits": 1,
-          "signals": [
-            "postgres",
-            "database"
-          ]
         }
       ],
       "signals": [
         "postgres",
         "database",
-        "supabase-postgres-best-practices",
-        "garrytan-gbrain-postgres-adopt-833102",
-        "postgres-adopt"
+        "supabase-postgres-best-practices"
       ]
     },
     {
@@ -2050,39 +2032,23 @@
       "id": "docker-kubernetes",
       "domain": "DevOps & Cloud",
       "tier": "coverage",
-      "pass": true,
+      "pass": false,
       "top3": [
-        "garrytan/gbrain/postgres-adopt-833102",
         "sickn33/agentic-awesome-skills/helm-chart-scaffolding"
       ],
-      "recommendation_count": 2,
+      "recommendation_count": 1,
       "capability_gap": true,
-      "top1_score": 42,
+      "top1_score": 41,
       "expected_hits": 0,
-      "signal_hits": 3,
-      "anchor_signal_hits": 2,
-      "anchor_candidate_count": 2,
+      "signal_hits": 2,
+      "anchor_signal_hits": 1,
+      "anchor_candidate_count": 1,
       "candidate_evidence_failures": 0,
-      "specificity_pass": true,
-      "relevant_top3": 2,
+      "specificity_pass": false,
+      "relevant_top3": 1,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
-        {
-          "id": "garrytan/gbrain/postgres-adopt-833102",
-          "score": 42,
-          "coverage": 0.3,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 1,
-          "anchor_hits": 1,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "docker",
-            "cloud"
-          ]
-        },
         {
           "id": "sickn33/agentic-awesome-skills/helm-chart-scaffolding",
           "score": 41,
@@ -2100,10 +2066,6 @@
         }
       ],
       "signals": [
-        "docker",
-        "cloud",
-        "garrytan-gbrain-postgres-adopt-833102",
-        "postgres-adopt",
         "deploy",
         "kubernetes",
         "sickn33-agentic-awesome-skills-helm-chart-scaffolding",
@@ -2348,42 +2310,21 @@
       "domain": "Security",
       "tier": "coverage",
       "pass": false,
-      "top3": [
-        "garrytan/gbrain/mcp-access-bfadc8"
-      ],
-      "recommendation_count": 1,
+      "top3": [],
+      "recommendation_count": 0,
       "capability_gap": true,
-      "top1_score": 35,
+      "top1_score": 0,
       "expected_hits": 0,
-      "signal_hits": 1,
-      "anchor_signal_hits": 1,
-      "anchor_candidate_count": 1,
+      "signal_hits": 0,
+      "anchor_signal_hits": 0,
+      "anchor_candidate_count": 0,
       "candidate_evidence_failures": 0,
       "specificity_pass": false,
-      "relevant_top3": 1,
+      "relevant_top3": 0,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
-      "candidates": [
-        {
-          "id": "garrytan/gbrain/mcp-access-bfadc8",
-          "score": 35,
-          "coverage": 0.22,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 1,
-          "anchor_hits": 1,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "permissions"
-          ]
-        }
-      ],
-      "signals": [
-        "permissions",
-        "garrytan-gbrain-mcp-access-bfadc8",
-        "mcp-access"
-      ]
+      "candidates": [],
+      "signals": []
     },
     {
       "id": "react-native-expo",

@@ -1,49 +1,13 @@
 [
   {
-    "id": "sickn33/agentic-awesome-skills/game-art",
-    "name": "game-art",
-    "source": "sickn33/agentic-awesome-skills",
-    "summary": "Game art principles. Visual style selection, asset pipeline, animation workflow.",
-    "security": "A",
-    "signalScore": 81,
-    "installs": 0,
-    "repoStars": 51496,
-    "tags": [
-      "art",
-      "hand-drawn",
-      "color",
-      "vector",
-      "pattern",
-      "visual",
-      "3d",
-      "design",
-      "product",
-      "mobile",
-      "accessibility"
-    ],
-    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/game-development/game-art/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "folk-art",
-      "arts-crafts",
-      "experience-design",
-      "operations-design"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:33:09.425Z",
-    "lastSeenAt": "2026-12-14T17:33:09.425Z"
-  },
-  {
     "id": "sickn33/agentic-awesome-skills/article-illustrations",
     "name": "article-illustrations",
     "source": "sickn33/agentic-awesome-skills",
     "summary": "Generate hand-drawn 16:9 article illustrations with the Grav character IP, sparse annotations, and absurd but clear visual metaphors.",
     "security": "B",
-    "signalScore": 80,
+    "signalScore": 81,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "art",
       "illustration",
@@ -69,7 +33,43 @@
     "qualityScore": 85,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:03.588Z",
-    "lastSeenAt": "2026-12-14T17:33:03.589Z"
+    "lastSeenAt": "2026-12-15T21:45:40.180Z"
+  },
+  {
+    "id": "sickn33/agentic-awesome-skills/game-art",
+    "name": "game-art",
+    "source": "sickn33/agentic-awesome-skills",
+    "summary": "Game art principles. Visual style selection, asset pipeline, animation workflow.",
+    "security": "A",
+    "signalScore": 81,
+    "installs": 0,
+    "repoStars": 51557,
+    "tags": [
+      "art",
+      "hand-drawn",
+      "color",
+      "vector",
+      "pattern",
+      "visual",
+      "3d",
+      "design",
+      "product",
+      "mobile",
+      "accessibility"
+    ],
+    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/game-development/game-art/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "folk-art",
+      "arts-crafts",
+      "experience-design",
+      "operations-design"
+    ],
+    "qualityScore": 81,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-12-14T17:33:09.425Z",
+    "lastSeenAt": "2026-12-15T21:45:45.384Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/algorithmic-art",
@@ -77,9 +77,9 @@
     "source": "sickn33/agentic-awesome-skills",
     "summary": "Algorithmic philosophies are computational aesthetic movements that are then expressed through code. Output .md files (philosophy), .html files (interactive viewer), and .js files (generative algorithms).",
     "security": "B",
-    "signalScore": 78,
+    "signalScore": 79,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "art",
       "color",
@@ -105,7 +105,39 @@
     "qualityScore": 85,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:02.939Z",
-    "lastSeenAt": "2026-12-14T17:33:02.939Z"
+    "lastSeenAt": "2026-12-15T21:45:39.544Z"
+  },
+  {
+    "id": "heygen-com/hyperframes/style-sampling",
+    "name": "style-sampling",
+    "source": "heygen-com/hyperframes",
+    "summary": "Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True Crime - on the person's topic. Use for \"an episode of\", \"in the style of\", \"sample this style\", 「用这个风格做一集」. One video to copy is reverse-any-video.",
+    "security": "A",
+    "signalScore": 77,
+    "installs": 0,
+    "repoStars": 106532,
+    "tags": [
+      "video",
+      "design",
+      "film",
+      "storyboard",
+      "media",
+      "3d",
+      "brand"
+    ],
+    "installUrl": "https://github.com/heygen-com/hyperframes",
+    "skillsUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/style-sampling/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "video-design",
+      "digital-media-film",
+      "operations-design",
+      "fashion-design"
+    ],
+    "qualityScore": 88,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-12-14T17:33:02.127Z",
+    "lastSeenAt": "2026-12-15T21:45:38.818Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/generative-illustration",
@@ -115,7 +147,7 @@
     "security": "C",
     "signalScore": 77,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "art",
       "illustration",
@@ -139,39 +171,7 @@
     "qualityScore": 92,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:09.672Z",
-    "lastSeenAt": "2026-12-14T17:33:09.672Z"
-  },
-  {
-    "id": "heygen-com/hyperframes/style-sampling",
-    "name": "style-sampling",
-    "source": "heygen-com/hyperframes",
-    "summary": "Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True Crime - on the person's topic. Use for \"an episode of\", \"in the style of\", \"sample this style\", 「用这个风格做一集」. One video to copy is reverse-any-video.",
-    "security": "A",
-    "signalScore": 76,
-    "installs": 0,
-    "repoStars": 103564,
-    "tags": [
-      "video",
-      "design",
-      "film",
-      "storyboard",
-      "media",
-      "3d",
-      "brand"
-    ],
-    "installUrl": "https://github.com/heygen-com/hyperframes",
-    "skillsUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/style-sampling/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "video-design",
-      "digital-media-film",
-      "operations-design",
-      "fashion-design"
-    ],
-    "qualityScore": 88,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:33:02.127Z",
-    "lastSeenAt": "2026-12-14T17:33:02.127Z"
+    "lastSeenAt": "2026-12-15T21:45:45.562Z"
   },
   {
     "id": "heygen-com/hyperframes/reverse-any-video",
@@ -179,9 +179,9 @@
     "source": "heygen-com/hyperframes",
     "summary": "Rebuild any video file as an editable HyperFrames project - motion graphics, talking heads, live action or AI-generated footage - checked against the original frame by frame. Use to reverse, recreate, remake, replicate or copy a video, or 「复刻这个视频」「照着这个视频做一个」.",
     "security": "A",
-    "signalScore": 75,
+    "signalScore": 76,
     "installs": 0,
-    "repoStars": 103564,
+    "repoStars": 106532,
     "tags": [
       "video",
       "motion",
@@ -203,7 +203,7 @@
     "qualityScore": 88,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:01.731Z",
-    "lastSeenAt": "2026-12-14T17:33:01.731Z"
+    "lastSeenAt": "2026-12-15T21:45:38.507Z"
   },
   {
     "id": "heygen-com/hyperframes/code-slice-hero",
@@ -213,7 +213,7 @@
     "security": "A",
     "signalScore": 74,
     "installs": 0,
-    "repoStars": 103564,
+    "repoStars": 106532,
     "tags": [
       "video",
       "design",
@@ -234,7 +234,7 @@
     "qualityScore": 73,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:32:54.484Z",
-    "lastSeenAt": "2026-12-14T17:32:54.485Z"
+    "lastSeenAt": "2026-12-15T21:45:31.849Z"
   },
   {
     "id": "heygen-com/hyperframes/orbit-card",
@@ -244,7 +244,7 @@
     "security": "A",
     "signalScore": 74,
     "installs": 0,
-    "repoStars": 103564,
+    "repoStars": 106532,
     "tags": [
       "video",
       "design",
@@ -265,70 +265,7 @@
     "qualityScore": 73,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:32:55.288Z",
-    "lastSeenAt": "2026-12-14T17:32:55.288Z"
-  },
-  {
-    "id": "heygen-com/hyperframes/slideshow",
-    "name": "slideshow",
-    "source": "heygen-com/hyperframes",
-    "summary": "Build a HyperFrames slideshow to present live - slides, fragment reveals, branching hotspots and presenter mode with speaker notes, served by `hyperframes present` - or turn an existing page into one. Use when the person wants a deck or presentation rather than a rendered video.",
-    "security": "A",
-    "signalScore": 74,
-    "installs": 0,
-    "repoStars": 103564,
-    "tags": [
-      "video",
-      "motion",
-      "audio",
-      "media",
-      "interaction",
-      "visual"
-    ],
-    "installUrl": "https://github.com/heygen-com/hyperframes",
-    "skillsUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/slideshow/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "video-design",
-      "digital-media-film",
-      "operations-design",
-      "ui-design"
-    ],
-    "qualityScore": 88,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:33:01.954Z",
-    "lastSeenAt": "2026-12-14T17:33:01.954Z"
-  },
-  {
-    "id": "heygen-com/hyperframes/oversized-cursor",
-    "name": "oversized-cursor",
-    "source": "heygen-com/hyperframes",
-    "summary": "House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action, when kicking off a UI scene, when igniting a morph/transition/typing run with a click, or when a scene reads as static, dead, or stale and needs a cheap high-yield source of motion",
-    "security": "A",
-    "signalScore": 73,
-    "installs": 0,
-    "repoStars": 103564,
-    "tags": [
-      "video",
-      "design",
-      "motion",
-      "film",
-      "brand",
-      "product",
-      "media"
-    ],
-    "installUrl": "https://github.com/heygen-com/hyperframes",
-    "skillsUrl": "https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/oversized-cursor/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "video-design",
-      "operations-design",
-      "digital-media-film",
-      "visual-communication"
-    ],
-    "qualityScore": 73,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:32:51.687Z",
-    "lastSeenAt": "2026-12-14T17:32:51.687Z"
+    "lastSeenAt": "2026-12-15T21:45:32.574Z"
   },
   {
     "id": "heygen-com/hyperframes/agent-wrapped",
@@ -336,9 +273,9 @@
     "source": "heygen-com/hyperframes",
     "summary": "Make a personal Wrapped video from local agent history, memories or supplied notes. Use for “make my Wrapped”, Claude Wrapped, Claude Code Wrapped, Codex Wrapped, ChatGPT Wrapped and editable HyperFrames year-in-review videos. Claude uses the orange 3D film. Excludes Spotify listening history.",
     "security": "C",
-    "signalScore": 73,
+    "signalScore": 74,
     "installs": 0,
-    "repoStars": 103564,
+    "repoStars": 106532,
     "tags": [
       "video",
       "motion",
@@ -360,7 +297,7 @@
     "qualityScore": 92,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:32:56.605Z",
-    "lastSeenAt": "2026-12-14T17:32:56.605Z"
+    "lastSeenAt": "2026-12-15T21:45:34.193Z"
   },
   {
     "id": "heygen-com/hyperframes/hyperframes-registry",
@@ -368,9 +305,9 @@
     "source": "heygen-com/hyperframes",
     "summary": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named visual (CRT scanlines, glitch, film grain, a chart); also for hyperframes add and catalog.",
     "security": "A",
-    "signalScore": 73,
+    "signalScore": 74,
     "installs": 0,
-    "repoStars": 103564,
+    "repoStars": 106532,
     "tags": [
       "brand",
       "product",
@@ -392,7 +329,38 @@
     "qualityScore": 88,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:32:57.906Z",
-    "lastSeenAt": "2026-12-14T17:32:57.906Z"
+    "lastSeenAt": "2026-12-15T21:45:35.334Z"
+  },
+  {
+    "id": "heygen-com/hyperframes/slideshow",
+    "name": "slideshow",
+    "source": "heygen-com/hyperframes",
+    "summary": "Build a HyperFrames slideshow to present live - slides, fragment reveals, branching hotspots and presenter mode with speaker notes, served by `hyperframes present` - or turn an existing page into one. Use when the person wants a deck or presentation rather than a rendered video.",
+    "security": "A",
+    "signalScore": 74,
+    "installs": 0,
+    "repoStars": 106532,
+    "tags": [
+      "video",
+      "motion",
+      "audio",
+      "media",
+      "interaction",
+      "visual"
+    ],
+    "installUrl": "https://github.com/heygen-com/hyperframes",
+    "skillsUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/slideshow/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "video-design",
+      "digital-media-film",
+      "operations-design",
+      "ui-design"
+    ],
+    "qualityScore": 88,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-12-14T17:33:01.954Z",
+    "lastSeenAt": "2026-12-15T21:45:38.664Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/blender-environment-artist",
@@ -400,9 +368,9 @@
     "source": "sickn33/agentic-awesome-skills",
     "summary": "AAA environment art for modular kits, buildings, terrain, vegetation, architecture, and scene composition. Use for game-optimized environments, storytelling through space, and modular asset pipelines in Blender via MCP.",
     "security": "B",
-    "signalScore": 73,
+    "signalScore": 74,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "design",
       "interior",
@@ -425,7 +393,39 @@
     "qualityScore": 79,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:04.913Z",
-    "lastSeenAt": "2026-12-14T17:33:04.913Z"
+    "lastSeenAt": "2026-12-15T21:45:41.385Z"
+  },
+  {
+    "id": "heygen-com/hyperframes/oversized-cursor",
+    "name": "oversized-cursor",
+    "source": "heygen-com/hyperframes",
+    "summary": "House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action, when kicking off a UI scene, when igniting a morph/transition/typing run with a click, or when a scene reads as static, dead, or stale and needs a cheap high-yield source of motion",
+    "security": "A",
+    "signalScore": 73,
+    "installs": 0,
+    "repoStars": 106532,
+    "tags": [
+      "video",
+      "design",
+      "motion",
+      "film",
+      "brand",
+      "product",
+      "media"
+    ],
+    "installUrl": "https://github.com/heygen-com/hyperframes",
+    "skillsUrl": "https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/oversized-cursor/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "video-design",
+      "operations-design",
+      "digital-media-film",
+      "visual-communication"
+    ],
+    "qualityScore": 73,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-12-14T17:32:51.687Z",
+    "lastSeenAt": "2026-12-15T21:45:29.630Z"
   },
   {
     "id": "heygen-com/hyperframes/hyperframes",
@@ -433,9 +433,9 @@
     "source": "heygen-com/hyperframes",
     "summary": "Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, vertical clips, title cards, captions and overlays. Holds the render contract, the work loop and what each kind of video needs.",
     "security": "C",
-    "signalScore": 72,
+    "signalScore": 73,
     "installs": 0,
-    "repoStars": 103564,
+    "repoStars": 106532,
     "tags": [
       "video",
       "design",
@@ -459,7 +459,7 @@
     "qualityScore": 92,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:32:59.158Z",
-    "lastSeenAt": "2026-12-14T17:32:59.158Z"
+    "lastSeenAt": "2026-12-15T21:45:36.461Z"
   },
   {
     "id": "heygen-com/hyperframes/cut-the-curve",
@@ -467,9 +467,9 @@
     "source": "heygen-com/hyperframes",
     "summary": "The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-scene techniques — waterfall ENTRY (staggered arrival cascades for title cards / segment openers) and the nudge curve (slow-fast-slow three-phase group slides). Cove",
     "security": "A",
-    "signalScore": 71,
+    "signalScore": 72,
     "installs": 0,
-    "repoStars": 103564,
+    "repoStars": 106532,
     "tags": [
       "video",
       "motion",
@@ -487,68 +487,7 @@
     "qualityScore": 81,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:32:50.709Z",
-    "lastSeenAt": "2026-12-14T17:32:50.709Z"
-  },
-  {
-    "id": "heygen-com/hyperframes/canopy-part-title",
-    "name": "canopy-part-title",
-    "source": "heygen-com/hyperframes",
-    "summary": "Leaves sweep through the frame and part to reveal the headline. HyperFrames block, 1920×1080, 12s, 11 variables.",
-    "security": "B",
-    "signalScore": 71,
-    "installs": 0,
-    "repoStars": 103564,
-    "tags": [
-      "video",
-      "design",
-      "editing",
-      "visual",
-      "color"
-    ],
-    "installUrl": "https://github.com/heygen-com/hyperframes",
-    "skillsUrl": "https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/canopy-part-title/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "video-design",
-      "operations-design",
-      "fashion-design",
-      "arts-crafts"
-    ],
-    "qualityScore": 85,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:32:54.229Z",
-    "lastSeenAt": "2026-12-14T17:32:54.229Z"
-  },
-  {
-    "id": "heygen-com/hyperframes/wireframe-portal-title",
-    "name": "wireframe-portal-title",
-    "source": "heygen-com/hyperframes",
-    "summary": "A wireframe portal bursts open, the title comes through, then its letters swap into a second phrase. HyperFrames block, 1920×1080, 8s, 9 variables.",
-    "security": "B",
-    "signalScore": 71,
-    "installs": 0,
-    "repoStars": 103564,
-    "tags": [
-      "video",
-      "design",
-      "editing",
-      "visual",
-      "layout",
-      "color"
-    ],
-    "installUrl": "https://github.com/heygen-com/hyperframes",
-    "skillsUrl": "https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/wireframe-portal-title/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "video-design",
-      "visual-communication",
-      "operations-design",
-      "fashion-design"
-    ],
-    "qualityScore": 85,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:32:55.491Z",
-    "lastSeenAt": "2026-12-14T17:32:55.492Z"
+    "lastSeenAt": "2026-12-15T21:45:28.857Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/dart",
@@ -556,9 +495,9 @@
     "source": "sickn33/agentic-awesome-skills",
     "summary": "Language-specific super-code guidelines for dart.",
     "security": "A",
-    "signalScore": 71,
+    "signalScore": 72,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "art",
       "color",
@@ -578,7 +517,7 @@
     "qualityScore": 81,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:17.342Z",
-    "lastSeenAt": "2026-12-14T17:33:17.342Z"
+    "lastSeenAt": "2026-12-15T21:45:51.178Z"
   },
   {
     "id": "heygen-com/hyperframes/captions-overlay",
@@ -586,9 +525,9 @@
     "source": "heygen-com/hyperframes",
     "summary": "Overlay doctrine for captions in HyperFrames videos — the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY composited on top of the film, never a reserved bottom band you shift content up to avoid. Load when adding captions/subtitles to a talking-head or launch video, when deciding whether ",
     "security": "A",
-    "signalScore": 70,
+    "signalScore": 71,
     "installs": 0,
-    "repoStars": 103564,
+    "repoStars": 106532,
     "tags": [
       "video",
       "design",
@@ -609,7 +548,7 @@
     "qualityScore": 73,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:32:50.078Z",
-    "lastSeenAt": "2026-12-14T17:32:50.078Z"
+    "lastSeenAt": "2026-12-15T21:45:28.268Z"
   },
   {
     "id": "heygen-com/hyperframes/changelog-video",
@@ -617,9 +556,9 @@
     "source": "heygen-com/hyperframes",
     "summary": "Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey captions). Use when the user provides a changelog/digest markdown and wants the weekly video, or says \"changelog video\". Self-contained — fonts, background, lexi",
     "security": "C",
-    "signalScore": 70,
+    "signalScore": 71,
     "installs": 0,
-    "repoStars": 103564,
+    "repoStars": 106532,
     "tags": [
       "video",
       "design",
@@ -643,7 +582,68 @@
     "qualityScore": 92,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:32:50.502Z",
-    "lastSeenAt": "2026-12-14T17:32:50.502Z"
+    "lastSeenAt": "2026-12-15T21:45:28.669Z"
+  },
+  {
+    "id": "heygen-com/hyperframes/canopy-part-title",
+    "name": "canopy-part-title",
+    "source": "heygen-com/hyperframes",
+    "summary": "Leaves sweep through the frame and part to reveal the headline. HyperFrames block, 1920×1080, 12s, 11 variables.",
+    "security": "B",
+    "signalScore": 71,
+    "installs": 0,
+    "repoStars": 106532,
+    "tags": [
+      "video",
+      "design",
+      "editing",
+      "visual",
+      "color"
+    ],
+    "installUrl": "https://github.com/heygen-com/hyperframes",
+    "skillsUrl": "https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/canopy-part-title/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "video-design",
+      "operations-design",
+      "fashion-design",
+      "arts-crafts"
+    ],
+    "qualityScore": 85,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-12-14T17:32:54.229Z",
+    "lastSeenAt": "2026-12-15T21:45:31.651Z"
+  },
+  {
+    "id": "heygen-com/hyperframes/wireframe-portal-title",
+    "name": "wireframe-portal-title",
+    "source": "heygen-com/hyperframes",
+    "summary": "A wireframe portal bursts open, the title comes through, then its letters swap into a second phrase. HyperFrames block, 1920×1080, 8s, 9 variables.",
+    "security": "B",
+    "signalScore": 71,
+    "installs": 0,
+    "repoStars": 106532,
+    "tags": [
+      "video",
+      "design",
+      "editing",
+      "visual",
+      "layout",
+      "color"
+    ],
+    "installUrl": "https://github.com/heygen-com/hyperframes",
+    "skillsUrl": "https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/wireframe-portal-title/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "video-design",
+      "visual-communication",
+      "operations-design",
+      "fashion-design"
+    ],
+    "qualityScore": 85,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-12-14T17:32:55.491Z",
+    "lastSeenAt": "2026-12-15T21:45:32.774Z"
   },
   {
     "id": "heygen-com/hyperframes/figma",
@@ -651,9 +651,9 @@
     "source": "heygen-com/hyperframes",
     "summary": "Bring Figma into a HyperFrames video - rendered assets, brand tokens, components, storyboard frames as reconstructed motion (frames read as states, not slides), shaders and connector-assisted motion. Use when the person asks to use a Figma design, frame, logo or brand in a video; a bare figma.com link is not that ask.",
     "security": "C",
-    "signalScore": 70,
+    "signalScore": 71,
     "installs": 0,
-    "repoStars": 103564,
+    "repoStars": 106532,
     "tags": [
       "video",
       "design",
@@ -676,7 +676,7 @@
     "qualityScore": 85,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:32:57.454Z",
-    "lastSeenAt": "2026-12-14T17:32:57.454Z"
+    "lastSeenAt": "2026-12-15T21:45:34.981Z"
   },
   {
     "id": "heygen-com/hyperframes/hyperframes-cli",
@@ -684,9 +684,9 @@
     "source": "heygen-com/hyperframes",
     "summary": "HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and recover from failures.",
     "security": "B",
-    "signalScore": 70,
+    "signalScore": 71,
     "installs": 0,
-    "repoStars": 103564,
+    "repoStars": 106532,
     "tags": [
       "video",
       "film",
@@ -707,37 +707,7 @@
     "qualityScore": 88,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:32:57.623Z",
-    "lastSeenAt": "2026-12-14T17:32:57.623Z"
-  },
-  {
-    "id": "sickn33/agentic-awesome-skills/vector-database-engineer",
-    "name": "vector-database-engineer",
-    "source": "sickn33/agentic-awesome-skills",
-    "summary": "Expert in vector databases, embedding strategies, and semantic search implementation. Masters Pinecone, Weaviate, Qdrant, Milvus, and pgvector for RAG applications, recommendation systems, and similar",
-    "security": "A",
-    "signalScore": 70,
-    "installs": 0,
-    "repoStars": 51496,
-    "tags": [
-      "vector",
-      "pattern",
-      "design",
-      "environment",
-      "architecture"
-    ],
-    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/aasb-aas-data-engineering-platform/skills/vector-database-engineer/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "folk-art",
-      "environmental-design",
-      "architecture-design",
-      "operations-design"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:33:02.733Z",
-    "lastSeenAt": "2026-12-14T17:33:02.733Z"
+    "lastSeenAt": "2026-12-15T21:45:35.167Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/color-blocking",
@@ -745,9 +715,9 @@
     "source": "sickn33/agentic-awesome-skills",
     "summary": "Web and App implementation guide for Color Blocking. Trigger when user wants large color sections, striking layout divisions, and Mondrian-style grids.",
     "security": "A",
-    "signalScore": 70,
+    "signalScore": 71,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "art",
       "color",
@@ -769,36 +739,7 @@
     "qualityScore": 75,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:08.804Z",
-    "lastSeenAt": "2026-12-14T17:33:08.804Z"
-  },
-  {
-    "id": "sickn33/agentic-awesome-skills/vector-index-tuning",
-    "name": "vector-index-tuning",
-    "source": "sickn33/agentic-awesome-skills",
-    "summary": "Optimize vector index performance for latency, recall, and memory. Use when tuning HNSW parameters, selecting quantization strategies, or scaling vector search infrastructure.",
-    "security": "A",
-    "signalScore": 70,
-    "installs": 0,
-    "repoStars": 51496,
-    "tags": [
-      "vector",
-      "pattern",
-      "design",
-      "environment"
-    ],
-    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/vector-index-tuning/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "folk-art",
-      "environmental-design",
-      "architecture-design",
-      "operations-design"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:33:18.736Z",
-    "lastSeenAt": "2026-12-14T17:33:18.736Z"
+    "lastSeenAt": "2026-12-15T21:45:44.844Z"
   },
   {
     "id": "heygen-com/hyperframes/glass-shard-title",
@@ -806,9 +747,9 @@
     "source": "heygen-com/hyperframes",
     "summary": "Glass shards fly in through fog and tile themselves into the headline. HyperFrames block, 1920×1080, 12.16s, 19 variables.",
     "security": "B",
-    "signalScore": 69,
+    "signalScore": 70,
     "installs": 0,
-    "repoStars": 103564,
+    "repoStars": 106532,
     "tags": [
       "video",
       "design",
@@ -829,7 +770,7 @@
     "qualityScore": 77,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:32:55.050Z",
-    "lastSeenAt": "2026-12-14T17:32:55.050Z"
+    "lastSeenAt": "2026-12-15T21:45:32.411Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/startup-financial-modeling",
@@ -837,9 +778,9 @@
     "source": "sickn33/agentic-awesome-skills",
     "summary": "Build comprehensive 3-5 year financial models with revenue projections, cost structures, cash flow analysis, and scenario planning for early-stage startups.",
     "security": "A",
-    "signalScore": 69,
+    "signalScore": 70,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "design",
       "ux",
@@ -859,159 +800,66 @@
     "qualityScore": 81,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:02.340Z",
-    "lastSeenAt": "2026-12-14T17:33:02.340Z"
+    "lastSeenAt": "2026-12-15T21:45:38.992Z"
   },
   {
-    "id": "sickn33/agentic-awesome-skills/startup-metrics-framework",
-    "name": "startup-metrics-framework",
+    "id": "sickn33/agentic-awesome-skills/vector-database-engineer",
+    "name": "vector-database-engineer",
     "source": "sickn33/agentic-awesome-skills",
-    "summary": "Calculate startup metrics including CAC, LTV, payback, churn and revenue retention. Use for unit economics across business models from seed through Series A.",
+    "summary": "Expert in vector databases, embedding strategies, and semantic search implementation. Masters Pinecone, Weaviate, Qdrant, Milvus, and pgvector for RAG applications, recommendation systems, and similar",
     "security": "A",
-    "signalScore": 69,
+    "signalScore": 70,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
-      "art",
-      "pattern",
-      "environment"
-    ],
-    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/aasb-aas-data-analytics/skills/startup-metrics-framework/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "folk-art",
-      "environmental-design",
-      "architecture-design",
-      "arts-crafts"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:33:02.526Z",
-    "lastSeenAt": "2026-12-14T17:33:02.526Z"
-  },
-  {
-    "id": "sickn33/agentic-awesome-skills/debugging-toolkit-smart-debug",
-    "name": "debugging-toolkit-smart-debug",
-    "source": "sickn33/agentic-awesome-skills",
-    "summary": "Diagnose failures from reproduction steps, traces, logs and code; test hypotheses and verify a scoped fix without inventing production evidence.",
-    "security": "A",
-    "signalScore": 69,
-    "installs": 0,
-    "repoStars": 51496,
-    "tags": [
-      "art",
-      "pattern",
-      "ux",
-      "product",
-      "interaction",
-      "diagram",
-      "environment"
-    ],
-    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/debugging-toolkit-smart-debug/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "folk-art",
-      "experience-design",
-      "architecture-design",
-      "ui-design"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:33:08.462Z",
-    "lastSeenAt": "2026-12-14T17:33:08.462Z"
-  },
-  {
-    "id": "sickn33/agentic-awesome-skills/error-diagnostics-smart-debug",
-    "name": "error-diagnostics-smart-debug",
-    "source": "sickn33/agentic-awesome-skills",
-    "summary": "Triage an incident from redacted stack traces, logs and deployment changes. Compare hypotheses and list missing evidence before proposing a fix.",
-    "security": "A",
-    "signalScore": 69,
-    "installs": 0,
-    "repoStars": 51496,
-    "tags": [
-      "art",
-      "pattern",
-      "ux",
-      "product",
-      "interaction",
-      "diagram",
-      "environment"
-    ],
-    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/error-diagnostics-smart-debug/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "folk-art",
-      "experience-design",
-      "architecture-design",
-      "ui-design"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:33:09.011Z",
-    "lastSeenAt": "2026-12-14T17:33:09.011Z"
-  },
-  {
-    "id": "sickn33/agentic-awesome-skills/incident-response-smart-fix",
-    "name": "incident-response-smart-fix",
-    "source": "sickn33/agentic-awesome-skills",
-    "summary": "Investigate production issues, reproduce root causes, implement scoped fixes, and verify recovery using tests and observability.",
-    "security": "A",
-    "signalScore": 69,
-    "installs": 0,
-    "repoStars": 51496,
-    "tags": [
-      "art",
-      "pattern",
-      "communication",
-      "environment"
-    ],
-    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/incident-response-smart-fix/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "folk-art",
-      "visual-communication",
-      "environmental-design",
-      "architecture-design"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:33:10.723Z",
-    "lastSeenAt": "2026-12-14T17:33:10.723Z"
-  },
-  {
-    "id": "sickn33/agentic-awesome-skills/startup-analyst",
-    "name": "startup-analyst",
-    "source": "sickn33/agentic-awesome-skills",
-    "summary": "Expert startup business analyst specializing in market sizing, financial modeling, competitive analysis, and strategic planning for early-stage companies.",
-    "security": "A",
-    "signalScore": 69,
-    "installs": 0,
-    "repoStars": 51496,
-    "tags": [
-      "art",
+      "vector",
       "pattern",
       "design",
-      "research",
-      "interaction",
-      "ui"
+      "environment",
+      "architecture"
     ],
     "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/startup-analyst/SKILL.md",
+    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/aasb-aas-data-engineering-platform/skills/vector-database-engineer/SKILL.md",
     "discovery": "github-radar",
     "domains": [
       "folk-art",
-      "experience-design",
-      "ui-design",
-      "environmental-design"
+      "environmental-design",
+      "architecture-design",
+      "operations-design"
     ],
     "qualityScore": 81,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:33:15.831Z",
-    "lastSeenAt": "2026-12-14T17:33:15.831Z"
+    "firstSeenAt": "2026-12-14T17:33:02.733Z",
+    "lastSeenAt": "2026-12-15T21:45:39.340Z"
+  },
+  {
+    "id": "sickn33/agentic-awesome-skills/vector-index-tuning",
+    "name": "vector-index-tuning",
+    "source": "sickn33/agentic-awesome-skills",
+    "summary": "Optimize vector index performance for latency, recall, and memory. Use when tuning HNSW parameters, selecting quantization strategies, or scaling vector search infrastructure.",
+    "security": "A",
+    "signalScore": 70,
+    "installs": 0,
+    "repoStars": 51557,
+    "tags": [
+      "vector",
+      "pattern",
+      "design",
+      "environment"
+    ],
+    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/vector-index-tuning/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "folk-art",
+      "environmental-design",
+      "architecture-design",
+      "operations-design"
+    ],
+    "qualityScore": 81,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-12-14T17:33:18.736Z",
+    "lastSeenAt": "2026-12-15T21:45:52.124Z"
   },
   {
     "id": "heygen-com/hyperframes/cuboid-carousel",
@@ -1019,9 +867,9 @@
     "source": "heygen-com/hyperframes",
     "summary": "A chain of bevelled cuboids rides a travelling wave as a content carousel. HyperFrames block, 1920×1080, 6.666666666666667s, 40 variables.",
     "security": "A",
-    "signalScore": 68,
+    "signalScore": 69,
     "installs": 0,
-    "repoStars": 103564,
+    "repoStars": 106532,
     "tags": [
       "video",
       "motion",
@@ -1040,37 +888,35 @@
     "qualityScore": 73,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:32:54.670Z",
-    "lastSeenAt": "2026-12-14T17:32:54.670Z"
+    "lastSeenAt": "2026-12-15T21:45:32.024Z"
   },
   {
-    "id": "heygen-com/hyperframes/remotion-to-hyperframes",
-    "name": "remotion-to-hyperframes",
-    "source": "heygen-com/hyperframes",
-    "summary": "Bring existing video code or footage into HyperFrames and verify it frame by frame against the original - Remotion first, also Motion Canvas, Lottie, Three.js, p5.js, canvas or plain HTML/CSS animation, or renders from Manim, After Effects or Blender. Use to port, convert, migrate or reuse work made with another tool.",
-    "security": "C",
-    "signalScore": 68,
+    "id": "sickn33/agentic-awesome-skills/startup-metrics-framework",
+    "name": "startup-metrics-framework",
+    "source": "sickn33/agentic-awesome-skills",
+    "summary": "Calculate startup metrics including CAC, LTV, payback, churn and revenue retention. Use for unit economics across business models from seed through Series A.",
+    "security": "A",
+    "signalScore": 69,
     "installs": 0,
-    "repoStars": 103564,
+    "repoStars": 51557,
     "tags": [
-      "video",
-      "motion",
-      "audio",
-      "visual",
-      "media"
+      "art",
+      "pattern",
+      "environment"
     ],
-    "installUrl": "https://github.com/heygen-com/hyperframes",
-    "skillsUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/remotion-to-hyperframes/SKILL.md",
+    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/aasb-aas-data-analytics/skills/startup-metrics-framework/SKILL.md",
     "discovery": "github-radar",
     "domains": [
-      "video-design",
-      "operations-design",
-      "digital-media-film",
+      "folk-art",
+      "environmental-design",
+      "architecture-design",
       "arts-crafts"
     ],
-    "qualityScore": 92,
+    "qualityScore": 81,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:33:01.556Z",
-    "lastSeenAt": "2026-12-14T17:33:01.557Z"
+    "firstSeenAt": "2026-12-14T17:33:02.526Z",
+    "lastSeenAt": "2026-12-15T21:45:39.173Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/better-colors",
@@ -1078,9 +924,9 @@
     "source": "sickn33/agentic-awesome-skills",
     "summary": "Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measuring contrast.",
     "security": "C",
-    "signalScore": 68,
+    "signalScore": 69,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "art",
       "color",
@@ -1105,7 +951,217 @@
     "qualityScore": 85,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:04.031Z",
-    "lastSeenAt": "2026-12-14T17:33:04.031Z"
+    "lastSeenAt": "2026-12-15T21:45:40.592Z"
+  },
+  {
+    "id": "sickn33/agentic-awesome-skills/debugging-toolkit-smart-debug",
+    "name": "debugging-toolkit-smart-debug",
+    "source": "sickn33/agentic-awesome-skills",
+    "summary": "Diagnose failures from reproduction steps, traces, logs and code; test hypotheses and verify a scoped fix without inventing production evidence.",
+    "security": "A",
+    "signalScore": 69,
+    "installs": 0,
+    "repoStars": 51557,
+    "tags": [
+      "art",
+      "pattern",
+      "ux",
+      "product",
+      "interaction",
+      "diagram",
+      "environment"
+    ],
+    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/debugging-toolkit-smart-debug/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "folk-art",
+      "experience-design",
+      "architecture-design",
+      "ui-design"
+    ],
+    "qualityScore": 81,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-12-14T17:33:08.462Z",
+    "lastSeenAt": "2026-12-15T21:45:44.663Z"
+  },
+  {
+    "id": "sickn33/agentic-awesome-skills/error-diagnostics-smart-debug",
+    "name": "error-diagnostics-smart-debug",
+    "source": "sickn33/agentic-awesome-skills",
+    "summary": "Triage an incident from redacted stack traces, logs and deployment changes. Compare hypotheses and list missing evidence before proposing a fix.",
+    "security": "A",
+    "signalScore": 69,
+    "installs": 0,
+    "repoStars": 51557,
+    "tags": [
+      "art",
+      "pattern",
+      "ux",
+      "product",
+      "interaction",
+      "diagram",
+      "environment"
+    ],
+    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/error-diagnostics-smart-debug/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "folk-art",
+      "experience-design",
+      "architecture-design",
+      "ui-design"
+    ],
+    "qualityScore": 81,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-12-14T17:33:09.011Z",
+    "lastSeenAt": "2026-12-15T21:45:45.011Z"
+  },
+  {
+    "id": "sickn33/agentic-awesome-skills/flatpak-exported-desktop-artifact-audit",
+    "name": "flatpak-exported-desktop-artifact-audit",
+    "source": "sickn33/agentic-awesome-skills",
+    "summary": "Compare staged Flatpak desktop and MetaInfo basenames with the selected application ID and export conventions.",
+    "security": "B",
+    "signalScore": 69,
+    "installs": 0,
+    "repoStars": 51557,
+    "tags": [
+      "art",
+      "pattern",
+      "ui"
+    ],
+    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/flatpak-exported-desktop-artifact-audit/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "folk-art",
+      "arts-crafts",
+      "ui-design",
+      "visual-communication"
+    ],
+    "qualityScore": 92,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-12-14T17:33:09.234Z",
+    "lastSeenAt": "2026-12-15T21:45:45.172Z"
+  },
+  {
+    "id": "sickn33/agentic-awesome-skills/incident-response-smart-fix",
+    "name": "incident-response-smart-fix",
+    "source": "sickn33/agentic-awesome-skills",
+    "summary": "Investigate production issues, reproduce root causes, implement scoped fixes, and verify recovery using tests and observability.",
+    "security": "A",
+    "signalScore": 69,
+    "installs": 0,
+    "repoStars": 51557,
+    "tags": [
+      "art",
+      "pattern",
+      "communication",
+      "environment"
+    ],
+    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/incident-response-smart-fix/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "folk-art",
+      "visual-communication",
+      "environmental-design",
+      "architecture-design"
+    ],
+    "qualityScore": 81,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-12-14T17:33:10.723Z",
+    "lastSeenAt": "2026-12-15T21:45:46.487Z"
+  },
+  {
+    "id": "sickn33/agentic-awesome-skills/rust-vectored-short-writes",
+    "name": "rust-vectored-short-writes",
+    "source": "sickn33/agentic-awesome-skills",
+    "summary": "Repair Rust vectored writes that silently emit only part of a frame. Advance IoSlice buffers across short writes and handle interruption and zero progress.",
+    "security": "B",
+    "signalScore": 69,
+    "installs": 0,
+    "repoStars": 51557,
+    "tags": [
+      "art",
+      "vector",
+      "product"
+    ],
+    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/rust-vectored-short-writes/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "folk-art",
+      "visual-communication",
+      "operations-design",
+      "industrial-design"
+    ],
+    "qualityScore": 92,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-12-14T17:33:13.603Z",
+    "lastSeenAt": "2026-12-15T21:45:48.443Z"
+  },
+  {
+    "id": "sickn33/agentic-awesome-skills/startup-analyst",
+    "name": "startup-analyst",
+    "source": "sickn33/agentic-awesome-skills",
+    "summary": "Expert startup business analyst specializing in market sizing, financial modeling, competitive analysis, and strategic planning for early-stage companies.",
+    "security": "A",
+    "signalScore": 69,
+    "installs": 0,
+    "repoStars": 51557,
+    "tags": [
+      "art",
+      "pattern",
+      "design",
+      "research",
+      "interaction",
+      "ui"
+    ],
+    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/startup-analyst/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "folk-art",
+      "experience-design",
+      "ui-design",
+      "environmental-design"
+    ],
+    "qualityScore": 81,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-12-14T17:33:15.831Z",
+    "lastSeenAt": "2026-12-15T21:45:49.949Z"
+  },
+  {
+    "id": "heygen-com/hyperframes/remotion-to-hyperframes",
+    "name": "remotion-to-hyperframes",
+    "source": "heygen-com/hyperframes",
+    "summary": "Bring existing video code or footage into HyperFrames and verify it frame by frame against the original - Remotion first, also Motion Canvas, Lottie, Three.js, p5.js, canvas or plain HTML/CSS animation, or renders from Manim, After Effects or Blender. Use to port, convert, migrate or reuse work made with another tool.",
+    "security": "C",
+    "signalScore": 68,
+    "installs": 0,
+    "repoStars": 106532,
+    "tags": [
+      "video",
+      "motion",
+      "audio",
+      "visual",
+      "media"
+    ],
+    "installUrl": "https://github.com/heygen-com/hyperframes",
+    "skillsUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/remotion-to-hyperframes/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "video-design",
+      "operations-design",
+      "digital-media-film",
+      "arts-crafts"
+    ],
+    "qualityScore": 92,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-12-14T17:33:01.556Z",
+    "lastSeenAt": "2026-12-15T21:45:38.273Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/blender-folk-horror-style",
@@ -1115,7 +1171,7 @@
     "security": "B",
     "signalScore": 68,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "folk",
       "art",
@@ -1134,126 +1190,7 @@
     "qualityScore": 79,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:05.141Z",
-    "lastSeenAt": "2026-12-14T17:33:05.141Z"
-  },
-  {
-    "id": "sickn33/agentic-awesome-skills/flatpak-exported-desktop-artifact-audit",
-    "name": "flatpak-exported-desktop-artifact-audit",
-    "source": "sickn33/agentic-awesome-skills",
-    "summary": "Compare staged Flatpak desktop and MetaInfo basenames with the selected application ID and export conventions.",
-    "security": "B",
-    "signalScore": 68,
-    "installs": 0,
-    "repoStars": 51496,
-    "tags": [
-      "art",
-      "pattern",
-      "ui"
-    ],
-    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/flatpak-exported-desktop-artifact-audit/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "folk-art",
-      "arts-crafts",
-      "ui-design",
-      "visual-communication"
-    ],
-    "qualityScore": 92,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:33:09.234Z",
-    "lastSeenAt": "2026-12-14T17:33:09.234Z"
-  },
-  {
-    "id": "sickn33/agentic-awesome-skills/rust-vectored-short-writes",
-    "name": "rust-vectored-short-writes",
-    "source": "sickn33/agentic-awesome-skills",
-    "summary": "Repair Rust vectored writes that silently emit only part of a frame. Advance IoSlice buffers across short writes and handle interruption and zero progress.",
-    "security": "B",
-    "signalScore": 68,
-    "installs": 0,
-    "repoStars": 51496,
-    "tags": [
-      "art",
-      "vector",
-      "product"
-    ],
-    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/rust-vectored-short-writes/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "folk-art",
-      "visual-communication",
-      "operations-design",
-      "industrial-design"
-    ],
-    "qualityScore": 92,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:33:13.603Z",
-    "lastSeenAt": "2026-12-14T17:33:13.603Z"
-  },
-  {
-    "id": "heygen-com/hyperframes/motion-doctrine",
-    "name": "motion-doctrine",
-    "source": "heygen-com/hyperframes",
-    "summary": "GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like ONE continuous camera move instead of a stack of independently-animated slides. Covers the vector law (how you exit determines how you enter, incl. the Z scale-sign rule), the fil",
-    "security": "C",
-    "signalScore": 67,
-    "installs": 0,
-    "repoStars": 103564,
-    "tags": [
-      "video",
-      "motion",
-      "film",
-      "brand",
-      "product",
-      "layout",
-      "vector"
-    ],
-    "installUrl": "https://github.com/heygen-com/hyperframes",
-    "skillsUrl": "https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/motion-doctrine/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "video-design",
-      "operations-design",
-      "visual-communication",
-      "digital-media-film"
-    ],
-    "qualityScore": 92,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:32:51.483Z",
-    "lastSeenAt": "2026-12-14T17:32:51.483Z"
-  },
-  {
-    "id": "sickn33/agentic-awesome-skills/color-motion",
-    "name": "color-motion",
-    "source": "sickn33/agentic-awesome-skills",
-    "summary": "Use for color motion requests such as “build a color palette for a motion piece”, “make a gradient background”.",
-    "security": "C",
-    "signalScore": 67,
-    "installs": 0,
-    "repoStars": 51496,
-    "tags": [
-      "art",
-      "color",
-      "visual",
-      "design",
-      "video",
-      "motion"
-    ],
-    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/color-motion/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "folk-art",
-      "operations-design",
-      "video-design",
-      "fashion-design"
-    ],
-    "qualityScore": 92,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:33:08.269Z",
-    "lastSeenAt": "2026-12-14T17:33:08.269Z"
+    "lastSeenAt": "2026-12-15T21:45:41.562Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/motion-art-direction",
@@ -1261,9 +1198,9 @@
     "source": "sickn33/agentic-awesome-skills",
     "summary": "Use for motion art direction requests such as “direct a motion graphics video”, “do creative/art direction for a video”.",
     "security": "B",
-    "signalScore": 67,
+    "signalScore": 68,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "art",
       "craft",
@@ -1284,7 +1221,7 @@
     "qualityScore": 86,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:11.948Z",
-    "lastSeenAt": "2026-12-14T17:33:11.948Z"
+    "lastSeenAt": "2026-12-15T21:45:47.390Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/rust-serde-partial-updates",
@@ -1292,9 +1229,9 @@
     "source": "sickn33/agentic-awesome-skills",
     "summary": "Preserve omitted, null, and supplied fields in Rust Serde JSON partial updates. Use when a missing property must leave state intact and an explicit null must clear it.",
     "security": "B",
-    "signalScore": 67,
+    "signalScore": 68,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "operations",
       "design",
@@ -1313,7 +1250,7 @@
     "qualityScore": 92,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:13.017Z",
-    "lastSeenAt": "2026-12-14T17:33:13.017Z"
+    "lastSeenAt": "2026-12-15T21:45:48.264Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/smart-contract-formal-verification",
@@ -1321,9 +1258,9 @@
     "source": "sickn33/agentic-awesome-skills",
     "summary": "Foundry and Soroban formal invariant verification register: state transition rules, boundary invariant properties, and symbolic execution checks.",
     "security": "A",
-    "signalScore": 67,
+    "signalScore": 68,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "architecture",
       "map",
@@ -1342,7 +1279,7 @@
     "qualityScore": 81,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:14.903Z",
-    "lastSeenAt": "2026-12-14T17:33:14.903Z"
+    "lastSeenAt": "2026-12-15T21:45:49.239Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/startup-business-analyst-financial-projections",
@@ -1350,9 +1287,9 @@
     "source": "sickn33/agentic-awesome-skills",
     "summary": "'Create detailed 3-5 year financial model with revenue, costs, cash",
     "security": "A",
-    "signalScore": 67,
+    "signalScore": 68,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "design",
       "product",
@@ -1371,7 +1308,7 @@
     "qualityScore": 81,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:16.279Z",
-    "lastSeenAt": "2026-12-14T17:33:16.279Z"
+    "lastSeenAt": "2026-12-15T21:45:50.306Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/trtc-voice-ai-starter",
@@ -1379,9 +1316,9 @@
     "source": "sickn33/agentic-awesome-skills",
     "summary": "Use when the user has a conversational AI / voice agent integration intent but has not named a specific scenario.",
     "security": "C",
-    "signalScore": 67,
+    "signalScore": 68,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "experience",
       "product",
@@ -1403,36 +1340,39 @@
     "qualityScore": 92,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:18.135Z",
-    "lastSeenAt": "2026-12-14T17:33:18.135Z"
+    "lastSeenAt": "2026-12-15T21:45:51.561Z"
   },
   {
-    "id": "heygen-com/hyperframes/media-use",
-    "name": "media-use",
+    "id": "heygen-com/hyperframes/motion-doctrine",
+    "name": "motion-doctrine",
     "source": "heygen-com/hyperframes",
-    "summary": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix placed audio. Also for footage that looks dark, flat or dull, or should be stylized or hidden.",
+    "summary": "GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like ONE continuous camera move instead of a stack of independently-animated slides. Covers the vector law (how you exit determines how you enter, incl. the Z scale-sign rule), the fil",
     "security": "C",
-    "signalScore": 66,
+    "signalScore": 67,
     "installs": 0,
-    "repoStars": 103564,
+    "repoStars": 106532,
     "tags": [
       "video",
-      "audio",
-      "operations",
-      "media"
+      "motion",
+      "film",
+      "brand",
+      "product",
+      "layout",
+      "vector"
     ],
     "installUrl": "https://github.com/heygen-com/hyperframes",
-    "skillsUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/SKILL.md",
+    "skillsUrl": "https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/motion-doctrine/SKILL.md",
     "discovery": "github-radar",
     "domains": [
       "video-design",
       "operations-design",
-      "digital-media-film",
-      "ui-design"
+      "visual-communication",
+      "digital-media-film"
     ],
-    "qualityScore": 96,
+    "qualityScore": 92,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:33:00.432Z",
-    "lastSeenAt": "2026-12-14T17:33:00.432Z"
+    "firstSeenAt": "2026-12-14T17:32:51.483Z",
+    "lastSeenAt": "2026-12-15T21:45:29.467Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/blender-cartoon-style",
@@ -1440,9 +1380,9 @@
     "source": "sickn33/agentic-awesome-skills",
     "summary": "Cartoon art direction for Blender with squash-stretch readable shapes, bold colors, and graphic silhouettes for games and animation.",
     "security": "B",
-    "signalScore": 66,
+    "signalScore": 67,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "art",
       "color",
@@ -1460,7 +1400,7 @@
     "qualityScore": 79,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:04.269Z",
-    "lastSeenAt": "2026-12-14T17:33:04.269Z"
+    "lastSeenAt": "2026-12-15T21:45:40.824Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/blender-character-artist",
@@ -1468,9 +1408,9 @@
     "source": "sickn33/agentic-awesome-skills",
     "summary": "AAA character modeling for human anatomy, stylization, facial topology, clothing, hair, and animation-ready meshes. Use for game characters, facial expressions, and production character assets in Blender via MCP.",
     "security": "B",
-    "signalScore": 66,
+    "signalScore": 67,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "art",
       "pattern",
@@ -1490,7 +1430,7 @@
     "qualityScore": 79,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:04.523Z",
-    "lastSeenAt": "2026-12-14T17:33:04.523Z"
+    "lastSeenAt": "2026-12-15T21:45:41.026Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/blender-vector-style",
@@ -1498,9 +1438,9 @@
     "source": "sickn33/agentic-awesome-skills",
     "summary": "Vector-clean art direction for Blender with flat fills, sharp silhouettes, and UI-like graphic clarity.",
     "security": "B",
-    "signalScore": 66,
+    "signalScore": 67,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "art",
       "vector",
@@ -1518,7 +1458,7 @@
     "qualityScore": 79,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:05.937Z",
-    "lastSeenAt": "2026-12-14T17:33:05.937Z"
+    "lastSeenAt": "2026-12-15T21:45:42.328Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/blender-vegetation-artist",
@@ -1526,9 +1466,9 @@
     "source": "sickn33/agentic-awesome-skills",
     "summary": "Vegetation and foliage authoring for Blender including trees, plants, grass cards, canopy LODs, and game-friendly leaf atlases via MCP.",
     "security": "B",
-    "signalScore": 66,
+    "signalScore": 67,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "art",
       "color",
@@ -1546,7 +1486,7 @@
     "qualityScore": 79,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:06.156Z",
-    "lastSeenAt": "2026-12-14T17:33:06.156Z"
+    "lastSeenAt": "2026-12-15T21:45:42.504Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/blender-vehicle-artist",
@@ -1554,9 +1494,9 @@
     "source": "sickn33/agentic-awesome-skills",
     "summary": "Dedicated vehicle modeling for cars, trucks, aircraft, ships, boats, mechs, and transit assets with proportion, panel flow, and game LOD awareness in Blender via MCP.",
     "security": "B",
-    "signalScore": 66,
+    "signalScore": 67,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "art",
       "craft",
@@ -1576,94 +1516,67 @@
     "qualityScore": 79,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:06.362Z",
-    "lastSeenAt": "2026-12-14T17:33:06.362Z"
+    "lastSeenAt": "2026-12-15T21:45:42.693Z"
   },
   {
-    "id": "heygen-com/hyperframes/frost-sequence-camera-orbit",
-    "name": "frost-sequence-camera-orbit",
-    "source": "heygen-com/hyperframes",
-    "summary": "An orbiting camera follows an ice logo as it breaks apart, reforms into two text moments, and fades. HyperFrames block, 1920×1080, 22.5s, 216 variables.",
-    "security": "B",
-    "signalScore": 65,
-    "installs": 0,
-    "repoStars": 103564,
-    "tags": [
-      "video",
-      "interior",
-      "environment"
-    ],
-    "installUrl": "https://github.com/heygen-com/hyperframes",
-    "skillsUrl": "https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/frost-sequence-camera-orbit/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "video-design",
-      "environmental-design",
-      "architecture-design",
-      "folk-art"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:32:54.875Z",
-    "lastSeenAt": "2026-12-14T17:32:54.875Z"
-  },
-  {
-    "id": "sickn33/agentic-awesome-skills/blender-creature-artist",
-    "name": "blender-creature-artist",
+    "id": "sickn33/agentic-awesome-skills/color-motion",
+    "name": "color-motion",
     "source": "sickn33/agentic-awesome-skills",
-    "summary": "AAA creature modeling for fantasy, aliens, monsters, and organic creature design with believable anatomy and movement. Use for creature blockouts, muscle flow, bone structure, and animation-ready creature assets in Blender via MCP.",
-    "security": "B",
-    "signalScore": 65,
-    "installs": 0,
-    "repoStars": 51496,
-    "tags": [
-      "operations",
-      "design",
-      "motion",
-      "art"
-    ],
-    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/blender-creature-artist/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "operations-design",
-      "folk-art",
-      "video-design",
-      "ui-design"
-    ],
-    "qualityScore": 79,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:33:04.709Z",
-    "lastSeenAt": "2026-12-14T17:33:04.709Z"
-  },
-  {
-    "id": "sickn33/agentic-awesome-skills/boring-marketing-long-form-article",
-    "name": "boring-marketing-long-form-article",
-    "source": "sickn33/agentic-awesome-skills",
-    "summary": "Research and draft a long-form guide with sourced facts and platform-specific edits.",
+    "summary": "Use for color motion requests such as “build a color palette for a motion piece”, “make a gradient background”.",
     "security": "C",
-    "signalScore": 65,
+    "signalScore": 67,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "art",
-      "pattern",
-      "product",
-      "research",
-      "brand"
+      "color",
+      "visual",
+      "design",
+      "video",
+      "motion"
     ],
     "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/boring-marketing-long-form-article/SKILL.md",
+    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/color-motion/SKILL.md",
     "discovery": "github-radar",
     "domains": [
       "folk-art",
-      "experience-design",
       "operations-design",
-      "environmental-design"
+      "video-design",
+      "fashion-design"
+    ],
+    "qualityScore": 92,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-12-14T17:33:08.269Z",
+    "lastSeenAt": "2026-12-15T21:45:44.453Z"
+  },
+  {
+    "id": "heygen-com/hyperframes/media-use",
+    "name": "media-use",
+    "source": "heygen-com/hyperframes",
+    "summary": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix placed audio. Also for footage that looks dark, flat or dull, or should be stylized or hidden.",
+    "security": "C",
+    "signalScore": 66,
+    "installs": 0,
+    "repoStars": 106532,
+    "tags": [
+      "video",
+      "audio",
+      "operations",
+      "media"
+    ],
+    "installUrl": "https://github.com/heygen-com/hyperframes",
+    "skillsUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "video-design",
+      "operations-design",
+      "digital-media-film",
+      "ui-design"
     ],
     "qualityScore": 96,
     "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:33:06.776Z",
-    "lastSeenAt": "2026-12-14T17:33:06.776Z"
+    "firstSeenAt": "2026-12-14T17:33:00.432Z",
+    "lastSeenAt": "2026-12-15T21:45:37.384Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/smartui-skill",
@@ -1671,9 +1584,9 @@
     "source": "sickn33/agentic-awesome-skills",
     "summary": "Generates SmartUI visual regression test configurations for screenshot comparison on TestMu AI cloud. Framework-agnostic — works with Playwright, Selenium, Cypress, Puppeteer. Use when user mentions \\\"SmartUI\\\", \\\"visual regression\\\", \\\"screenshot comparison\\\", \\\"visual testing\\\".",
     "security": "C",
-    "signalScore": 65,
+    "signalScore": 66,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "art",
       "pattern",
@@ -1693,7 +1606,94 @@
     "qualityScore": 85,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:15.592Z",
-    "lastSeenAt": "2026-12-14T17:33:15.592Z"
+    "lastSeenAt": "2026-12-15T21:45:49.759Z"
+  },
+  {
+    "id": "heygen-com/hyperframes/frost-sequence-camera-orbit",
+    "name": "frost-sequence-camera-orbit",
+    "source": "heygen-com/hyperframes",
+    "summary": "An orbiting camera follows an ice logo as it breaks apart, reforms into two text moments, and fades. HyperFrames block, 1920×1080, 22.5s, 216 variables.",
+    "security": "B",
+    "signalScore": 65,
+    "installs": 0,
+    "repoStars": 106532,
+    "tags": [
+      "video",
+      "interior",
+      "environment"
+    ],
+    "installUrl": "https://github.com/heygen-com/hyperframes",
+    "skillsUrl": "https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/frost-sequence-camera-orbit/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "video-design",
+      "environmental-design",
+      "architecture-design",
+      "folk-art"
+    ],
+    "qualityScore": 81,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-12-14T17:32:54.875Z",
+    "lastSeenAt": "2026-12-15T21:45:32.209Z"
+  },
+  {
+    "id": "sickn33/agentic-awesome-skills/blender-creature-artist",
+    "name": "blender-creature-artist",
+    "source": "sickn33/agentic-awesome-skills",
+    "summary": "AAA creature modeling for fantasy, aliens, monsters, and organic creature design with believable anatomy and movement. Use for creature blockouts, muscle flow, bone structure, and animation-ready creature assets in Blender via MCP.",
+    "security": "B",
+    "signalScore": 65,
+    "installs": 0,
+    "repoStars": 51557,
+    "tags": [
+      "operations",
+      "design",
+      "motion",
+      "art"
+    ],
+    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/blender-creature-artist/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "operations-design",
+      "folk-art",
+      "video-design",
+      "ui-design"
+    ],
+    "qualityScore": 79,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-12-14T17:33:04.709Z",
+    "lastSeenAt": "2026-12-15T21:45:41.203Z"
+  },
+  {
+    "id": "sickn33/agentic-awesome-skills/boring-marketing-long-form-article",
+    "name": "boring-marketing-long-form-article",
+    "source": "sickn33/agentic-awesome-skills",
+    "summary": "Research and draft a long-form guide with sourced facts and platform-specific edits.",
+    "security": "C",
+    "signalScore": 65,
+    "installs": 0,
+    "repoStars": 51557,
+    "tags": [
+      "art",
+      "pattern",
+      "product",
+      "research",
+      "brand"
+    ],
+    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/boring-marketing-long-form-article/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "folk-art",
+      "experience-design",
+      "operations-design",
+      "environmental-design"
+    ],
+    "qualityScore": 96,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-12-14T17:33:06.776Z",
+    "lastSeenAt": "2026-12-15T21:45:43.097Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/helm-chart-scaffolding",
@@ -1701,9 +1701,9 @@
     "source": "sickn33/agentic-awesome-skills",
     "summary": "Comprehensive guidance for creating, organizing, and managing Helm charts for packaging and deploying Kubernetes applications.",
     "security": "C",
-    "signalScore": 64,
+    "signalScore": 65,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "art",
       "pattern",
@@ -1722,7 +1722,7 @@
     "qualityScore": 92,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:10.114Z",
-    "lastSeenAt": "2026-12-14T17:33:10.114Z"
+    "lastSeenAt": "2026-12-15T21:45:45.950Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/ldraw-find-constructions-and-parts",
@@ -1730,9 +1730,9 @@
     "source": "sickn33/agentic-awesome-skills",
     "summary": "Research before and during planning: find construction lessons with knowledge search and knowledge show, browse reviewed real-set examples (examples --family, --details), inspect a reference's evidence and adapt its principle.",
     "security": "C",
-    "signalScore": 64,
+    "signalScore": 65,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "art",
       "craft",
@@ -1752,7 +1752,7 @@
     "qualityScore": 92,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:10.909Z",
-    "lastSeenAt": "2026-12-14T17:33:10.909Z"
+    "lastSeenAt": "2026-12-15T21:45:46.662Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/lightweight-charts-react-components",
@@ -1760,9 +1760,9 @@
     "source": "sickn33/agentic-awesome-skills",
     "summary": "Build and debug React financial charts with realtime candles, viewport-preserving history, indicator panes, markers, and chart API refs using lightweight-charts-react-components.",
     "security": "C",
-    "signalScore": 64,
+    "signalScore": 65,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "art",
       "visual",
@@ -1781,7 +1781,69 @@
     "qualityScore": 92,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:11.563Z",
-    "lastSeenAt": "2026-12-14T17:33:11.563Z"
+    "lastSeenAt": "2026-12-15T21:45:47.035Z"
+  },
+  {
+    "id": "sickn33/agentic-awesome-skills/chart-animation",
+    "name": "chart-animation",
+    "source": "sickn33/agentic-awesome-skills",
+    "summary": "Use for chart animation requests such as “make a bar chart race”, “turn a CSV into a video”.",
+    "security": "C",
+    "signalScore": 64,
+    "installs": 0,
+    "repoStars": 51557,
+    "tags": [
+      "design",
+      "brand",
+      "video",
+      "motion",
+      "art",
+      "craft",
+      "film"
+    ],
+    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/chart-animation/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "operations-design",
+      "folk-art",
+      "video-design",
+      "ui-design"
+    ],
+    "qualityScore": 86,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-12-14T17:33:07.854Z",
+    "lastSeenAt": "2026-12-15T21:45:44.027Z"
+  },
+  {
+    "id": "sickn33/agentic-awesome-skills/product-engineering-start-here",
+    "name": "product-engineering-start-here",
+    "source": "sickn33/agentic-awesome-skills",
+    "summary": "Where to start, and what comes next, along the product lifecycle: from a new idea, new evidence, an agreed change, a bug or a release to the next step and the skill that does it. Started by name only: /product:start-here in Claude Code, $product:start-here in Codex.",
+    "security": "C",
+    "signalScore": 64,
+    "installs": 0,
+    "repoStars": 51557,
+    "tags": [
+      "design",
+      "ux",
+      "product",
+      "research",
+      "art"
+    ],
+    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/product-engineering-start-here/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "experience-design",
+      "folk-art",
+      "operations-design",
+      "industrial-design"
+    ],
+    "qualityScore": 85,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-12-14T17:33:12.814Z",
+    "lastSeenAt": "2026-12-15T21:45:48.094Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/web-artifacts-builder",
@@ -1791,7 +1853,7 @@
     "security": "C",
     "signalScore": 64,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "design",
       "ui",
@@ -1814,7 +1876,7 @@
     "qualityScore": 89,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:19.414Z",
-    "lastSeenAt": "2026-12-14T17:33:19.414Z"
+    "lastSeenAt": "2026-12-15T21:45:52.690Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/artifact-yylo",
@@ -1824,7 +1886,7 @@
     "security": "C",
     "signalScore": 63,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "art",
       "pattern",
@@ -1842,39 +1904,7 @@
     "qualityScore": 85,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:03.811Z",
-    "lastSeenAt": "2026-12-14T17:33:03.811Z"
-  },
-  {
-    "id": "sickn33/agentic-awesome-skills/chart-animation",
-    "name": "chart-animation",
-    "source": "sickn33/agentic-awesome-skills",
-    "summary": "Use for chart animation requests such as “make a bar chart race”, “turn a CSV into a video”.",
-    "security": "C",
-    "signalScore": 63,
-    "installs": 0,
-    "repoStars": 51496,
-    "tags": [
-      "design",
-      "brand",
-      "video",
-      "motion",
-      "art",
-      "craft",
-      "film"
-    ],
-    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/chart-animation/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "operations-design",
-      "folk-art",
-      "video-design",
-      "ui-design"
-    ],
-    "qualityScore": 86,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:33:07.854Z",
-    "lastSeenAt": "2026-12-14T17:33:07.854Z"
+    "lastSeenAt": "2026-12-15T21:45:40.356Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/chartquery-mcp",
@@ -1884,7 +1914,7 @@
     "security": "C",
     "signalScore": 63,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "art",
       "color",
@@ -1904,7 +1934,7 @@
     "qualityScore": 85,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:08.070Z",
-    "lastSeenAt": "2026-12-14T17:33:08.070Z"
+    "lastSeenAt": "2026-12-15T21:45:44.244Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/hunt-rag-vector",
@@ -1914,7 +1944,7 @@
     "security": "C",
     "signalScore": 63,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "art",
       "vector",
@@ -1933,37 +1963,7 @@
     "qualityScore": 85,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:10.528Z",
-    "lastSeenAt": "2026-12-14T17:33:10.528Z"
-  },
-  {
-    "id": "sickn33/agentic-awesome-skills/product-engineering-start-here",
-    "name": "product-engineering-start-here",
-    "source": "sickn33/agentic-awesome-skills",
-    "summary": "Where to start, and what comes next, along the product lifecycle: from a new idea, new evidence, an agreed change, a bug or a release to the next step and the skill that does it. Started by name only: /product:start-here in Claude Code, $product:start-here in Codex.",
-    "security": "C",
-    "signalScore": 63,
-    "installs": 0,
-    "repoStars": 51496,
-    "tags": [
-      "design",
-      "ux",
-      "product",
-      "research",
-      "art"
-    ],
-    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/product-engineering-start-here/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "experience-design",
-      "folk-art",
-      "operations-design",
-      "industrial-design"
-    ],
-    "qualityScore": 85,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:33:12.814Z",
-    "lastSeenAt": "2026-12-14T17:33:12.814Z"
+    "lastSeenAt": "2026-12-15T21:45:46.317Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/smart-git-automation",
@@ -1973,7 +1973,7 @@
     "security": "C",
     "signalScore": 63,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "art",
       "pattern",
@@ -1991,7 +1991,7 @@
     "qualityScore": 85,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:15.382Z",
-    "lastSeenAt": "2026-12-14T17:33:15.383Z"
+    "lastSeenAt": "2026-12-15T21:45:49.587Z"
   },
   {
     "id": "sickn33/agentic-awesome-skills/vector-database-ops",
@@ -2001,7 +2001,7 @@
     "security": "C",
     "signalScore": 63,
     "installs": 0,
-    "repoStars": 51496,
+    "repoStars": 51557,
     "tags": [
       "art",
       "vector",
@@ -2021,36 +2021,7 @@
     "qualityScore": 85,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:33:18.521Z",
-    "lastSeenAt": "2026-12-14T17:33:18.521Z"
-  },
-  {
-    "id": "sickn33/agentic-awesome-skills/smart-contract-upgrade-governance",
-    "name": "smart-contract-upgrade-governance",
-    "source": "sickn33/agentic-awesome-skills",
-    "summary": "Soroban WASM upgrade governance register: executable bytecode hash, timelocked migration delays, and multi-sig authorization quorum.",
-    "security": "C",
-    "signalScore": 61,
-    "installs": 0,
-    "repoStars": 51496,
-    "tags": [
-      "architecture",
-      "map",
-      "environment",
-      "art"
-    ],
-    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
-    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/smart-contract-upgrade-governance/SKILL.md",
-    "discovery": "github-radar",
-    "domains": [
-      "architecture-design",
-      "folk-art",
-      "environmental-design",
-      "operations-design"
-    ],
-    "qualityScore": 81,
-    "maintenanceScore": 100,
-    "firstSeenAt": "2026-12-14T17:33:15.139Z",
-    "lastSeenAt": "2026-12-14T17:33:15.139Z"
+    "lastSeenAt": "2026-12-15T21:45:51.949Z"
   },
   {
     "id": "heygen-com/hyperframes/seam-craft",
@@ -2058,9 +2029,9 @@
     "source": "heygen-com/hyperframes",
     "summary": "Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite correctly on the master timeline. Load when assembling the master timeline / index.html, when a white flash appears at a cut or crossfade seam (especially on dark films), when reasoning ",
     "security": "C",
-    "signalScore": 60,
+    "signalScore": 61,
     "installs": 0,
-    "repoStars": 103564,
+    "repoStars": 106532,
     "tags": [
       "video",
       "film",
@@ -2079,7 +2050,36 @@
     "qualityScore": 73,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:32:51.969Z",
-    "lastSeenAt": "2026-12-14T17:32:51.969Z"
+    "lastSeenAt": "2026-12-15T21:45:29.794Z"
+  },
+  {
+    "id": "sickn33/agentic-awesome-skills/smart-contract-upgrade-governance",
+    "name": "smart-contract-upgrade-governance",
+    "source": "sickn33/agentic-awesome-skills",
+    "summary": "Soroban WASM upgrade governance register: executable bytecode hash, timelocked migration delays, and multi-sig authorization quorum.",
+    "security": "C",
+    "signalScore": 61,
+    "installs": 0,
+    "repoStars": 51557,
+    "tags": [
+      "architecture",
+      "map",
+      "environment",
+      "art"
+    ],
+    "installUrl": "https://github.com/sickn33/agentic-awesome-skills",
+    "skillsUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/smart-contract-upgrade-governance/SKILL.md",
+    "discovery": "github-radar",
+    "domains": [
+      "architecture-design",
+      "folk-art",
+      "environmental-design",
+      "operations-design"
+    ],
+    "qualityScore": 81,
+    "maintenanceScore": 100,
+    "firstSeenAt": "2026-12-14T17:33:15.139Z",
+    "lastSeenAt": "2026-12-15T21:45:49.411Z"
   },
   {
     "id": "heygen-com/hyperframes/registry-pinned-command",
@@ -2089,7 +2089,7 @@
     "security": "A",
     "signalScore": 59,
     "installs": 0,
-    "repoStars": 103564,
+    "repoStars": 106532,
     "tags": [
       "video"
     ],
@@ -2105,6 +2105,6 @@
     "qualityScore": 35,
     "maintenanceScore": 100,
     "firstSeenAt": "2026-12-14T17:32:55.687Z",
-    "lastSeenAt": "2026-12-14T17:32:55.688Z"
+    "lastSeenAt": "2026-12-15T21:45:33.321Z"
   }
 ]

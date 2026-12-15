@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-14T17:41:02.048Z",
+  "generatedAt": "2026-12-15T21:50:15.868Z",
   "evalVersion": 2,
   "specificityPolicyVersion": 5,
   "registrySnapshot": {
-    "contentHash": "868d7614db29c8d6b94f74be7e737d91012620b902ff24ab7aed95d37d4b92ca",
+    "contentHash": "d421c5652296eaab2650af0396c0b387426048d32b12eb8aefbdcb21ea428070",
     "contentHashVersion": 2,
-    "generatedAt": "2026-12-14T17:40:42.425Z",
-    "totalCount": 414,
+    "generatedAt": "2026-12-15T21:49:42.109Z",
+    "totalCount": 413,
     "mode": "local-bundled"
   },
   "production": {
     "profile": "ranking-v2.1",
     "cases": 54,
-    "passed": 49,
+    "passed": 48,
     "contractPassed": 10,
     "contractCases": 10,
-    "coveragePassed": 39,
+    "coveragePassed": 38,
     "coverageCases": 44,
     "unsafeTop3": 0,
     "lowEvidenceTop3": 0,
-    "specificityFailures": 4,
+    "specificityFailures": 5,
     "capabilityGapCases": 36,
-    "averageRecommendationCount": 1.8,
+    "averageRecommendationCount": 1.74,
     "expectedHitsTotal": 31,
-    "signalHitsTotal": 128,
-    "anchorSignalHitsTotal": 30,
-    "averageTop1Score": 73.4
+    "signalHitsTotal": 126,
+    "anchorSignalHitsTotal": 28,
+    "averageTop1Score": 72.7
   },
   "candidate": {
     "profile": "facet-heavy-rerank-v0.6-shadow",
     "cases": 54,
-    "passed": 49,
+    "passed": 48,
     "contractPassed": 10,
     "contractCases": 10,
-    "coveragePassed": 39,
+    "coveragePassed": 38,
     "coverageCases": 44,
     "unsafeTop3": 0,
     "lowEvidenceTop3": 2,
-    "specificityFailures": 4,
+    "specificityFailures": 5,
     "capabilityGapCases": 35,
-    "averageRecommendationCount": 1.85,
+    "averageRecommendationCount": 1.8,
     "expectedHitsTotal": 31,
-    "signalHitsTotal": 128,
-    "anchorSignalHitsTotal": 30,
-    "averageTop1Score": 73.4
+    "signalHitsTotal": 126,
+    "anchorSignalHitsTotal": 28,
+    "averageTop1Score": 72.7
   },
   "gates": {
     "safetyPass": true,
@@ -249,12 +249,12 @@
       "productionTop3": [
         "langgenius/dify/frontend-testing-c86f15",
         "langgenius/dify/e2e-cucumber-playwright-1de203",
-        "langgenius/dify/frontend-data-fetching-9b9cbd"
+        "ModelEngine-Group/nexent/skills-2f5105"
       ],
       "candidateTop3": [
         "langgenius/dify/frontend-testing-c86f15",
         "langgenius/dify/e2e-cucumber-playwright-1de203",
-        "langgenius/dify/frontend-data-fetching-9b9cbd"
+        "ModelEngine-Group/nexent/skills-2f5105"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -531,15 +531,13 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "supabase-postgres-best-practices",
-        "garrytan/gbrain/postgres-adopt-833102"
+        "supabase-postgres-best-practices"
       ],
       "candidateTop3": [
-        "supabase-postgres-best-practices",
-        "garrytan/gbrain/postgres-adopt-833102"
+        "supabase-postgres-best-practices"
       ],
-      "productionRecommendationCount": 2,
-      "candidateRecommendationCount": 2,
+      "productionRecommendationCount": 1,
+      "candidateRecommendationCount": 1,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -690,20 +688,18 @@
     },
     {
       "id": "docker-kubernetes",
-      "productionPass": true,
-      "candidatePass": true,
-      "productionSpecificityPass": true,
-      "candidateSpecificityPass": true,
+      "productionPass": false,
+      "candidatePass": false,
+      "productionSpecificityPass": false,
+      "candidateSpecificityPass": false,
       "productionTop3": [
-        "garrytan/gbrain/postgres-adopt-833102",
         "sickn33/agentic-awesome-skills/helm-chart-scaffolding"
       ],
       "candidateTop3": [
-        "garrytan/gbrain/postgres-adopt-833102",
         "sickn33/agentic-awesome-skills/helm-chart-scaffolding"
       ],
-      "productionRecommendationCount": 2,
-      "candidateRecommendationCount": 2,
+      "productionRecommendationCount": 1,
+      "candidateRecommendationCount": 1,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -808,14 +804,10 @@
       "candidatePass": false,
       "productionSpecificityPass": false,
       "candidateSpecificityPass": false,
-      "productionTop3": [
-        "garrytan/gbrain/mcp-access-bfadc8"
-      ],
-      "candidateTop3": [
-        "garrytan/gbrain/mcp-access-bfadc8"
-      ],
-      "productionRecommendationCount": 1,
-      "candidateRecommendationCount": 1,
+      "productionTop3": [],
+      "candidateTop3": [],
+      "productionRecommendationCount": 0,
+      "candidateRecommendationCount": 0,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
