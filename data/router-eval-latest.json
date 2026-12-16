@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T21:49:55.572Z",
+  "generatedAt": "2026-12-16T13:36:09.777Z",
   "evalVersion": 2,
   "specificityPolicyVersion": 5,
   "rankingVersion": "2.1",
@@ -20,13 +20,13 @@
   "lowEvidenceTop3": 0,
   "candidateEvidenceFailures": 0,
   "specificityFailures": 5,
-  "capabilityGapCases": 36,
-  "averageRecommendationCount": 1.74,
-  "averageRelevantTop3": 1.74,
-  "averageTop1Score": 72.7,
+  "capabilityGapCases": 37,
+  "averageRecommendationCount": 1.72,
+  "averageRelevantTop3": 1.72,
+  "averageTop1Score": 71.9,
   "expectedHitsTotal": 31,
-  "signalHitsTotal": 126,
-  "anchorSignalHitsTotal": 28,
+  "signalHitsTotal": 124,
+  "anchorSignalHitsTotal": 27,
   "byDomain": {
     "AI Agents": {
       "cases": 6,
@@ -34,9 +34,9 @@
       "lowEvidenceTop3": 0,
       "candidateEvidenceFailures": 0,
       "specificityFailures": 0,
-      "capabilityGapCases": 3,
+      "capabilityGapCases": 4,
       "passRate": 1,
-      "averageRecommendationCount": 2.17
+      "averageRecommendationCount": 2
     },
     "Frontend": {
       "cases": 8,
@@ -46,7 +46,7 @@
       "specificityFailures": 0,
       "capabilityGapCases": 7,
       "passRate": 1,
-      "averageRecommendationCount": 1.38
+      "averageRecommendationCount": 1.5
     },
     "Design & Media": {
       "cases": 5,
@@ -76,7 +76,7 @@
       "specificityFailures": 1,
       "capabilityGapCases": 5,
       "passRate": 0.8,
-      "averageRecommendationCount": 1.2
+      "averageRecommendationCount": 1
     },
     "Testing & Quality": {
       "cases": 5,
@@ -325,9 +325,10 @@
       "tier": "contract",
       "pass": true,
       "top3": [
-        "shadcn"
+        "shadcn",
+        "sickn33/agentic-awesome-skills/brand-vibes"
       ],
-      "recommendation_count": 1,
+      "recommendation_count": 2,
       "capability_gap": true,
       "top1_score": 89,
       "expected_hits": 1,
@@ -336,7 +337,7 @@
       "anchor_candidate_count": 0,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 1,
+      "relevant_top3": 2,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -356,13 +357,30 @@
             "accessible",
             "dashboard"
           ]
+        },
+        {
+          "id": "sickn33/agentic-awesome-skills/brand-vibes",
+          "score": 68,
+          "coverage": 0.57,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 0,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "shadcn",
+            "design-system"
+          ]
         }
       ],
       "signals": [
         "shadcn",
         "design-system",
         "accessible",
-        "dashboard"
+        "dashboard",
+        "sickn33-agentic-awesome-skills-brand-vibes",
+        "brand-vibes"
       ]
     },
     {
@@ -723,7 +741,7 @@
       "top3": [
         "langgenius/dify/frontend-testing-c86f15",
         "langgenius/dify/e2e-cucumber-playwright-1de203",
-        "ModelEngine-Group/nexent/skills-2f5105"
+        "langgenius/dify/frontend-data-fetching-9b9cbd"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -773,8 +791,8 @@
           ]
         },
         {
-          "id": "ModelEngine-Group/nexent/skills-2f5105",
-          "score": 62,
+          "id": "langgenius/dify/frontend-data-fetching-9b9cbd",
+          "score": 63,
           "coverage": 0.48,
           "expected": false,
           "relevant": true,
@@ -798,8 +816,8 @@
         "browser",
         "langgenius-dify-e2e-cucumber-playwright-1de203",
         "e2e-cucumber-playwright",
-        "modelengine-group-nexent-skills-2f5105",
-        "nexent-daily-test"
+        "langgenius-dify-frontend-data-fetching-9b9cbd",
+        "frontend-data-fetching"
       ]
     },
     {
@@ -889,19 +907,18 @@
       "pass": true,
       "top3": [
         "sickn33/agentic-awesome-skills/mcp-tool-developer-737631",
-        "sickn33/agentic-awesome-skills/mcp-builder-05e67f",
-        "sickn33/agentic-awesome-skills/chartquery-mcp"
+        "sickn33/agentic-awesome-skills/mcp-builder-05e67f"
       ],
-      "recommendation_count": 3,
-      "capability_gap": false,
+      "recommendation_count": 2,
+      "capability_gap": true,
       "top1_score": 58,
       "expected_hits": 0,
       "signal_hits": 3,
       "anchor_signal_hits": 1,
-      "anchor_candidate_count": 3,
+      "anchor_candidate_count": 2,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 3,
+      "relevant_top3": 2,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -936,21 +953,6 @@
             "agent",
             "tools"
           ]
-        },
-        {
-          "id": "sickn33/agentic-awesome-skills/chartquery-mcp",
-          "score": 43,
-          "coverage": 0.26,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 2,
-          "anchor_hits": 1,
-          "identity_anchor_hits": 1,
-          "signals": [
-            "mcp",
-            "agent"
-          ]
         }
       ],
       "signals": [
@@ -960,9 +962,7 @@
         "sickn33-agentic-awesome-skills-mcp-tool-developer-737631",
         "mcp-tool-developer",
         "sickn33-agentic-awesome-skills-mcp-builder-05e67f",
-        "mcp-builder",
-        "sickn33-agentic-awesome-skills-chartquery-mcp",
-        "chartquery-mcp"
+        "mcp-builder"
       ]
     },
     {
@@ -2033,44 +2033,21 @@
       "domain": "DevOps & Cloud",
       "tier": "coverage",
       "pass": false,
-      "top3": [
-        "sickn33/agentic-awesome-skills/helm-chart-scaffolding"
-      ],
-      "recommendation_count": 1,
+      "top3": [],
+      "recommendation_count": 0,
       "capability_gap": true,
-      "top1_score": 41,
+      "top1_score": 0,
       "expected_hits": 0,
-      "signal_hits": 2,
-      "anchor_signal_hits": 1,
-      "anchor_candidate_count": 1,
+      "signal_hits": 0,
+      "anchor_signal_hits": 0,
+      "anchor_candidate_count": 0,
       "candidate_evidence_failures": 0,
       "specificity_pass": false,
-      "relevant_top3": 1,
+      "relevant_top3": 0,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
-      "candidates": [
-        {
-          "id": "sickn33/agentic-awesome-skills/helm-chart-scaffolding",
-          "score": 41,
-          "coverage": 0.35,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 2,
-          "anchor_hits": 1,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "deploy",
-            "kubernetes"
-          ]
-        }
-      ],
-      "signals": [
-        "deploy",
-        "kubernetes",
-        "sickn33-agentic-awesome-skills-helm-chart-scaffolding",
-        "helm-chart-scaffolding"
-      ]
+      "candidates": [],
+      "signals": []
     },
     {
       "id": "github-ci",
@@ -3129,7 +3106,7 @@
       "top3": [
         "borghei/claude-skills/product-designer",
         "curiositech/some_claude_skills/ux-friction-analyzer",
-        "sickn33/agentic-awesome-skills/startup-financial-modeling"
+        "sickn33/agentic-awesome-skills/high-end-visual-design"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -3177,8 +3154,8 @@
           ]
         },
         {
-          "id": "sickn33/agentic-awesome-skills/startup-financial-modeling",
-          "score": 77,
+          "id": "sickn33/agentic-awesome-skills/high-end-visual-design",
+          "score": 79,
           "coverage": 0.67,
           "expected": false,
           "relevant": true,
@@ -3200,8 +3177,8 @@
         "product-designer",
         "curiositech-some-claude-skills-ux-friction-analyzer",
         "ux-friction-analyzer",
-        "sickn33-agentic-awesome-skills-startup-financial-modeling",
-        "startup-financial-modeling"
+        "sickn33-agentic-awesome-skills-high-end-visual-design",
+        "high-end-visual-design"
       ]
     },
     {
@@ -3274,7 +3251,7 @@
       "pass": true,
       "top3": [
         "remotion-dev/skills/remotion-best-practices",
-        "sickn33/agentic-awesome-skills/blender-creature-artist",
+        "heygen-com/hyperframes/motion-doctrine",
         "remotion-dev/skills/remotion-multimedia"
       ],
       "recommendation_count": 3,
@@ -3307,8 +3284,8 @@
           ]
         },
         {
-          "id": "sickn33/agentic-awesome-skills/blender-creature-artist",
-          "score": 79,
+          "id": "heygen-com/hyperframes/motion-doctrine",
+          "score": 77,
           "coverage": 0.75,
           "expected": false,
           "relevant": true,
@@ -3346,8 +3323,8 @@
         "remotion-dev-skills-remotion-best-practices",
         "remotion-best-practices",
         "animation",
-        "sickn33-agentic-awesome-skills-blender-creature-artist",
-        "blender-creature-artist",
+        "heygen-com-hyperframes-motion-doctrine",
+        "motion-doctrine",
         "remotion-dev-skills-remotion-multimedia",
         "remotion-multimedia"
       ]
@@ -3358,13 +3335,13 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "sickn33/agentic-awesome-skills/startup-financial-modeling",
+        "sickn33/agentic-awesome-skills/rust-vectored-short-writes",
         "mitsuhiko/agent-stuff/openscad",
-        "sickn33/agentic-awesome-skills/algorithmic-art"
+        "sickn33/agentic-awesome-skills/azure-communication-chat-java"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
-      "top1_score": 77,
+      "top1_score": 75,
       "expected_hits": 0,
       "signal_hits": 3,
       "anchor_signal_hits": 0,
@@ -3376,8 +3353,8 @@
       "unsafe_top3": 0,
       "candidates": [
         {
-          "id": "sickn33/agentic-awesome-skills/startup-financial-modeling",
-          "score": 77,
+          "id": "sickn33/agentic-awesome-skills/rust-vectored-short-writes",
+          "score": 75,
           "coverage": 0.67,
           "expected": false,
           "relevant": true,
@@ -3408,8 +3385,8 @@
           ]
         },
         {
-          "id": "sickn33/agentic-awesome-skills/algorithmic-art",
-          "score": 76,
+          "id": "sickn33/agentic-awesome-skills/azure-communication-chat-java",
+          "score": 72,
           "coverage": 0.67,
           "expected": false,
           "relevant": true,
@@ -3428,13 +3405,13 @@
         "industrial-design",
         "industrial",
         "product",
-        "sickn33-agentic-awesome-skills-startup-financial-modeling",
-        "startup-financial-modeling",
+        "sickn33-agentic-awesome-skills-rust-vectored-short-writes",
+        "rust-vectored-short-writes",
         "cad",
         "mitsuhiko-agent-stuff-openscad",
         "openscad",
-        "sickn33-agentic-awesome-skills-algorithmic-art",
-        "algorithmic-art"
+        "sickn33-agentic-awesome-skills-azure-communication-chat-java",
+        "azure-communication-chat-java"
       ]
     }
   ]
