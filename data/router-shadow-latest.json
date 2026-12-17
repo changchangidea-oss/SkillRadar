@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T13:36:24.040Z",
+  "generatedAt": "2026-12-17T08:36:06.646Z",
   "evalVersion": 2,
   "specificityPolicyVersion": 5,
   "registrySnapshot": {
-    "contentHash": "1e1ece64bf1446df467d4f6c736c23c1e034502d9a4f665bbd74882319ce0c1d",
+    "contentHash": "71e61248a40df3573ec323fcc5ec98234661244bfcfa01c8c1c41ec8eb4afa62",
     "contentHashVersion": 2,
-    "generatedAt": "2026-12-16T13:36:00.354Z",
-    "totalCount": 415,
+    "generatedAt": "2026-12-17T08:35:39.122Z",
+    "totalCount": 410,
     "mode": "local-bundled"
   },
   "production": {
@@ -21,7 +21,7 @@
     "lowEvidenceTop3": 0,
     "specificityFailures": 5,
     "capabilityGapCases": 37,
-    "averageRecommendationCount": 1.72,
+    "averageRecommendationCount": 1.7,
     "expectedHitsTotal": 31,
     "signalHitsTotal": 124,
     "anchorSignalHitsTotal": 27,
@@ -39,7 +39,7 @@
     "lowEvidenceTop3": 1,
     "specificityFailures": 5,
     "capabilityGapCases": 35,
-    "averageRecommendationCount": 1.76,
+    "averageRecommendationCount": 1.74,
     "expectedHitsTotal": 31,
     "signalHitsTotal": 124,
     "anchorSignalHitsTotal": 27,
@@ -295,15 +295,13 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631",
-        "sickn33/agentic-awesome-skills/mcp-builder-05e67f"
+        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631"
       ],
       "candidateTop3": [
-        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631",
-        "sickn33/agentic-awesome-skills/mcp-builder-05e67f"
+        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631"
       ],
-      "productionRecommendationCount": 2,
-      "candidateRecommendationCount": 2,
+      "productionRecommendationCount": 1,
+      "candidateRecommendationCount": 1,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -1112,12 +1110,12 @@
       "candidateSpecificityPass": true,
       "productionTop3": [
         "remotion-dev/skills/remotion-best-practices",
-        "heygen-com/hyperframes/motion-doctrine",
+        "heygen-com/hyperframes/remotion-to-hyperframes-2b3c61",
         "remotion-dev/skills/remotion-multimedia"
       ],
       "candidateTop3": [
         "remotion-dev/skills/remotion-best-practices",
-        "heygen-com/hyperframes/motion-doctrine",
+        "heygen-com/hyperframes/remotion-to-hyperframes-2b3c61",
         "remotion-dev/skills/remotion-multimedia"
       ],
       "productionRecommendationCount": 3,

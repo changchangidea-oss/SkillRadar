@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:36:09.777Z",
+  "generatedAt": "2026-12-17T08:35:49.918Z",
   "evalVersion": 2,
   "specificityPolicyVersion": 5,
   "rankingVersion": "2.1",
@@ -21,8 +21,8 @@
   "candidateEvidenceFailures": 0,
   "specificityFailures": 5,
   "capabilityGapCases": 37,
-  "averageRecommendationCount": 1.72,
-  "averageRelevantTop3": 1.72,
+  "averageRecommendationCount": 1.7,
+  "averageRelevantTop3": 1.7,
   "averageTop1Score": 71.9,
   "expectedHitsTotal": 31,
   "signalHitsTotal": 124,
@@ -36,7 +36,7 @@
       "specificityFailures": 0,
       "capabilityGapCases": 4,
       "passRate": 1,
-      "averageRecommendationCount": 2
+      "averageRecommendationCount": 1.83
     },
     "Frontend": {
       "cases": 8,
@@ -906,41 +906,24 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631",
-        "sickn33/agentic-awesome-skills/mcp-builder-05e67f"
+        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631"
       ],
-      "recommendation_count": 2,
+      "recommendation_count": 1,
       "capability_gap": true,
       "top1_score": 58,
       "expected_hits": 0,
       "signal_hits": 3,
       "anchor_signal_hits": 1,
-      "anchor_candidate_count": 2,
+      "anchor_candidate_count": 1,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 2,
+      "relevant_top3": 1,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
         {
           "id": "sickn33/agentic-awesome-skills/mcp-tool-developer-737631",
           "score": 58,
-          "coverage": 0.39,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 3,
-          "anchor_hits": 1,
-          "identity_anchor_hits": 1,
-          "signals": [
-            "mcp",
-            "agent",
-            "tools"
-          ]
-        },
-        {
-          "id": "sickn33/agentic-awesome-skills/mcp-builder-05e67f",
-          "score": 57,
           "coverage": 0.39,
           "expected": false,
           "relevant": true,
@@ -960,9 +943,7 @@
         "agent",
         "tools",
         "sickn33-agentic-awesome-skills-mcp-tool-developer-737631",
-        "mcp-tool-developer",
-        "sickn33-agentic-awesome-skills-mcp-builder-05e67f",
-        "mcp-builder"
+        "mcp-tool-developer"
       ]
     },
     {
@@ -2090,7 +2071,7 @@
         },
         {
           "id": "callstackincubator/agent-skills/github-actions-53c661",
-          "score": 58,
+          "score": 59,
           "coverage": 0.46,
           "expected": false,
           "relevant": true,
@@ -3251,7 +3232,7 @@
       "pass": true,
       "top3": [
         "remotion-dev/skills/remotion-best-practices",
-        "heygen-com/hyperframes/motion-doctrine",
+        "heygen-com/hyperframes/remotion-to-hyperframes-2b3c61",
         "remotion-dev/skills/remotion-multimedia"
       ],
       "recommendation_count": 3,
@@ -3284,8 +3265,8 @@
           ]
         },
         {
-          "id": "heygen-com/hyperframes/motion-doctrine",
-          "score": 77,
+          "id": "heygen-com/hyperframes/remotion-to-hyperframes-2b3c61",
+          "score": 79,
           "coverage": 0.75,
           "expected": false,
           "relevant": true,
@@ -3323,8 +3304,8 @@
         "remotion-dev-skills-remotion-best-practices",
         "remotion-best-practices",
         "animation",
-        "heygen-com-hyperframes-motion-doctrine",
-        "motion-doctrine",
+        "heygen-com-hyperframes-remotion-to-hyperframes-2b3c61",
+        "remotion-to-hyperframes",
         "remotion-dev-skills-remotion-multimedia",
         "remotion-multimedia"
       ]
