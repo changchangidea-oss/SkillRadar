@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:35:49.918Z",
+  "generatedAt": "2026-12-18T08:27:07.307Z",
   "evalVersion": 2,
   "specificityPolicyVersion": 5,
   "rankingVersion": "2.1",
@@ -20,10 +20,10 @@
   "lowEvidenceTop3": 0,
   "candidateEvidenceFailures": 0,
   "specificityFailures": 5,
-  "capabilityGapCases": 37,
-  "averageRecommendationCount": 1.7,
-  "averageRelevantTop3": 1.7,
-  "averageTop1Score": 71.9,
+  "capabilityGapCases": 36,
+  "averageRecommendationCount": 1.67,
+  "averageRelevantTop3": 1.67,
+  "averageTop1Score": 71.8,
   "expectedHitsTotal": 31,
   "signalHitsTotal": 124,
   "anchorSignalHitsTotal": 27,
@@ -36,7 +36,7 @@
       "specificityFailures": 0,
       "capabilityGapCases": 4,
       "passRate": 1,
-      "averageRecommendationCount": 1.83
+      "averageRecommendationCount": 1.67
     },
     "Frontend": {
       "cases": 8,
@@ -46,7 +46,7 @@
       "specificityFailures": 0,
       "capabilityGapCases": 7,
       "passRate": 1,
-      "averageRecommendationCount": 1.5
+      "averageRecommendationCount": 1.38
     },
     "Design & Media": {
       "cases": 5,
@@ -56,7 +56,7 @@
       "specificityFailures": 0,
       "capabilityGapCases": 1,
       "passRate": 1,
-      "averageRecommendationCount": 2.8
+      "averageRecommendationCount": 2.6
     },
     "Data & Database": {
       "cases": 5,
@@ -124,9 +124,9 @@
       "lowEvidenceTop3": 0,
       "candidateEvidenceFailures": 0,
       "specificityFailures": 0,
-      "capabilityGapCases": 3,
+      "capabilityGapCases": 2,
       "passRate": 1,
-      "averageRecommendationCount": 2
+      "averageRecommendationCount": 2.25
     },
     "Docs & Research": {
       "cases": 4,
@@ -325,10 +325,9 @@
       "tier": "contract",
       "pass": true,
       "top3": [
-        "shadcn",
-        "sickn33/agentic-awesome-skills/brand-vibes"
+        "shadcn"
       ],
-      "recommendation_count": 2,
+      "recommendation_count": 1,
       "capability_gap": true,
       "top1_score": 89,
       "expected_hits": 1,
@@ -337,7 +336,7 @@
       "anchor_candidate_count": 0,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 2,
+      "relevant_top3": 1,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -357,30 +356,13 @@
             "accessible",
             "dashboard"
           ]
-        },
-        {
-          "id": "sickn33/agentic-awesome-skills/brand-vibes",
-          "score": 68,
-          "coverage": 0.57,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 2,
-          "anchor_hits": 0,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "shadcn",
-            "design-system"
-          ]
         }
       ],
       "signals": [
         "shadcn",
         "design-system",
         "accessible",
-        "dashboard",
-        "sickn33-agentic-awesome-skills-brand-vibes",
-        "brand-vibes"
+        "dashboard"
       ]
     },
     {
@@ -741,7 +723,7 @@
       "top3": [
         "langgenius/dify/frontend-testing-c86f15",
         "langgenius/dify/e2e-cucumber-playwright-1de203",
-        "langgenius/dify/frontend-data-fetching-9b9cbd"
+        "affaan-m/ECC/e2e-testing-2b8834"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -791,9 +773,9 @@
           ]
         },
         {
-          "id": "langgenius/dify/frontend-data-fetching-9b9cbd",
-          "score": 63,
-          "coverage": 0.48,
+          "id": "affaan-m/ECC/e2e-testing-2b8834",
+          "score": 69,
+          "coverage": 0.6,
           "expected": false,
           "relevant": true,
           "candidate_evidence_pass": true,
@@ -802,7 +784,8 @@
           "identity_anchor_hits": 0,
           "signals": [
             "end-to-end",
-            "playwright"
+            "playwright",
+            "tests"
           ]
         }
       ],
@@ -816,8 +799,8 @@
         "browser",
         "langgenius-dify-e2e-cucumber-playwright-1de203",
         "e2e-cucumber-playwright",
-        "langgenius-dify-frontend-data-fetching-9b9cbd",
-        "frontend-data-fetching"
+        "affaan-m-ecc-e2e-testing-2b8834",
+        "e2e-testing"
       ]
     },
     {
@@ -952,10 +935,9 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "ai-sdk",
-        "nexu-io/open-design/clinical-case-report-638ff1"
+        "ai-sdk"
       ],
-      "recommendation_count": 2,
+      "recommendation_count": 1,
       "capability_gap": true,
       "top1_score": 74,
       "expected_hits": 1,
@@ -964,7 +946,7 @@
       "anchor_candidate_count": 0,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 2,
+      "relevant_top3": 1,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -984,21 +966,6 @@
             "outputs",
             "streaming"
           ]
-        },
-        {
-          "id": "nexu-io/open-design/clinical-case-report-638ff1",
-          "score": 47,
-          "coverage": 0.32,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 1,
-          "anchor_hits": 0,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "generate",
-            "structured"
-          ]
         }
       ],
       "signals": [
@@ -1006,10 +973,7 @@
         "ai",
         "outputs",
         "streaming",
-        "ai-sdk",
-        "generate",
-        "nexu-io-open-design-clinical-case-report-638ff1",
-        "clinical-case-report"
+        "ai-sdk"
       ]
     },
     {
@@ -1269,8 +1233,8 @@
       "pass": true,
       "top3": [
         "ModelEngine-Group/nexent/nexent-backend-936800",
-        "fastapi/fastapi/fastapi-5a4493",
-        "hookdeck/webhook-skills/webhook-handler-patterns-60609e"
+        "hookdeck/webhook-skills/webhook-handler-patterns-60609e",
+        "fastapi/fastapi/fastapi-5a4493"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -1302,8 +1266,8 @@
           ]
         },
         {
-          "id": "fastapi/fastapi/fastapi-5a4493",
-          "score": 67,
+          "id": "hookdeck/webhook-skills/webhook-handler-patterns-60609e",
+          "score": 65,
           "coverage": 0.6,
           "expected": false,
           "relevant": true,
@@ -1318,8 +1282,8 @@
           ]
         },
         {
-          "id": "hookdeck/webhook-skills/webhook-handler-patterns-60609e",
-          "score": 65,
+          "id": "fastapi/fastapi/fastapi-5a4493",
+          "score": 64,
           "coverage": 0.6,
           "expected": false,
           "relevant": true,
@@ -1340,9 +1304,9 @@
         "api",
         "modelengine-group-nexent-nexent-backend-936800",
         "nexent-backend",
-        "fastapi-fastapi-fastapi-5a4493",
         "hookdeck-webhook-skills-webhook-handler-patterns-60609e",
-        "webhook-handler-patterns"
+        "webhook-handler-patterns",
+        "fastapi-fastapi-fastapi-5a4493"
       ]
     },
     {
@@ -2291,8 +2255,8 @@
       "pass": true,
       "top3": [
         "callstackincubator/agent-skills/react-native-brownfield-migration-d1e8d7",
-        "callstackincubator/agent-skills/react-native-tv-best-practices-a5fe43",
-        "callstackincubator/agent-skills/upgrading-react-native-5bab40"
+        "ceorkm/mobile-app-ui-design/mobile-app-ui-design-0e95f5",
+        "callstackincubator/agent-skills/react-native-testing-6ef74d"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -2324,34 +2288,32 @@
           ]
         },
         {
-          "id": "callstackincubator/agent-skills/react-native-tv-best-practices-a5fe43",
-          "score": 89,
-          "coverage": 1,
+          "id": "ceorkm/mobile-app-ui-design/mobile-app-ui-design-0e95f5",
+          "score": 83,
+          "coverage": 0.78,
           "expected": false,
           "relevant": true,
           "candidate_evidence_pass": true,
-          "required_hits": 3,
-          "anchor_hits": 2,
+          "required_hits": 2,
+          "anchor_hits": 1,
           "identity_anchor_hits": 0,
           "signals": [
             "react-native",
-            "expo",
             "mobile"
           ]
         },
         {
-          "id": "callstackincubator/agent-skills/upgrading-react-native-5bab40",
-          "score": 89,
-          "coverage": 1,
+          "id": "callstackincubator/agent-skills/react-native-testing-6ef74d",
+          "score": 81,
+          "coverage": 0.78,
           "expected": false,
           "relevant": true,
           "candidate_evidence_pass": true,
-          "required_hits": 3,
-          "anchor_hits": 2,
+          "required_hits": 2,
+          "anchor_hits": 1,
           "identity_anchor_hits": 0,
           "signals": [
             "react-native",
-            "expo",
             "mobile"
           ]
         }
@@ -2362,10 +2324,10 @@
         "mobile",
         "callstackincubator-agent-skills-react-native-brownfield-migration-d1e8d7",
         "react-native-brownfield-migration",
-        "callstackincubator-agent-skills-react-native-tv-best-practices-a5fe43",
-        "react-native-tv-best-practices",
-        "callstackincubator-agent-skills-upgrading-react-native-5bab40",
-        "upgrading-react-native"
+        "ceorkm-mobile-app-ui-design-mobile-app-ui-design-0e95f5",
+        "mobile-app-ui-design",
+        "callstackincubator-agent-skills-react-native-testing-6ef74d",
+        "react-native-testing"
       ]
     },
     {
@@ -2422,7 +2384,7 @@
       "top3": [
         "gmh5225/awesome-game-security/mobile-security-9abeca",
         "callstackincubator/agent-skills/agent-device-f62531",
-        "callstackincubator/agent-skills/react-native-brownfield-migration-d1e8d7"
+        "nexu-io/open-design/mobile-app"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -2468,8 +2430,8 @@
           ]
         },
         {
-          "id": "callstackincubator/agent-skills/react-native-brownfield-migration-d1e8d7",
-          "score": 39,
+          "id": "nexu-io/open-design/mobile-app",
+          "score": 38,
           "coverage": 0.23,
           "expected": false,
           "relevant": true,
@@ -2490,8 +2452,8 @@
         "mobile-security",
         "callstackincubator-agent-skills-agent-device-f62531",
         "agent-device",
-        "callstackincubator-agent-skills-react-native-brownfield-migration-d1e8d7",
-        "react-native-brownfield-migration"
+        "nexu-io-open-design-mobile-app",
+        "mobile-app"
       ]
     },
     {
@@ -2581,18 +2543,19 @@
       "pass": true,
       "top3": [
         "github",
-        "nexu-io/open-design/github-dashboard-a45aef"
+        "nexu-io/open-design/orbit-github",
+        "nexu-io/open-design/github-dashboard"
       ],
-      "recommendation_count": 2,
-      "capability_gap": true,
+      "recommendation_count": 3,
+      "capability_gap": false,
       "top1_score": 88,
       "expected_hits": 1,
       "signal_hits": 3,
       "anchor_signal_hits": 1,
-      "anchor_candidate_count": 2,
+      "anchor_candidate_count": 3,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 2,
+      "relevant_top3": 3,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -2616,9 +2579,26 @@
           ]
         },
         {
-          "id": "nexu-io/open-design/github-dashboard-a45aef",
-          "score": 78,
-          "coverage": 0.74,
+          "id": "nexu-io/open-design/orbit-github",
+          "score": 65,
+          "coverage": 0.57,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 3,
+          "anchor_hits": 1,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "github",
+            "requests",
+            "issues",
+            "ci"
+          ]
+        },
+        {
+          "id": "nexu-io/open-design/github-dashboard",
+          "score": 65,
+          "coverage": 0.57,
           "expected": false,
           "relevant": true,
           "candidate_evidence_pass": true,
@@ -2629,8 +2609,7 @@
             "github",
             "pull",
             "requests",
-            "issues",
-            "automation"
+            "issues"
           ]
         }
       ],
@@ -2642,7 +2621,9 @@
         "ci",
         "automation",
         "requests",
-        "nexu-io-open-design-github-dashboard-a45aef",
+        "nexu-io-open-design-orbit-github",
+        "orbit-github",
+        "nexu-io-open-design-github-dashboard",
         "github-dashboard"
       ]
     },
@@ -3001,7 +2982,7 @@
       "top3": [
         "figma",
         "figma/mcp-server-guide/figma-design-to-code",
-        "figma/mcp-server-guide/figma-generate-design"
+        "nexu-io/open-design/token-map"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -3051,8 +3032,8 @@
           ]
         },
         {
-          "id": "figma/mcp-server-guide/figma-generate-design",
-          "score": 64,
+          "id": "nexu-io/open-design/token-map",
+          "score": 62,
           "coverage": 0.46,
           "expected": false,
           "relevant": true,
@@ -3075,8 +3056,8 @@
         "it",
         "figma-mcp-server-guide-figma-design-to-code",
         "figma-design-to-code",
-        "figma-mcp-server-guide-figma-generate-design",
-        "figma-generate-design"
+        "nexu-io-open-design-token-map",
+        "token-map"
       ]
     },
     {
@@ -3087,7 +3068,7 @@
       "top3": [
         "borghei/claude-skills/product-designer",
         "curiositech/some_claude_skills/ux-friction-analyzer",
-        "sickn33/agentic-awesome-skills/high-end-visual-design"
+        "nexu-io/open-design/html-ppt-zhangzara-pink-script"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -3135,8 +3116,8 @@
           ]
         },
         {
-          "id": "sickn33/agentic-awesome-skills/high-end-visual-design",
-          "score": 79,
+          "id": "nexu-io/open-design/html-ppt-zhangzara-pink-script",
+          "score": 77,
           "coverage": 0.67,
           "expected": false,
           "relevant": true,
@@ -3158,8 +3139,8 @@
         "product-designer",
         "curiositech-some-claude-skills-ux-friction-analyzer",
         "ux-friction-analyzer",
-        "sickn33-agentic-awesome-skills-high-end-visual-design",
-        "high-end-visual-design"
+        "nexu-io-open-design-html-ppt-zhangzara-pink-script",
+        "html-ppt-zhangzara-pink-script"
       ]
     },
     {
@@ -3168,37 +3149,21 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "nexu-io/open-design/magazine-poster-f52efe",
         "vanducng/skills/marketing-design-678c70"
       ],
-      "recommendation_count": 2,
+      "recommendation_count": 1,
       "capability_gap": true,
-      "top1_score": 53,
+      "top1_score": 52,
       "expected_hits": 0,
       "signal_hits": 2,
       "anchor_signal_hits": 1,
-      "anchor_candidate_count": 2,
+      "anchor_candidate_count": 1,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 2,
+      "relevant_top3": 1,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
-        {
-          "id": "nexu-io/open-design/magazine-poster-f52efe",
-          "score": 53,
-          "coverage": 0.29,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 1,
-          "anchor_hits": 1,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "poster",
-            "layout"
-          ]
-        },
         {
           "id": "vanducng/skills/marketing-design-678c70",
           "score": 52,
@@ -3217,9 +3182,6 @@
       ],
       "signals": [
         "poster",
-        "layout",
-        "nexu-io-open-design-magazine-poster-f52efe",
-        "magazine-poster",
         "brand",
         "vanducng-skills-marketing-design-678c70",
         "marketing-design"
@@ -3316,13 +3278,13 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "sickn33/agentic-awesome-skills/rust-vectored-short-writes",
         "mitsuhiko/agent-stuff/openscad",
-        "sickn33/agentic-awesome-skills/azure-communication-chat-java"
+        "calesthio/generative-media-skills/ecommerce-product-imagery",
+        "calesthio/generative-media-skills/meshy-3d"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
-      "top1_score": 75,
+      "top1_score": 68,
       "expected_hits": 0,
       "signal_hits": 3,
       "anchor_signal_hits": 0,
@@ -3333,22 +3295,6 @@
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
-        {
-          "id": "sickn33/agentic-awesome-skills/rust-vectored-short-writes",
-          "score": 75,
-          "coverage": 0.67,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 2,
-          "anchor_hits": 0,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "industrial-design",
-            "industrial",
-            "product"
-          ]
-        },
         {
           "id": "mitsuhiko/agent-stuff/openscad",
           "score": 68,
@@ -3366,9 +3312,9 @@
           ]
         },
         {
-          "id": "sickn33/agentic-awesome-skills/azure-communication-chat-java",
-          "score": 72,
-          "coverage": 0.67,
+          "id": "calesthio/generative-media-skills/ecommerce-product-imagery",
+          "score": 60,
+          "coverage": 0.44,
           "expected": false,
           "relevant": true,
           "candidate_evidence_pass": true,
@@ -3376,23 +3322,36 @@
           "anchor_hits": 0,
           "identity_anchor_hits": 0,
           "signals": [
-            "industrial-design",
+            "industrial",
+            "product"
+          ]
+        },
+        {
+          "id": "calesthio/generative-media-skills/meshy-3d",
+          "score": 60,
+          "coverage": 0.44,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 0,
+          "identity_anchor_hits": 0,
+          "signals": [
             "industrial",
             "product"
           ]
         }
       ],
       "signals": [
-        "industrial-design",
-        "industrial",
-        "product",
-        "sickn33-agentic-awesome-skills-rust-vectored-short-writes",
-        "rust-vectored-short-writes",
         "cad",
+        "industrial",
         "mitsuhiko-agent-stuff-openscad",
         "openscad",
-        "sickn33-agentic-awesome-skills-azure-communication-chat-java",
-        "azure-communication-chat-java"
+        "product",
+        "calesthio-generative-media-skills-ecommerce-product-imagery",
+        "e-commerce-product-imagery",
+        "calesthio-generative-media-skills-meshy-3d",
+        "meshy-3d"
       ]
     }
   ]
