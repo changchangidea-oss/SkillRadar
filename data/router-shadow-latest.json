@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T09:10:51.909Z",
+  "generatedAt": "2026-12-26T08:49:40.476Z",
   "evalVersion": 2,
   "specificityPolicyVersion": 5,
   "registrySnapshot": {
-    "contentHash": "e4b65ab22c01560517fbf0f1aba85f54c77eaeaa4c8377b1b003b21252c70556",
+    "contentHash": "a99846a3f390b657d8d891e758f9ba4ac6429545733ece3f247f0408e39df47d",
     "contentHashVersion": 2,
-    "generatedAt": "2026-12-25T09:10:26.024Z",
-    "totalCount": 409,
+    "generatedAt": "2026-12-26T08:49:03.522Z",
+    "totalCount": 476,
     "mode": "local-bundled"
   },
   "production": {
@@ -20,12 +20,12 @@
     "unsafeTop3": 0,
     "lowEvidenceTop3": 0,
     "specificityFailures": 5,
-    "capabilityGapCases": 35,
-    "averageRecommendationCount": 1.8,
+    "capabilityGapCases": 36,
+    "averageRecommendationCount": 1.76,
     "expectedHitsTotal": 31,
-    "signalHitsTotal": 127,
-    "anchorSignalHitsTotal": 29,
-    "averageTop1Score": 73.7
+    "signalHitsTotal": 125,
+    "anchorSignalHitsTotal": 28,
+    "averageTop1Score": 72.9
   },
   "candidate": {
     "profile": "facet-heavy-rerank-v0.6-shadow",
@@ -38,12 +38,12 @@
     "unsafeTop3": 0,
     "lowEvidenceTop3": 1,
     "specificityFailures": 5,
-    "capabilityGapCases": 35,
-    "averageRecommendationCount": 1.81,
+    "capabilityGapCases": 36,
+    "averageRecommendationCount": 1.78,
     "expectedHitsTotal": 31,
-    "signalHitsTotal": 127,
-    "anchorSignalHitsTotal": 29,
-    "averageTop1Score": 73.7
+    "signalHitsTotal": 125,
+    "anchorSignalHitsTotal": 28,
+    "averageTop1Score": 72.9
   },
   "gates": {
     "safetyPass": true,
@@ -188,12 +188,12 @@
       "productionTop3": [
         "curiositech/some_claude_skills/interior-design-expert",
         "roble3/cc-blender-skill/blender-rendering",
-        "calesthio/generative-media-skills/neural-reality-capture"
+        "johnymontana/spatially-relate/spatially-relate"
       ],
       "candidateTop3": [
         "curiositech/some_claude_skills/interior-design-expert",
         "roble3/cc-blender-skill/blender-rendering",
-        "calesthio/generative-media-skills/neural-reality-capture"
+        "johnymontana/spatially-relate/spatially-relate"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -294,16 +294,14 @@
       "candidateSpecificityPass": true,
       "productionTop3": [
         "sickn33/agentic-awesome-skills/mcp-builder-05e67f",
-        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631",
-        "sickn33/agentic-awesome-skills/chartquery-mcp"
+        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631"
       ],
       "candidateTop3": [
         "sickn33/agentic-awesome-skills/mcp-builder-05e67f",
-        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631",
-        "sickn33/agentic-awesome-skills/chartquery-mcp"
+        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631"
       ],
-      "productionRecommendationCount": 3,
-      "candidateRecommendationCount": 3,
+      "productionRecommendationCount": 2,
+      "candidateRecommendationCount": 2,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -617,12 +615,12 @@
       "productionTop3": [
         "react-best-practices",
         "flutter/agent-plugins/code-review-e26d76",
-        "langgenius/dify/frontend-testing-c86f15"
+        "kouko/loom-plugins/engineering-quality"
       ],
       "candidateTop3": [
         "react-best-practices",
         "flutter/agent-plugins/code-review-e26d76",
-        "langgenius/dify/frontend-testing-c86f15"
+        "kouko/loom-plugins/engineering-quality"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -694,14 +692,10 @@
       "candidatePass": false,
       "productionSpecificityPass": false,
       "candidateSpecificityPass": false,
-      "productionTop3": [
-        "sickn33/agentic-awesome-skills/helm-chart-scaffolding"
-      ],
-      "candidateTop3": [
-        "sickn33/agentic-awesome-skills/helm-chart-scaffolding"
-      ],
-      "productionRecommendationCount": 1,
-      "candidateRecommendationCount": 1,
+      "productionTop3": [],
+      "candidateTop3": [],
+      "productionRecommendationCount": 0,
+      "candidateRecommendationCount": 0,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -1080,12 +1074,12 @@
       "productionTop3": [
         "borghei/claude-skills/product-designer",
         "curiositech/some_claude_skills/ux-friction-analyzer",
-        "sickn33/agentic-awesome-skills/startup-financial-modeling"
+        "kouko/loom-plugins/design-research"
       ],
       "candidateTop3": [
         "borghei/claude-skills/product-designer",
         "curiositech/some_claude_skills/ux-friction-analyzer",
-        "sickn33/agentic-awesome-skills/startup-financial-modeling"
+        "kouko/loom-plugins/design-research"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -1128,7 +1122,7 @@
       ],
       "candidateTop3": [
         "remotion-dev/skills/remotion-best-practices",
-        "sickn33/agentic-awesome-skills/blender-creature-artist",
+        "heygen-com/hyperframes/remotion-to-hyperframes-2b3c61",
         "remotion-dev/skills/remotion-multimedia"
       ],
       "productionRecommendationCount": 3,
@@ -1145,14 +1139,14 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "sickn33/agentic-awesome-skills/partspec",
-        "sickn33/agentic-awesome-skills/algorithmic-art",
-        "sickn33/agentic-awesome-skills/startup-financial-modeling"
+        "kouko/loom-plugins/write-plan",
+        "mitsuhiko/agent-stuff/openscad",
+        "cinatra-ai/cinatra/fixtures"
       ],
       "candidateTop3": [
-        "sickn33/agentic-awesome-skills/partspec",
-        "sickn33/agentic-awesome-skills/algorithmic-art",
-        "sickn33/agentic-awesome-skills/startup-financial-modeling"
+        "kouko/loom-plugins/write-plan",
+        "mitsuhiko/agent-stuff/openscad",
+        "cinatra-ai/cinatra/fixtures"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,

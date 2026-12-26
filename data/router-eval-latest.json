@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T09:10:36.397Z",
+  "generatedAt": "2026-12-26T08:49:18.194Z",
   "evalVersion": 2,
   "specificityPolicyVersion": 5,
   "rankingVersion": "2.1",
@@ -20,13 +20,13 @@
   "lowEvidenceTop3": 0,
   "candidateEvidenceFailures": 0,
   "specificityFailures": 5,
-  "capabilityGapCases": 35,
-  "averageRecommendationCount": 1.8,
-  "averageRelevantTop3": 1.8,
-  "averageTop1Score": 73.7,
+  "capabilityGapCases": 36,
+  "averageRecommendationCount": 1.76,
+  "averageRelevantTop3": 1.76,
+  "averageTop1Score": 72.9,
   "expectedHitsTotal": 31,
-  "signalHitsTotal": 127,
-  "anchorSignalHitsTotal": 29,
+  "signalHitsTotal": 125,
+  "anchorSignalHitsTotal": 28,
   "byDomain": {
     "AI Agents": {
       "cases": 6,
@@ -34,9 +34,9 @@
       "lowEvidenceTop3": 0,
       "candidateEvidenceFailures": 0,
       "specificityFailures": 0,
-      "capabilityGapCases": 2,
+      "capabilityGapCases": 3,
       "passRate": 1,
-      "averageRecommendationCount": 2.33
+      "averageRecommendationCount": 2.17
     },
     "Frontend": {
       "cases": 8,
@@ -76,7 +76,7 @@
       "specificityFailures": 1,
       "capabilityGapCases": 5,
       "passRate": 0.8,
-      "averageRecommendationCount": 1.2
+      "averageRecommendationCount": 1
     },
     "Testing & Quality": {
       "cases": 5,
@@ -536,7 +536,7 @@
       "top3": [
         "curiositech/some_claude_skills/interior-design-expert",
         "roble3/cc-blender-skill/blender-rendering",
-        "calesthio/generative-media-skills/neural-reality-capture"
+        "johnymontana/spatially-relate/spatially-relate"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -584,8 +584,8 @@
           ]
         },
         {
-          "id": "calesthio/generative-media-skills/neural-reality-capture",
-          "score": 77,
+          "id": "johnymontana/spatially-relate/spatially-relate",
+          "score": 79,
           "coverage": 0.75,
           "expected": false,
           "relevant": true,
@@ -609,8 +609,8 @@
         "rendering",
         "roble3-cc-blender-skill-blender-rendering",
         "blender-rendering",
-        "calesthio-generative-media-skills-neural-reality-capture",
-        "neural-reality-capture"
+        "johnymontana-spatially-relate-spatially-relate",
+        "spatially-relate"
       ]
     },
     {
@@ -890,19 +890,18 @@
       "pass": true,
       "top3": [
         "sickn33/agentic-awesome-skills/mcp-builder-05e67f",
-        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631",
-        "sickn33/agentic-awesome-skills/chartquery-mcp"
+        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631"
       ],
-      "recommendation_count": 3,
-      "capability_gap": false,
+      "recommendation_count": 2,
+      "capability_gap": true,
       "top1_score": 58,
       "expected_hits": 0,
       "signal_hits": 3,
       "anchor_signal_hits": 1,
-      "anchor_candidate_count": 3,
+      "anchor_candidate_count": 2,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 3,
+      "relevant_top3": 2,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -937,21 +936,6 @@
             "agent",
             "tools"
           ]
-        },
-        {
-          "id": "sickn33/agentic-awesome-skills/chartquery-mcp",
-          "score": 43,
-          "coverage": 0.26,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 2,
-          "anchor_hits": 1,
-          "identity_anchor_hits": 1,
-          "signals": [
-            "mcp",
-            "agent"
-          ]
         }
       ],
       "signals": [
@@ -961,9 +945,7 @@
         "sickn33-agentic-awesome-skills-mcp-builder-05e67f",
         "mcp-builder",
         "sickn33-agentic-awesome-skills-mcp-tool-developer-737631",
-        "mcp-tool-developer",
-        "sickn33-agentic-awesome-skills-chartquery-mcp",
-        "chartquery-mcp"
+        "mcp-tool-developer"
       ]
     },
     {
@@ -1689,7 +1671,7 @@
         },
         {
           "id": "redis/agent-skills/redis-core-29e2a4",
-          "score": 59,
+          "score": 58,
           "coverage": 0.5,
           "expected": false,
           "relevant": true,
@@ -1842,7 +1824,7 @@
       "top3": [
         "react-best-practices",
         "flutter/agent-plugins/code-review-e26d76",
-        "langgenius/dify/frontend-testing-c86f15"
+        "kouko/loom-plugins/engineering-quality"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -1892,9 +1874,9 @@
           ]
         },
         {
-          "id": "langgenius/dify/frontend-testing-c86f15",
-          "score": 59,
-          "coverage": 0.39,
+          "id": "kouko/loom-plugins/engineering-quality",
+          "score": 64,
+          "coverage": 0.53,
           "expected": false,
           "relevant": true,
           "candidate_evidence_pass": true,
@@ -1902,6 +1884,7 @@
           "anchor_hits": 0,
           "identity_anchor_hits": 0,
           "signals": [
+            "perform",
             "code",
             "review",
             "quality"
@@ -1917,8 +1900,8 @@
         "quality",
         "flutter-agent-plugins-code-review-e26d76",
         "code-review",
-        "langgenius-dify-frontend-testing-c86f15",
-        "frontend-testing"
+        "kouko-loom-plugins-engineering-quality",
+        "engineering-quality"
       ]
     },
     {
@@ -2074,44 +2057,21 @@
       "domain": "DevOps & Cloud",
       "tier": "coverage",
       "pass": false,
-      "top3": [
-        "sickn33/agentic-awesome-skills/helm-chart-scaffolding"
-      ],
-      "recommendation_count": 1,
+      "top3": [],
+      "recommendation_count": 0,
       "capability_gap": true,
-      "top1_score": 41,
+      "top1_score": 0,
       "expected_hits": 0,
-      "signal_hits": 2,
-      "anchor_signal_hits": 1,
-      "anchor_candidate_count": 1,
+      "signal_hits": 0,
+      "anchor_signal_hits": 0,
+      "anchor_candidate_count": 0,
       "candidate_evidence_failures": 0,
       "specificity_pass": false,
-      "relevant_top3": 1,
+      "relevant_top3": 0,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
-      "candidates": [
-        {
-          "id": "sickn33/agentic-awesome-skills/helm-chart-scaffolding",
-          "score": 41,
-          "coverage": 0.35,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 2,
-          "anchor_hits": 1,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "deploy",
-            "kubernetes"
-          ]
-        }
-      ],
-      "signals": [
-        "deploy",
-        "kubernetes",
-        "sickn33-agentic-awesome-skills-helm-chart-scaffolding",
-        "helm-chart-scaffolding"
-      ]
+      "candidates": [],
+      "signals": []
     },
     {
       "id": "github-ci",
@@ -3191,7 +3151,7 @@
       "top3": [
         "borghei/claude-skills/product-designer",
         "curiositech/some_claude_skills/ux-friction-analyzer",
-        "sickn33/agentic-awesome-skills/startup-financial-modeling"
+        "kouko/loom-plugins/design-research"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -3239,8 +3199,8 @@
           ]
         },
         {
-          "id": "sickn33/agentic-awesome-skills/startup-financial-modeling",
-          "score": 75,
+          "id": "kouko/loom-plugins/design-research",
+          "score": 78,
           "coverage": 0.67,
           "expected": false,
           "relevant": true,
@@ -3249,8 +3209,8 @@
           "anchor_hits": 0,
           "identity_anchor_hits": 0,
           "signals": [
-            "ux",
-            "research"
+            "research",
+            "usability"
           ]
         }
       ],
@@ -3262,8 +3222,8 @@
         "product-designer",
         "curiositech-some-claude-skills-ux-friction-analyzer",
         "ux-friction-analyzer",
-        "sickn33-agentic-awesome-skills-startup-financial-modeling",
-        "startup-financial-modeling"
+        "kouko-loom-plugins-design-research",
+        "design-research"
       ]
     },
     {
@@ -3420,13 +3380,13 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "sickn33/agentic-awesome-skills/partspec",
-        "sickn33/agentic-awesome-skills/algorithmic-art",
-        "sickn33/agentic-awesome-skills/startup-financial-modeling"
+        "kouko/loom-plugins/write-plan",
+        "mitsuhiko/agent-stuff/openscad",
+        "cinatra-ai/cinatra/fixtures"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
-      "top1_score": 78,
+      "top1_score": 76,
       "expected_hits": 0,
       "signal_hits": 3,
       "anchor_signal_hits": 0,
@@ -3438,24 +3398,7 @@
       "unsafe_top3": 0,
       "candidates": [
         {
-          "id": "sickn33/agentic-awesome-skills/partspec",
-          "score": 78,
-          "coverage": 0.78,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 2,
-          "anchor_hits": 0,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "cad",
-            "industrial-design",
-            "industrial",
-            "cad"
-          ]
-        },
-        {
-          "id": "sickn33/agentic-awesome-skills/algorithmic-art",
+          "id": "kouko/loom-plugins/write-plan",
           "score": 76,
           "coverage": 0.67,
           "expected": false,
@@ -3471,7 +3414,23 @@
           ]
         },
         {
-          "id": "sickn33/agentic-awesome-skills/startup-financial-modeling",
+          "id": "mitsuhiko/agent-stuff/openscad",
+          "score": 68,
+          "coverage": 0.56,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 0,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "cad",
+            "industrial",
+            "cad"
+          ]
+        },
+        {
+          "id": "cinatra-ai/cinatra/fixtures",
           "score": 75,
           "coverage": 0.67,
           "expected": false,
@@ -3488,16 +3447,16 @@
         }
       ],
       "signals": [
-        "cad",
         "industrial-design",
         "industrial",
-        "sickn33-agentic-awesome-skills-partspec",
-        "partspec",
         "product",
-        "sickn33-agentic-awesome-skills-algorithmic-art",
-        "algorithmic-art",
-        "sickn33-agentic-awesome-skills-startup-financial-modeling",
-        "startup-financial-modeling"
+        "kouko-loom-plugins-write-plan",
+        "write-plan",
+        "cad",
+        "mitsuhiko-agent-stuff-openscad",
+        "openscad",
+        "cinatra-ai-cinatra-fixtures",
+        "media-skill-fixture"
       ]
     }
   ]
