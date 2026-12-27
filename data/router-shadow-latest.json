@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T08:49:40.476Z",
+  "generatedAt": "2026-12-27T09:00:47.628Z",
   "evalVersion": 2,
   "specificityPolicyVersion": 5,
   "registrySnapshot": {
-    "contentHash": "a99846a3f390b657d8d891e758f9ba4ac6429545733ece3f247f0408e39df47d",
+    "contentHash": "e0bf19641011b8312344959142b80574942936194c142b6b7b87768358510161",
     "contentHashVersion": 2,
-    "generatedAt": "2026-12-26T08:49:03.522Z",
-    "totalCount": 476,
+    "generatedAt": "2026-12-27T09:00:18.523Z",
+    "totalCount": 492,
     "mode": "local-bundled"
   },
   "production": {
@@ -20,12 +20,12 @@
     "unsafeTop3": 0,
     "lowEvidenceTop3": 0,
     "specificityFailures": 5,
-    "capabilityGapCases": 36,
-    "averageRecommendationCount": 1.76,
+    "capabilityGapCases": 34,
+    "averageRecommendationCount": 1.8,
     "expectedHitsTotal": 31,
-    "signalHitsTotal": 125,
+    "signalHitsTotal": 126,
     "anchorSignalHitsTotal": 28,
-    "averageTop1Score": 72.9
+    "averageTop1Score": 73.1
   },
   "candidate": {
     "profile": "facet-heavy-rerank-v0.6-shadow",
@@ -38,12 +38,12 @@
     "unsafeTop3": 0,
     "lowEvidenceTop3": 1,
     "specificityFailures": 5,
-    "capabilityGapCases": 36,
-    "averageRecommendationCount": 1.78,
+    "capabilityGapCases": 34,
+    "averageRecommendationCount": 1.81,
     "expectedHitsTotal": 31,
-    "signalHitsTotal": 125,
+    "signalHitsTotal": 126,
     "anchorSignalHitsTotal": 28,
-    "averageTop1Score": 72.9
+    "averageTop1Score": 73.1
   },
   "gates": {
     "safetyPass": true,
@@ -188,12 +188,12 @@
       "productionTop3": [
         "curiositech/some_claude_skills/interior-design-expert",
         "roble3/cc-blender-skill/blender-rendering",
-        "johnymontana/spatially-relate/spatially-relate"
+        "calesthio/generative-media-skills/neural-reality-capture"
       ],
       "candidateTop3": [
         "curiositech/some_claude_skills/interior-design-expert",
         "roble3/cc-blender-skill/blender-rendering",
-        "johnymontana/spatially-relate/spatially-relate"
+        "calesthio/generative-media-skills/neural-reality-capture"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -294,14 +294,16 @@
       "candidateSpecificityPass": true,
       "productionTop3": [
         "sickn33/agentic-awesome-skills/mcp-builder-05e67f",
-        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631"
+        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631",
+        "hashgraph-online/awesome-codex-plugins/use-burpsuite-mcp-bridge-fe5cbc"
       ],
       "candidateTop3": [
         "sickn33/agentic-awesome-skills/mcp-builder-05e67f",
-        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631"
+        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631",
+        "hashgraph-online/awesome-codex-plugins/use-burpsuite-mcp-bridge-fe5cbc"
       ],
-      "productionRecommendationCount": 2,
-      "candidateRecommendationCount": 2,
+      "productionRecommendationCount": 3,
+      "candidateRecommendationCount": 3,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -315,13 +317,13 @@
       "candidateSpecificityPass": true,
       "productionTop3": [
         "ai-sdk",
-        "langgenius/dify/frontend-data-fetching-9b9cbd",
-        "nexu-io/open-design/clinical-case-report-638ff1"
+        "hashgraph-online/awesome-codex-plugins/ai-output-critical-audit-designer",
+        "langgenius/dify/frontend-data-fetching-9b9cbd"
       ],
       "candidateTop3": [
         "ai-sdk",
-        "langgenius/dify/frontend-data-fetching-9b9cbd",
-        "nexu-io/open-design/clinical-case-report-638ff1"
+        "hashgraph-online/awesome-codex-plugins/ai-output-critical-audit-designer",
+        "langgenius/dify/frontend-data-fetching-9b9cbd"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -615,12 +617,12 @@
       "productionTop3": [
         "react-best-practices",
         "flutter/agent-plugins/code-review-e26d76",
-        "kouko/loom-plugins/engineering-quality"
+        "langgenius/dify/frontend-testing-c86f15"
       ],
       "candidateTop3": [
         "react-best-practices",
         "flutter/agent-plugins/code-review-e26d76",
-        "kouko/loom-plugins/engineering-quality"
+        "langgenius/dify/frontend-testing-c86f15"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -708,15 +710,13 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "github",
-        "callstackincubator/agent-skills/github-actions-53c661"
+        "github"
       ],
       "candidateTop3": [
-        "github",
-        "callstackincubator/agent-skills/github-actions-53c661"
+        "github"
       ],
-      "productionRecommendationCount": 2,
-      "candidateRecommendationCount": 2,
+      "productionRecommendationCount": 1,
+      "candidateRecommendationCount": 1,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -822,12 +822,12 @@
       "productionTop3": [
         "callstackincubator/agent-skills/react-native-brownfield-migration-d1e8d7",
         "ceorkm/mobile-app-ui-design/mobile-app-ui-design-0e95f5",
-        "callstackincubator/agent-skills/react-native-testing-6ef74d"
+        "callstackincubator/agent-skills/create-react-native-library-5131b0"
       ],
       "candidateTop3": [
         "callstackincubator/agent-skills/react-native-brownfield-migration-d1e8d7",
         "ceorkm/mobile-app-ui-design/mobile-app-ui-design-0e95f5",
-        "callstackincubator/agent-skills/react-native-testing-6ef74d"
+        "callstackincubator/agent-skills/create-react-native-library-5131b0"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -843,13 +843,17 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "ceorkm/mobile-app-ui-design/mobile-app-ui-design-0e95f5"
+        "hashgraph-online/awesome-codex-plugins/swiftui-patterns",
+        "ceorkm/mobile-app-ui-design/mobile-app-ui-design-0e95f5",
+        "hashgraph-online/awesome-codex-plugins/liquid-glass-design"
       ],
       "candidateTop3": [
-        "ceorkm/mobile-app-ui-design/mobile-app-ui-design-0e95f5"
+        "hashgraph-online/awesome-codex-plugins/swiftui-patterns",
+        "ceorkm/mobile-app-ui-design/mobile-app-ui-design-0e95f5",
+        "hashgraph-online/awesome-codex-plugins/liquid-glass-design"
       ],
-      "productionRecommendationCount": 1,
-      "candidateRecommendationCount": 1,
+      "productionRecommendationCount": 3,
+      "candidateRecommendationCount": 3,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -863,13 +867,13 @@
       "candidateSpecificityPass": false,
       "productionTop3": [
         "callstackincubator/agent-skills/agent-device-f62531",
-        "openbot-hub/openbot/prototype-mobile-a49910",
-        "callstackincubator/agent-skills/react-native-brownfield-migration-d1e8d7"
+        "hashgraph-online/awesome-codex-plugins/consistency-external",
+        "openbot-hub/openbot/prototype-mobile-a49910"
       ],
       "candidateTop3": [
         "callstackincubator/agent-skills/agent-device-f62531",
-        "openbot-hub/openbot/prototype-mobile-a49910",
-        "callstackincubator/agent-skills/react-native-brownfield-migration-d1e8d7"
+        "hashgraph-online/awesome-codex-plugins/consistency-external",
+        "openbot-hub/openbot/prototype-mobile-a49910"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -1051,12 +1055,12 @@
       "productionTop3": [
         "figma",
         "figma/mcp-server-guide/figma-design-to-code",
-        "figma/mcp-server-guide/figma-generate-design"
+        "hashgraph-online/awesome-codex-plugins/consistency-internal"
       ],
       "candidateTop3": [
         "figma",
         "figma/mcp-server-guide/figma-design-to-code",
-        "figma/mcp-server-guide/figma-generate-design"
+        "hashgraph-online/awesome-codex-plugins/consistency-internal"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -1073,13 +1077,13 @@
       "candidateSpecificityPass": true,
       "productionTop3": [
         "borghei/claude-skills/product-designer",
-        "curiositech/some_claude_skills/ux-friction-analyzer",
-        "kouko/loom-plugins/design-research"
+        "hashgraph-online/awesome-codex-plugins/aesthetic-usability-effect",
+        "curiositech/some_claude_skills/ux-friction-analyzer"
       ],
       "candidateTop3": [
         "borghei/claude-skills/product-designer",
-        "curiositech/some_claude_skills/ux-friction-analyzer",
-        "kouko/loom-plugins/design-research"
+        "hashgraph-online/awesome-codex-plugins/aesthetic-usability-effect",
+        "curiositech/some_claude_skills/ux-friction-analyzer"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -1139,14 +1143,14 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "kouko/loom-plugins/write-plan",
-        "mitsuhiko/agent-stuff/openscad",
-        "cinatra-ai/cinatra/fixtures"
+        "hashgraph-online/awesome-codex-plugins/explicit-instruction-sequence-builder",
+        "hashgraph-online/awesome-codex-plugins/form-follows-function-as-axiom",
+        "hashgraph-online/awesome-codex-plugins/learning-analytics-interpretation-guide"
       ],
       "candidateTop3": [
-        "kouko/loom-plugins/write-plan",
-        "mitsuhiko/agent-stuff/openscad",
-        "cinatra-ai/cinatra/fixtures"
+        "hashgraph-online/awesome-codex-plugins/explicit-instruction-sequence-builder",
+        "hashgraph-online/awesome-codex-plugins/form-follows-function-as-axiom",
+        "hashgraph-online/awesome-codex-plugins/learning-analytics-interpretation-guide"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,

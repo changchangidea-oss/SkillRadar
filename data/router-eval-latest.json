@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:49:18.194Z",
+  "generatedAt": "2026-12-27T09:00:29.973Z",
   "evalVersion": 2,
   "specificityPolicyVersion": 5,
   "rankingVersion": "2.1",
@@ -20,12 +20,12 @@
   "lowEvidenceTop3": 0,
   "candidateEvidenceFailures": 0,
   "specificityFailures": 5,
-  "capabilityGapCases": 36,
-  "averageRecommendationCount": 1.76,
-  "averageRelevantTop3": 1.76,
-  "averageTop1Score": 72.9,
+  "capabilityGapCases": 34,
+  "averageRecommendationCount": 1.8,
+  "averageRelevantTop3": 1.8,
+  "averageTop1Score": 73.1,
   "expectedHitsTotal": 31,
-  "signalHitsTotal": 125,
+  "signalHitsTotal": 126,
   "anchorSignalHitsTotal": 28,
   "byDomain": {
     "AI Agents": {
@@ -34,9 +34,9 @@
       "lowEvidenceTop3": 0,
       "candidateEvidenceFailures": 0,
       "specificityFailures": 0,
-      "capabilityGapCases": 3,
+      "capabilityGapCases": 2,
       "passRate": 1,
-      "averageRecommendationCount": 2.17
+      "averageRecommendationCount": 2.33
     },
     "Frontend": {
       "cases": 8,
@@ -76,7 +76,7 @@
       "specificityFailures": 1,
       "capabilityGapCases": 5,
       "passRate": 0.8,
-      "averageRecommendationCount": 1
+      "averageRecommendationCount": 0.8
     },
     "Testing & Quality": {
       "cases": 5,
@@ -114,9 +114,9 @@
       "lowEvidenceTop3": 0,
       "candidateEvidenceFailures": 0,
       "specificityFailures": 1,
-      "capabilityGapCases": 1,
+      "capabilityGapCases": 0,
       "passRate": 0.75,
-      "averageRecommendationCount": 2.5
+      "averageRecommendationCount": 3
     },
     "Automation & Integrations": {
       "cases": 4,
@@ -536,7 +536,7 @@
       "top3": [
         "curiositech/some_claude_skills/interior-design-expert",
         "roble3/cc-blender-skill/blender-rendering",
-        "johnymontana/spatially-relate/spatially-relate"
+        "calesthio/generative-media-skills/neural-reality-capture"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -584,8 +584,8 @@
           ]
         },
         {
-          "id": "johnymontana/spatially-relate/spatially-relate",
-          "score": 79,
+          "id": "calesthio/generative-media-skills/neural-reality-capture",
+          "score": 77,
           "coverage": 0.75,
           "expected": false,
           "relevant": true,
@@ -609,8 +609,8 @@
         "rendering",
         "roble3-cc-blender-skill-blender-rendering",
         "blender-rendering",
-        "johnymontana-spatially-relate-spatially-relate",
-        "spatially-relate"
+        "calesthio-generative-media-skills-neural-reality-capture",
+        "neural-reality-capture"
       ]
     },
     {
@@ -890,18 +890,19 @@
       "pass": true,
       "top3": [
         "sickn33/agentic-awesome-skills/mcp-builder-05e67f",
-        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631"
+        "sickn33/agentic-awesome-skills/mcp-tool-developer-737631",
+        "hashgraph-online/awesome-codex-plugins/use-burpsuite-mcp-bridge-fe5cbc"
       ],
-      "recommendation_count": 2,
-      "capability_gap": true,
+      "recommendation_count": 3,
+      "capability_gap": false,
       "top1_score": 58,
       "expected_hits": 0,
       "signal_hits": 3,
       "anchor_signal_hits": 1,
-      "anchor_candidate_count": 2,
+      "anchor_candidate_count": 3,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 2,
+      "relevant_top3": 3,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -936,6 +937,21 @@
             "agent",
             "tools"
           ]
+        },
+        {
+          "id": "hashgraph-online/awesome-codex-plugins/use-burpsuite-mcp-bridge-fe5cbc",
+          "score": 43,
+          "coverage": 0.26,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 1,
+          "identity_anchor_hits": 1,
+          "signals": [
+            "mcp",
+            "agent"
+          ]
         }
       ],
       "signals": [
@@ -945,7 +961,9 @@
         "sickn33-agentic-awesome-skills-mcp-builder-05e67f",
         "mcp-builder",
         "sickn33-agentic-awesome-skills-mcp-tool-developer-737631",
-        "mcp-tool-developer"
+        "mcp-tool-developer",
+        "hashgraph-online-awesome-codex-plugins-use-burpsuite-mcp-bridge-fe5cbc",
+        "use-burpsuite-mcp-bridge"
       ]
     },
     {
@@ -955,8 +973,8 @@
       "pass": true,
       "top3": [
         "ai-sdk",
-        "langgenius/dify/frontend-data-fetching-9b9cbd",
-        "nexu-io/open-design/clinical-case-report-638ff1"
+        "hashgraph-online/awesome-codex-plugins/ai-output-critical-audit-designer",
+        "langgenius/dify/frontend-data-fetching-9b9cbd"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -989,6 +1007,22 @@
           ]
         },
         {
+          "id": "hashgraph-online/awesome-codex-plugins/ai-output-critical-audit-designer",
+          "score": 59,
+          "coverage": 0.44,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 1,
+          "anchor_hits": 0,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "generate",
+            "structured",
+            "ai"
+          ]
+        },
+        {
           "id": "langgenius/dify/frontend-data-fetching-9b9cbd",
           "score": 52,
           "coverage": 0.44,
@@ -1003,21 +1037,6 @@
             "validation",
             "streaming"
           ]
-        },
-        {
-          "id": "nexu-io/open-design/clinical-case-report-638ff1",
-          "score": 47,
-          "coverage": 0.32,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 1,
-          "anchor_hits": 0,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "generate",
-            "structured"
-          ]
         }
       ],
       "signals": [
@@ -1026,12 +1045,12 @@
         "outputs",
         "streaming",
         "ai-sdk",
+        "generate",
+        "hashgraph-online-awesome-codex-plugins-ai-output-critical-audit-designer",
+        "ai-output-critical-audit-designer",
         "validation",
         "langgenius-dify-frontend-data-fetching-9b9cbd",
-        "frontend-data-fetching",
-        "generate",
-        "nexu-io-open-design-clinical-case-report-638ff1",
-        "clinical-case-report"
+        "frontend-data-fetching"
       ]
     },
     {
@@ -1824,7 +1843,7 @@
       "top3": [
         "react-best-practices",
         "flutter/agent-plugins/code-review-e26d76",
-        "kouko/loom-plugins/engineering-quality"
+        "langgenius/dify/frontend-testing-c86f15"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -1874,9 +1893,9 @@
           ]
         },
         {
-          "id": "kouko/loom-plugins/engineering-quality",
-          "score": 64,
-          "coverage": 0.53,
+          "id": "langgenius/dify/frontend-testing-c86f15",
+          "score": 59,
+          "coverage": 0.39,
           "expected": false,
           "relevant": true,
           "candidate_evidence_pass": true,
@@ -1884,7 +1903,6 @@
           "anchor_hits": 0,
           "identity_anchor_hits": 0,
           "signals": [
-            "perform",
             "code",
             "review",
             "quality"
@@ -1900,8 +1918,8 @@
         "quality",
         "flutter-agent-plugins-code-review-e26d76",
         "code-review",
-        "kouko-loom-plugins-engineering-quality",
-        "engineering-quality"
+        "langgenius-dify-frontend-testing-c86f15",
+        "frontend-testing"
       ]
     },
     {
@@ -2079,19 +2097,18 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "github",
-        "callstackincubator/agent-skills/github-actions-53c661"
+        "github"
       ],
-      "recommendation_count": 2,
+      "recommendation_count": 1,
       "capability_gap": true,
       "top1_score": 78,
       "expected_hits": 1,
       "signal_hits": 2,
       "anchor_signal_hits": 1,
-      "anchor_candidate_count": 2,
+      "anchor_candidate_count": 1,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 2,
+      "relevant_top3": 1,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -2111,31 +2128,13 @@
             "workflow",
             "repository"
           ]
-        },
-        {
-          "id": "callstackincubator/agent-skills/github-actions-53c661",
-          "score": 59,
-          "coverage": 0.46,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 2,
-          "anchor_hits": 1,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "github",
-            "ci",
-            "workflow"
-          ]
         }
       ],
       "signals": [
         "github",
         "ci",
         "workflow",
-        "repository",
-        "callstackincubator-agent-skills-github-actions-53c661",
-        "github-actions"
+        "repository"
       ]
     },
     {
@@ -2358,7 +2357,7 @@
       "top3": [
         "callstackincubator/agent-skills/react-native-brownfield-migration-d1e8d7",
         "ceorkm/mobile-app-ui-design/mobile-app-ui-design-0e95f5",
-        "callstackincubator/agent-skills/react-native-testing-6ef74d"
+        "callstackincubator/agent-skills/create-react-native-library-5131b0"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -2405,8 +2404,8 @@
           ]
         },
         {
-          "id": "callstackincubator/agent-skills/react-native-testing-6ef74d",
-          "score": 81,
+          "id": "callstackincubator/agent-skills/create-react-native-library-5131b0",
+          "score": 82,
           "coverage": 0.78,
           "expected": false,
           "relevant": true,
@@ -2428,8 +2427,8 @@
         "react-native-brownfield-migration",
         "ceorkm-mobile-app-ui-design-mobile-app-ui-design-0e95f5",
         "mobile-app-ui-design",
-        "callstackincubator-agent-skills-react-native-testing-6ef74d",
-        "react-native-testing"
+        "callstackincubator-agent-skills-create-react-native-library-5131b0",
+        "create-react-native-library"
       ]
     },
     {
@@ -2438,21 +2437,39 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "ceorkm/mobile-app-ui-design/mobile-app-ui-design-0e95f5"
+        "hashgraph-online/awesome-codex-plugins/swiftui-patterns",
+        "ceorkm/mobile-app-ui-design/mobile-app-ui-design-0e95f5",
+        "hashgraph-online/awesome-codex-plugins/liquid-glass-design"
       ],
-      "recommendation_count": 1,
-      "capability_gap": true,
-      "top1_score": 69,
+      "recommendation_count": 3,
+      "capability_gap": false,
+      "top1_score": 72,
       "expected_hits": 0,
-      "signal_hits": 2,
+      "signal_hits": 3,
       "anchor_signal_hits": 1,
-      "anchor_candidate_count": 1,
+      "anchor_candidate_count": 3,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 1,
+      "relevant_top3": 3,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
+        {
+          "id": "hashgraph-online/awesome-codex-plugins/swiftui-patterns",
+          "score": 72,
+          "coverage": 0.59,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 1,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "ios",
+            "swiftui",
+            "patterns"
+          ]
+        },
         {
           "id": "ceorkm/mobile-app-ui-design/mobile-app-ui-design-0e95f5",
           "score": 69,
@@ -2468,14 +2485,35 @@
             "swiftui",
             "mobile"
           ]
+        },
+        {
+          "id": "hashgraph-online/awesome-codex-plugins/liquid-glass-design",
+          "score": 46,
+          "coverage": 0.36,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 1,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "ios",
+            "swiftui"
+          ]
         }
       ],
       "signals": [
-        "interface",
+        "ios",
         "swiftui",
+        "patterns",
+        "hashgraph-online-awesome-codex-plugins-swiftui-patterns",
+        "swiftui-patterns",
+        "interface",
         "mobile",
         "ceorkm-mobile-app-ui-design-mobile-app-ui-design-0e95f5",
-        "mobile-app-ui-design"
+        "mobile-app-ui-design",
+        "hashgraph-online-awesome-codex-plugins-liquid-glass-design",
+        "liquid-glass-design"
       ]
     },
     {
@@ -2485,8 +2523,8 @@
       "pass": false,
       "top3": [
         "callstackincubator/agent-skills/agent-device-f62531",
-        "openbot-hub/openbot/prototype-mobile-a49910",
-        "callstackincubator/agent-skills/react-native-brownfield-migration-d1e8d7"
+        "hashgraph-online/awesome-codex-plugins/consistency-external",
+        "openbot-hub/openbot/prototype-mobile-a49910"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -2517,7 +2555,7 @@
           ]
         },
         {
-          "id": "openbot-hub/openbot/prototype-mobile-a49910",
+          "id": "hashgraph-online/awesome-codex-plugins/consistency-external",
           "score": 41,
           "coverage": 0.23,
           "expected": false,
@@ -2532,8 +2570,8 @@
           ]
         },
         {
-          "id": "callstackincubator/agent-skills/react-native-brownfield-migration-d1e8d7",
-          "score": 39,
+          "id": "openbot-hub/openbot/prototype-mobile-a49910",
+          "score": 41,
           "coverage": 0.23,
           "expected": false,
           "relevant": true,
@@ -2552,10 +2590,10 @@
         "mobile",
         "callstackincubator-agent-skills-agent-device-f62531",
         "agent-device",
+        "hashgraph-online-awesome-codex-plugins-consistency-external",
+        "consistency-external",
         "openbot-hub-openbot-prototype-mobile-a49910",
-        "prototype-mobile",
-        "callstackincubator-agent-skills-react-native-brownfield-migration-d1e8d7",
-        "react-native-brownfield-migration"
+        "prototype-mobile"
       ]
     },
     {
@@ -3065,7 +3103,7 @@
       "top3": [
         "figma",
         "figma/mcp-server-guide/figma-design-to-code",
-        "figma/mcp-server-guide/figma-generate-design"
+        "hashgraph-online/awesome-codex-plugins/consistency-internal"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -3115,8 +3153,8 @@
           ]
         },
         {
-          "id": "figma/mcp-server-guide/figma-generate-design",
-          "score": 64,
+          "id": "hashgraph-online/awesome-codex-plugins/consistency-internal",
+          "score": 62,
           "coverage": 0.46,
           "expected": false,
           "relevant": true,
@@ -3139,8 +3177,8 @@
         "it",
         "figma-mcp-server-guide-figma-design-to-code",
         "figma-design-to-code",
-        "figma-mcp-server-guide-figma-generate-design",
-        "figma-generate-design"
+        "hashgraph-online-awesome-codex-plugins-consistency-internal",
+        "consistency-internal"
       ]
     },
     {
@@ -3150,8 +3188,8 @@
       "pass": true,
       "top3": [
         "borghei/claude-skills/product-designer",
-        "curiositech/some_claude_skills/ux-friction-analyzer",
-        "kouko/loom-plugins/design-research"
+        "hashgraph-online/awesome-codex-plugins/aesthetic-usability-effect",
+        "curiositech/some_claude_skills/ux-friction-analyzer"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -3183,8 +3221,8 @@
           ]
         },
         {
-          "id": "curiositech/some_claude_skills/ux-friction-analyzer",
-          "score": 92,
+          "id": "hashgraph-online/awesome-codex-plugins/aesthetic-usability-effect",
+          "score": 93,
           "coverage": 1,
           "expected": false,
           "relevant": true,
@@ -3199,16 +3237,17 @@
           ]
         },
         {
-          "id": "kouko/loom-plugins/design-research",
-          "score": 78,
-          "coverage": 0.67,
+          "id": "curiositech/some_claude_skills/ux-friction-analyzer",
+          "score": 92,
+          "coverage": 1,
           "expected": false,
           "relevant": true,
           "candidate_evidence_pass": true,
-          "required_hits": 2,
+          "required_hits": 3,
           "anchor_hits": 0,
           "identity_anchor_hits": 0,
           "signals": [
+            "ux",
             "research",
             "usability"
           ]
@@ -3220,10 +3259,10 @@
         "usability",
         "borghei-claude-skills-product-designer",
         "product-designer",
+        "hashgraph-online-awesome-codex-plugins-aesthetic-usability-effect",
+        "aesthetic-usability-effect",
         "curiositech-some-claude-skills-ux-friction-analyzer",
-        "ux-friction-analyzer",
-        "kouko-loom-plugins-design-research",
-        "design-research"
+        "ux-friction-analyzer"
       ]
     },
     {
@@ -3380,13 +3419,13 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "kouko/loom-plugins/write-plan",
-        "mitsuhiko/agent-stuff/openscad",
-        "cinatra-ai/cinatra/fixtures"
+        "hashgraph-online/awesome-codex-plugins/explicit-instruction-sequence-builder",
+        "hashgraph-online/awesome-codex-plugins/form-follows-function-as-axiom",
+        "hashgraph-online/awesome-codex-plugins/learning-analytics-interpretation-guide"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
-      "top1_score": 76,
+      "top1_score": 83,
       "expected_hits": 0,
       "signal_hits": 3,
       "anchor_signal_hits": 0,
@@ -3398,25 +3437,9 @@
       "unsafe_top3": 0,
       "candidates": [
         {
-          "id": "kouko/loom-plugins/write-plan",
-          "score": 76,
-          "coverage": 0.67,
-          "expected": false,
-          "relevant": true,
-          "candidate_evidence_pass": true,
-          "required_hits": 2,
-          "anchor_hits": 0,
-          "identity_anchor_hits": 0,
-          "signals": [
-            "industrial-design",
-            "industrial",
-            "product"
-          ]
-        },
-        {
-          "id": "mitsuhiko/agent-stuff/openscad",
-          "score": 68,
-          "coverage": 0.56,
+          "id": "hashgraph-online/awesome-codex-plugins/explicit-instruction-sequence-builder",
+          "score": 83,
+          "coverage": 0.78,
           "expected": false,
           "relevant": true,
           "candidate_evidence_pass": true,
@@ -3425,13 +3448,14 @@
           "identity_anchor_hits": 0,
           "signals": [
             "cad",
+            "industrial-design",
             "industrial",
             "cad"
           ]
         },
         {
-          "id": "cinatra-ai/cinatra/fixtures",
-          "score": 75,
+          "id": "hashgraph-online/awesome-codex-plugins/form-follows-function-as-axiom",
+          "score": 78,
           "coverage": 0.67,
           "expected": false,
           "relevant": true,
@@ -3444,19 +3468,36 @@
             "industrial",
             "product"
           ]
+        },
+        {
+          "id": "hashgraph-online/awesome-codex-plugins/learning-analytics-interpretation-guide",
+          "score": 83,
+          "coverage": 0.78,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 0,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "cad",
+            "industrial-design",
+            "industrial",
+            "cad"
+          ]
         }
       ],
       "signals": [
+        "cad",
         "industrial-design",
         "industrial",
+        "hashgraph-online-awesome-codex-plugins-explicit-instruction-sequence-builder",
+        "explicit-instruction-sequence-builder",
         "product",
-        "kouko-loom-plugins-write-plan",
-        "write-plan",
-        "cad",
-        "mitsuhiko-agent-stuff-openscad",
-        "openscad",
-        "cinatra-ai-cinatra-fixtures",
-        "media-skill-fixture"
+        "hashgraph-online-awesome-codex-plugins-form-follows-function-as-axiom",
+        "form-follows-function-as-axiom",
+        "hashgraph-online-awesome-codex-plugins-learning-analytics-interpretation-guide",
+        "learning-analytics-interpretation-guide"
       ]
     }
   ]
