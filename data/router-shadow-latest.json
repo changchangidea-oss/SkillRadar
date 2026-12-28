@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-27T09:00:47.628Z",
+  "generatedAt": "2026-12-28T09:58:07.762Z",
   "evalVersion": 2,
   "specificityPolicyVersion": 5,
   "registrySnapshot": {
-    "contentHash": "e0bf19641011b8312344959142b80574942936194c142b6b7b87768358510161",
+    "contentHash": "26b99f3c1727c42776b650a6b3dae5baa9b9aefaabcfcf51738e2e51f36e2bda",
     "contentHashVersion": 2,
-    "generatedAt": "2026-12-27T09:00:18.523Z",
-    "totalCount": 492,
+    "generatedAt": "2026-12-28T09:57:31.092Z",
+    "totalCount": 431,
     "mode": "local-bundled"
   },
   "production": {
@@ -25,7 +25,7 @@
     "expectedHitsTotal": 31,
     "signalHitsTotal": 126,
     "anchorSignalHitsTotal": 28,
-    "averageTop1Score": 73.1
+    "averageTop1Score": 73.6
   },
   "candidate": {
     "profile": "facet-heavy-rerank-v0.6-shadow",
@@ -43,7 +43,7 @@
     "expectedHitsTotal": 31,
     "signalHitsTotal": 126,
     "anchorSignalHitsTotal": 28,
-    "averageTop1Score": 73.1
+    "averageTop1Score": 73.6
   },
   "gates": {
     "safetyPass": true,
@@ -186,14 +186,14 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
+        "scenario-labs/skills/scenario-3dsmax-archviz",
         "curiositech/some_claude_skills/interior-design-expert",
-        "roble3/cc-blender-skill/blender-rendering",
-        "calesthio/generative-media-skills/neural-reality-capture"
+        "scenario-labs/skills/scenario-blender-lighting-rendering"
       ],
       "candidateTop3": [
+        "scenario-labs/skills/scenario-3dsmax-archviz",
         "curiositech/some_claude_skills/interior-design-expert",
-        "roble3/cc-blender-skill/blender-rendering",
-        "calesthio/generative-media-skills/neural-reality-capture"
+        "scenario-labs/skills/scenario-blender-lighting-rendering"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -317,13 +317,13 @@
       "candidateSpecificityPass": true,
       "productionTop3": [
         "ai-sdk",
-        "hashgraph-online/awesome-codex-plugins/ai-output-critical-audit-designer",
-        "langgenius/dify/frontend-data-fetching-9b9cbd"
+        "langgenius/dify/frontend-data-fetching-9b9cbd",
+        "nexu-io/open-design/clinical-case-report-638ff1"
       ],
       "candidateTop3": [
         "ai-sdk",
-        "hashgraph-online/awesome-codex-plugins/ai-output-critical-audit-designer",
-        "langgenius/dify/frontend-data-fetching-9b9cbd"
+        "langgenius/dify/frontend-data-fetching-9b9cbd",
+        "nexu-io/open-design/clinical-case-report-638ff1"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -437,13 +437,13 @@
       "candidateSpecificityPass": true,
       "productionTop3": [
         "ModelEngine-Group/nexent/nexent-backend-936800",
-        "hookdeck/webhook-skills/webhook-handler-patterns-60609e",
-        "fastapi/fastapi/fastapi-5a4493"
+        "fastapi/fastapi/fastapi-5a4493",
+        "hookdeck/webhook-skills/webhook-handler-patterns-60609e"
       ],
       "candidateTop3": [
         "ModelEngine-Group/nexent/nexent-backend-936800",
-        "hookdeck/webhook-skills/webhook-handler-patterns-60609e",
-        "fastapi/fastapi/fastapi-5a4493"
+        "fastapi/fastapi/fastapi-5a4493",
+        "hookdeck/webhook-skills/webhook-handler-patterns-60609e"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -459,12 +459,12 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "antfu/skills/nitro-4dd2bd",
-        "antfu/skills/pnpm-6f233e"
+        "affaan-m/ECC/backend-patterns-6d97c5",
+        "antfu/skills/nitro-4dd2bd"
       ],
       "candidateTop3": [
-        "antfu/skills/nitro-4dd2bd",
-        "antfu/skills/pnpm-6f233e"
+        "affaan-m/ECC/backend-patterns-6d97c5",
+        "antfu/skills/nitro-4dd2bd"
       ],
       "productionRecommendationCount": 2,
       "candidateRecommendationCount": 2,
@@ -843,14 +843,14 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "hashgraph-online/awesome-codex-plugins/swiftui-patterns",
+        "affaan-m/ECC/swiftui-patterns",
         "ceorkm/mobile-app-ui-design/mobile-app-ui-design-0e95f5",
-        "hashgraph-online/awesome-codex-plugins/liquid-glass-design"
+        "openbot-hub/openbot/prototype-watchos-ff8eb1"
       ],
       "candidateTop3": [
-        "hashgraph-online/awesome-codex-plugins/swiftui-patterns",
+        "affaan-m/ECC/swiftui-patterns",
         "ceorkm/mobile-app-ui-design/mobile-app-ui-design-0e95f5",
-        "hashgraph-online/awesome-codex-plugins/liquid-glass-design"
+        "openbot-hub/openbot/prototype-watchos-ff8eb1"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -867,13 +867,13 @@
       "candidateSpecificityPass": false,
       "productionTop3": [
         "callstackincubator/agent-skills/agent-device-f62531",
-        "hashgraph-online/awesome-codex-plugins/consistency-external",
-        "openbot-hub/openbot/prototype-mobile-a49910"
+        "openbot-hub/openbot/prototype-mobile-a49910",
+        "callstackincubator/agent-skills/react-native-brownfield-migration-d1e8d7"
       ],
       "candidateTop3": [
         "callstackincubator/agent-skills/agent-device-f62531",
-        "hashgraph-online/awesome-codex-plugins/consistency-external",
-        "openbot-hub/openbot/prototype-mobile-a49910"
+        "openbot-hub/openbot/prototype-mobile-a49910",
+        "openbot-hub/openbot/prototype-mobile-widgets-e3773a"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -956,12 +956,12 @@
       "productionTop3": [
         "milind-soni/OpenMausBot/connected-app-pages-1a5dc0",
         "googleworkspace/cli/gws-calendar-03339c",
-        "osaurus-ai/osaurus/personal-organizer-5aad84"
+        "googleworkspace/cli/gws-calendar-agenda-c125ff"
       ],
       "candidateTop3": [
         "milind-soni/OpenMausBot/connected-app-pages-1a5dc0",
         "googleworkspace/cli/gws-calendar-03339c",
-        "osaurus-ai/osaurus/personal-organizer-5aad84"
+        "googleworkspace/cli/gws-calendar-agenda-c125ff"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -1055,12 +1055,12 @@
       "productionTop3": [
         "figma",
         "figma/mcp-server-guide/figma-design-to-code",
-        "hashgraph-online/awesome-codex-plugins/consistency-internal"
+        "figma/mcp-server-guide/figma-generate-design"
       ],
       "candidateTop3": [
         "figma",
         "figma/mcp-server-guide/figma-design-to-code",
-        "hashgraph-online/awesome-codex-plugins/consistency-internal"
+        "figma/mcp-server-guide/figma-generate-design"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -1077,13 +1077,13 @@
       "candidateSpecificityPass": true,
       "productionTop3": [
         "borghei/claude-skills/product-designer",
-        "hashgraph-online/awesome-codex-plugins/aesthetic-usability-effect",
-        "curiositech/some_claude_skills/ux-friction-analyzer"
+        "curiositech/some_claude_skills/ux-friction-analyzer",
+        "curiositech/some_claude_skills/human-centered-design-fundamentals"
       ],
       "candidateTop3": [
         "borghei/claude-skills/product-designer",
-        "hashgraph-online/awesome-codex-plugins/aesthetic-usability-effect",
-        "curiositech/some_claude_skills/ux-friction-analyzer"
+        "curiositech/some_claude_skills/ux-friction-analyzer",
+        "curiositech/some_claude_skills/human-centered-design-fundamentals"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -1120,14 +1120,14 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "remotion-dev/skills/remotion-best-practices",
-        "heygen-com/hyperframes/remotion-to-hyperframes-2b3c61",
-        "remotion-dev/skills/remotion-multimedia"
+        "scenario-labs/skills/scenario-blender-grease-pencil",
+        "scenario-labs/skills/scenario-3dsmax-animation-rigging",
+        "remotion-dev/skills/remotion-best-practices"
       ],
       "candidateTop3": [
-        "remotion-dev/skills/remotion-best-practices",
-        "heygen-com/hyperframes/remotion-to-hyperframes-2b3c61",
-        "remotion-dev/skills/remotion-multimedia"
+        "scenario-labs/skills/scenario-blender-grease-pencil",
+        "scenario-labs/skills/scenario-3dsmax-animation-rigging",
+        "remotion-dev/skills/remotion-best-practices"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -1143,14 +1143,14 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "hashgraph-online/awesome-codex-plugins/explicit-instruction-sequence-builder",
-        "hashgraph-online/awesome-codex-plugins/form-follows-function-as-axiom",
-        "hashgraph-online/awesome-codex-plugins/learning-analytics-interpretation-guide"
+        "scenario-labs/skills/scenario-3dsmax-game-assets",
+        "scenario-labs/skills/scenario-3dsmax-modeling",
+        "scenario-labs/skills/scenario-3dsmax-scene"
       ],
       "candidateTop3": [
-        "hashgraph-online/awesome-codex-plugins/explicit-instruction-sequence-builder",
-        "hashgraph-online/awesome-codex-plugins/form-follows-function-as-axiom",
-        "hashgraph-online/awesome-codex-plugins/learning-analytics-interpretation-guide"
+        "scenario-labs/skills/scenario-3dsmax-game-assets",
+        "scenario-labs/skills/scenario-3dsmax-modeling",
+        "scenario-labs/skills/scenario-3dsmax-scene"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
