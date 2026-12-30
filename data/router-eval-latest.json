@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T09:45:33.965Z",
+  "generatedAt": "2026-12-30T09:29:20.291Z",
   "evalVersion": 2,
   "specificityPolicyVersion": 5,
   "rankingVersion": "2.1",
@@ -20,13 +20,13 @@
   "lowEvidenceTop3": 0,
   "candidateEvidenceFailures": 0,
   "specificityFailures": 5,
-  "capabilityGapCases": 34,
-  "averageRecommendationCount": 1.74,
-  "averageRelevantTop3": 1.74,
-  "averageTop1Score": 72.3,
+  "capabilityGapCases": 33,
+  "averageRecommendationCount": 1.8,
+  "averageRelevantTop3": 1.8,
+  "averageTop1Score": 73.3,
   "expectedHitsTotal": 31,
-  "signalHitsTotal": 125,
-  "anchorSignalHitsTotal": 28,
+  "signalHitsTotal": 127,
+  "anchorSignalHitsTotal": 29,
   "byDomain": {
     "AI Agents": {
       "cases": 6,
@@ -34,9 +34,9 @@
       "lowEvidenceTop3": 0,
       "candidateEvidenceFailures": 0,
       "specificityFailures": 0,
-      "capabilityGapCases": 3,
+      "capabilityGapCases": 2,
       "passRate": 1,
-      "averageRecommendationCount": 2.17
+      "averageRecommendationCount": 2.33
     },
     "Frontend": {
       "cases": 8,
@@ -56,7 +56,7 @@
       "specificityFailures": 0,
       "capabilityGapCases": 1,
       "passRate": 1,
-      "averageRecommendationCount": 2.6
+      "averageRecommendationCount": 2.8
     },
     "Data & Database": {
       "cases": 5,
@@ -76,7 +76,7 @@
       "specificityFailures": 1,
       "capabilityGapCases": 5,
       "passRate": 0.8,
-      "averageRecommendationCount": 0.8
+      "averageRecommendationCount": 1
     },
     "Testing & Quality": {
       "cases": 5,
@@ -868,7 +868,7 @@
       "top3": [
         "sickn33/agentic-awesome-skills/mcp-builder-05e67f",
         "sickn33/agentic-awesome-skills/mcp-tool-developer-737631",
-        "hashgraph-online/awesome-codex-plugins/use-burpsuite-mcp-bridge-fe5cbc"
+        "sickn33/agentic-awesome-skills/chartquery-mcp"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -916,7 +916,7 @@
           ]
         },
         {
-          "id": "hashgraph-online/awesome-codex-plugins/use-burpsuite-mcp-bridge-fe5cbc",
+          "id": "sickn33/agentic-awesome-skills/chartquery-mcp",
           "score": 43,
           "coverage": 0.26,
           "expected": false,
@@ -939,8 +939,8 @@
         "mcp-builder",
         "sickn33-agentic-awesome-skills-mcp-tool-developer-737631",
         "mcp-tool-developer",
-        "hashgraph-online-awesome-codex-plugins-use-burpsuite-mcp-bridge-fe5cbc",
-        "use-burpsuite-mcp-bridge"
+        "sickn33-agentic-awesome-skills-chartquery-mcp",
+        "chartquery-mcp"
       ]
     },
     {
@@ -950,10 +950,11 @@
       "pass": true,
       "top3": [
         "ai-sdk",
-        "langgenius/dify/frontend-data-fetching-9b9cbd"
+        "langgenius/dify/frontend-data-fetching-9b9cbd",
+        "nexu-io/open-design/clinical-case-report-638ff1"
       ],
-      "recommendation_count": 2,
-      "capability_gap": true,
+      "recommendation_count": 3,
+      "capability_gap": false,
       "top1_score": 74,
       "expected_hits": 1,
       "signal_hits": 2,
@@ -961,7 +962,7 @@
       "anchor_candidate_count": 0,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 2,
+      "relevant_top3": 3,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
@@ -997,6 +998,21 @@
             "validation",
             "streaming"
           ]
+        },
+        {
+          "id": "nexu-io/open-design/clinical-case-report-638ff1",
+          "score": 47,
+          "coverage": 0.32,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 1,
+          "anchor_hits": 0,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "generate",
+            "structured"
+          ]
         }
       ],
       "signals": [
@@ -1007,7 +1023,10 @@
         "ai-sdk",
         "validation",
         "langgenius-dify-frontend-data-fetching-9b9cbd",
-        "frontend-data-fetching"
+        "frontend-data-fetching",
+        "generate",
+        "nexu-io-open-design-clinical-case-report-638ff1",
+        "clinical-case-report"
       ]
     },
     {
@@ -1421,7 +1440,7 @@
         },
         {
           "id": "antfu/skills/pnpm-6f233e",
-          "score": 60,
+          "score": 61,
           "coverage": 0.57,
           "expected": false,
           "relevant": true,
@@ -1910,7 +1929,7 @@
       ],
       "recommendation_count": 1,
       "capability_gap": true,
-      "top1_score": 94,
+      "top1_score": 95,
       "expected_hits": 0,
       "signal_hits": 2,
       "anchor_signal_hits": 1,
@@ -1923,7 +1942,7 @@
       "candidates": [
         {
           "id": "antfu/skills/vitest-8d8886",
-          "score": 94,
+          "score": 95,
           "coverage": 1,
           "expected": false,
           "relevant": true,
@@ -2053,21 +2072,44 @@
       "domain": "DevOps & Cloud",
       "tier": "coverage",
       "pass": false,
-      "top3": [],
-      "recommendation_count": 0,
+      "top3": [
+        "sickn33/agentic-awesome-skills/helm-chart-scaffolding"
+      ],
+      "recommendation_count": 1,
       "capability_gap": true,
-      "top1_score": 0,
+      "top1_score": 41,
       "expected_hits": 0,
-      "signal_hits": 0,
-      "anchor_signal_hits": 0,
-      "anchor_candidate_count": 0,
+      "signal_hits": 2,
+      "anchor_signal_hits": 1,
+      "anchor_candidate_count": 1,
       "candidate_evidence_failures": 0,
       "specificity_pass": false,
-      "relevant_top3": 0,
+      "relevant_top3": 1,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
-      "candidates": [],
-      "signals": []
+      "candidates": [
+        {
+          "id": "sickn33/agentic-awesome-skills/helm-chart-scaffolding",
+          "score": 41,
+          "coverage": 0.35,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 2,
+          "anchor_hits": 1,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "deploy",
+            "kubernetes"
+          ]
+        }
+      ],
+      "signals": [
+        "deploy",
+        "kubernetes",
+        "sickn33-agentic-awesome-skills-helm-chart-scaffolding",
+        "helm-chart-scaffolding"
+      ]
     },
     {
       "id": "github-ci",
@@ -2461,7 +2503,7 @@
       "top3": [
         "openbot-hub/openbot/prototype-mobile-a49910",
         "callstackincubator/agent-skills/agent-device-f62531",
-        "nexu-io/open-design/mobile-app"
+        "openbot-hub/openbot/prototype-mobile-widgets-e3773a"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -2507,8 +2549,8 @@
           ]
         },
         {
-          "id": "nexu-io/open-design/mobile-app",
-          "score": 38,
+          "id": "openbot-hub/openbot/prototype-mobile-widgets-e3773a",
+          "score": 41,
           "coverage": 0.23,
           "expected": false,
           "relevant": true,
@@ -2529,8 +2571,8 @@
         "prototype-mobile",
         "callstackincubator-agent-skills-agent-device-f62531",
         "agent-device",
-        "nexu-io-open-design-mobile-app",
-        "mobile-app"
+        "openbot-hub-openbot-prototype-mobile-widgets-e3773a",
+        "prototype-mobile-widgets"
       ]
     },
     {
@@ -2620,7 +2662,7 @@
       "pass": true,
       "top3": [
         "github",
-        "nexu-io/open-design/github-dashboard",
+        "nexu-io/open-design/github-dashboard-a45aef",
         "e2e-inc/e2e/pr-review-920c83"
       ],
       "recommendation_count": 3,
@@ -2656,9 +2698,9 @@
           ]
         },
         {
-          "id": "nexu-io/open-design/github-dashboard",
-          "score": 65,
-          "coverage": 0.57,
+          "id": "nexu-io/open-design/github-dashboard-a45aef",
+          "score": 78,
+          "coverage": 0.74,
           "expected": false,
           "relevant": true,
           "candidate_evidence_pass": true,
@@ -2669,7 +2711,8 @@
             "github",
             "pull",
             "requests",
-            "issues"
+            "issues",
+            "automation"
           ]
         },
         {
@@ -2698,7 +2741,7 @@
         "ci",
         "automation",
         "requests",
-        "nexu-io-open-design-github-dashboard",
+        "nexu-io-open-design-github-dashboard-a45aef",
         "github-dashboard",
         "e2e-inc-e2e-pr-review-920c83",
         "pr-review"
@@ -3059,7 +3102,7 @@
       "top3": [
         "figma",
         "figma/mcp-server-guide/figma-design-to-code",
-        "nexu-io/open-design/token-map"
+        "figma/mcp-server-guide/figma-generate-design"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -3109,8 +3152,8 @@
           ]
         },
         {
-          "id": "nexu-io/open-design/token-map",
-          "score": 62,
+          "id": "figma/mcp-server-guide/figma-generate-design",
+          "score": 64,
           "coverage": 0.46,
           "expected": false,
           "relevant": true,
@@ -3133,8 +3176,8 @@
         "it",
         "figma-mcp-server-guide-figma-design-to-code",
         "figma-design-to-code",
-        "nexu-io-open-design-token-map",
-        "token-map"
+        "figma-mcp-server-guide-figma-generate-design",
+        "figma-generate-design"
       ]
     },
     {
@@ -3145,7 +3188,7 @@
       "top3": [
         "borghei/claude-skills/product-designer",
         "curiositech/some_claude_skills/ux-friction-analyzer",
-        "nexu-io/open-design/html-ppt-zhangzara-pink-script"
+        "sickn33/agentic-awesome-skills/startup-financial-modeling"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -3193,8 +3236,8 @@
           ]
         },
         {
-          "id": "nexu-io/open-design/html-ppt-zhangzara-pink-script",
-          "score": 77,
+          "id": "sickn33/agentic-awesome-skills/startup-financial-modeling",
+          "score": 75,
           "coverage": 0.67,
           "expected": false,
           "relevant": true,
@@ -3216,8 +3259,8 @@
         "product-designer",
         "curiositech-some-claude-skills-ux-friction-analyzer",
         "ux-friction-analyzer",
-        "nexu-io-open-design-html-ppt-zhangzara-pink-script",
-        "html-ppt-zhangzara-pink-script"
+        "sickn33-agentic-awesome-skills-startup-financial-modeling",
+        "startup-financial-modeling"
       ]
     },
     {
@@ -3226,21 +3269,37 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
+        "nexu-io/open-design/magazine-poster-f52efe",
         "vanducng/skills/marketing-design-678c70"
       ],
-      "recommendation_count": 1,
+      "recommendation_count": 2,
       "capability_gap": true,
-      "top1_score": 52,
+      "top1_score": 53,
       "expected_hits": 0,
       "signal_hits": 2,
       "anchor_signal_hits": 1,
-      "anchor_candidate_count": 1,
+      "anchor_candidate_count": 2,
       "candidate_evidence_failures": 0,
       "specificity_pass": true,
-      "relevant_top3": 1,
+      "relevant_top3": 2,
       "low_evidence_top3": 0,
       "unsafe_top3": 0,
       "candidates": [
+        {
+          "id": "nexu-io/open-design/magazine-poster-f52efe",
+          "score": 53,
+          "coverage": 0.29,
+          "expected": false,
+          "relevant": true,
+          "candidate_evidence_pass": true,
+          "required_hits": 1,
+          "anchor_hits": 1,
+          "identity_anchor_hits": 0,
+          "signals": [
+            "poster",
+            "layout"
+          ]
+        },
         {
           "id": "vanducng/skills/marketing-design-678c70",
           "score": 52,
@@ -3259,6 +3318,9 @@
       ],
       "signals": [
         "poster",
+        "layout",
+        "nexu-io-open-design-magazine-poster-f52efe",
+        "magazine-poster",
         "brand",
         "vanducng-skills-marketing-design-678c70",
         "marketing-design"
@@ -3355,13 +3417,13 @@
       "tier": "coverage",
       "pass": true,
       "top3": [
-        "mitsuhiko/agent-stuff/openscad",
-        "calesthio/generative-media-skills/ecommerce-product-imagery",
-        "calesthio/generative-media-skills/meshy-3d"
+        "sickn33/agentic-awesome-skills/partspec",
+        "sickn33/agentic-awesome-skills/algorithmic-art",
+        "sickn33/agentic-awesome-skills/startup-financial-modeling"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
-      "top1_score": 68,
+      "top1_score": 78,
       "expected_hits": 0,
       "signal_hits": 3,
       "anchor_signal_hits": 0,
@@ -3373,9 +3435,9 @@
       "unsafe_top3": 0,
       "candidates": [
         {
-          "id": "mitsuhiko/agent-stuff/openscad",
-          "score": 68,
-          "coverage": 0.56,
+          "id": "sickn33/agentic-awesome-skills/partspec",
+          "score": 78,
+          "coverage": 0.78,
           "expected": false,
           "relevant": true,
           "candidate_evidence_pass": true,
@@ -3384,14 +3446,15 @@
           "identity_anchor_hits": 0,
           "signals": [
             "cad",
+            "industrial-design",
             "industrial",
             "cad"
           ]
         },
         {
-          "id": "calesthio/generative-media-skills/ecommerce-product-imagery",
-          "score": 60,
-          "coverage": 0.44,
+          "id": "sickn33/agentic-awesome-skills/algorithmic-art",
+          "score": 76,
+          "coverage": 0.67,
           "expected": false,
           "relevant": true,
           "candidate_evidence_pass": true,
@@ -3399,14 +3462,15 @@
           "anchor_hits": 0,
           "identity_anchor_hits": 0,
           "signals": [
+            "industrial-design",
             "industrial",
             "product"
           ]
         },
         {
-          "id": "calesthio/generative-media-skills/meshy-3d",
-          "score": 60,
-          "coverage": 0.44,
+          "id": "sickn33/agentic-awesome-skills/startup-financial-modeling",
+          "score": 75,
+          "coverage": 0.67,
           "expected": false,
           "relevant": true,
           "candidate_evidence_pass": true,
@@ -3414,6 +3478,7 @@
           "anchor_hits": 0,
           "identity_anchor_hits": 0,
           "signals": [
+            "industrial-design",
             "industrial",
             "product"
           ]
@@ -3421,14 +3486,15 @@
       ],
       "signals": [
         "cad",
+        "industrial-design",
         "industrial",
-        "mitsuhiko-agent-stuff-openscad",
-        "openscad",
+        "sickn33-agentic-awesome-skills-partspec",
+        "partspec",
         "product",
-        "calesthio-generative-media-skills-ecommerce-product-imagery",
-        "e-commerce-product-imagery",
-        "calesthio-generative-media-skills-meshy-3d",
-        "meshy-3d"
+        "sickn33-agentic-awesome-skills-algorithmic-art",
+        "algorithmic-art",
+        "sickn33-agentic-awesome-skills-startup-financial-modeling",
+        "startup-financial-modeling"
       ]
     }
   ]
