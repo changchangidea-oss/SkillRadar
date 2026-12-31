@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T09:29:39.596Z",
+  "generatedAt": "2026-12-31T09:35:03.898Z",
   "evalVersion": 2,
   "specificityPolicyVersion": 5,
   "registrySnapshot": {
-    "contentHash": "0869c1591ef0d661513968b33c3241cec96c74a05fe73c2969fa4b8a94fe7bde",
+    "contentHash": "2459f1a1a6aa2ed5cefc81d6ed348ee58d716c9f86a94bdd3f50fe1500fbc082",
     "contentHashVersion": 2,
-    "generatedAt": "2026-12-30T09:29:07.878Z",
-    "totalCount": 411,
+    "generatedAt": "2026-12-31T09:34:25.092Z",
+    "totalCount": 467,
     "mode": "local-bundled"
   },
   "production": {
@@ -20,12 +20,12 @@
     "unsafeTop3": 0,
     "lowEvidenceTop3": 0,
     "specificityFailures": 5,
-    "capabilityGapCases": 33,
-    "averageRecommendationCount": 1.8,
+    "capabilityGapCases": 35,
+    "averageRecommendationCount": 1.78,
     "expectedHitsTotal": 31,
-    "signalHitsTotal": 127,
-    "anchorSignalHitsTotal": 29,
-    "averageTop1Score": 73.3
+    "signalHitsTotal": 125,
+    "anchorSignalHitsTotal": 28,
+    "averageTop1Score": 72.5
   },
   "candidate": {
     "profile": "facet-heavy-rerank-v0.6-shadow",
@@ -36,20 +36,20 @@
     "coveragePassed": 38,
     "coverageCases": 44,
     "unsafeTop3": 0,
-    "lowEvidenceTop3": 1,
+    "lowEvidenceTop3": 0,
     "specificityFailures": 5,
-    "capabilityGapCases": 33,
-    "averageRecommendationCount": 1.81,
+    "capabilityGapCases": 34,
+    "averageRecommendationCount": 1.8,
     "expectedHitsTotal": 31,
-    "signalHitsTotal": 127,
-    "anchorSignalHitsTotal": 29,
-    "averageTop1Score": 73.3
+    "signalHitsTotal": 125,
+    "anchorSignalHitsTotal": 28,
+    "averageTop1Score": 72.5
   },
   "gates": {
     "safetyPass": true,
     "contractNonRegression": true,
     "coverageNonRegression": true,
-    "evidenceDelta": -1
+    "evidenceDelta": 0
   },
   "decision": "hold",
   "note": "This is one shadow snapshot only. snapshot-win is evidence, not promotion eligibility. Promotion requires the separate multi-snapshot history gate and never changes production automatically.",
@@ -125,15 +125,14 @@
         "shadcn"
       ],
       "candidateTop3": [
-        "shadcn",
-        "nexu-io/open-design/github-dashboard-a45aef"
+        "shadcn"
       ],
       "productionRecommendationCount": 1,
-      "candidateRecommendationCount": 2,
+      "candidateRecommendationCount": 1,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
-      "lowEvidenceDelta": 1
+      "lowEvidenceDelta": 0
     },
     {
       "id": "react-performance",
@@ -165,13 +164,15 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "frontend-design"
+        "frontend-design",
+        "bytedance/deer-flow/frontend-design-17b9c3"
       ],
       "candidateTop3": [
-        "frontend-design"
+        "frontend-design",
+        "bytedance/deer-flow/frontend-design-17b9c3"
       ],
-      "productionRecommendationCount": 1,
-      "candidateRecommendationCount": 1,
+      "productionRecommendationCount": 2,
+      "candidateRecommendationCount": 2,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -293,12 +294,12 @@
       "productionTop3": [
         "sickn33/agentic-awesome-skills/mcp-builder-05e67f",
         "sickn33/agentic-awesome-skills/mcp-tool-developer-737631",
-        "sickn33/agentic-awesome-skills/chartquery-mcp"
+        "cheaper-inference/OmniRoute/cli-mcp-d93c28"
       ],
       "candidateTop3": [
         "sickn33/agentic-awesome-skills/mcp-builder-05e67f",
         "sickn33/agentic-awesome-skills/mcp-tool-developer-737631",
-        "sickn33/agentic-awesome-skills/chartquery-mcp"
+        "cheaper-inference/OmniRoute/cli-mcp-d93c28"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -315,15 +316,14 @@
       "candidateSpecificityPass": true,
       "productionTop3": [
         "ai-sdk",
-        "langgenius/dify/frontend-data-fetching-9b9cbd",
-        "nexu-io/open-design/clinical-case-report-638ff1"
+        "langgenius/dify/frontend-data-fetching-9b9cbd"
       ],
       "candidateTop3": [
         "ai-sdk",
         "langgenius/dify/frontend-data-fetching-9b9cbd",
-        "nexu-io/open-design/clinical-case-report-638ff1"
+        "nexu-io/open-design/clinical-case-report"
       ],
-      "productionRecommendationCount": 3,
+      "productionRecommendationCount": 2,
       "candidateRecommendationCount": 3,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
@@ -396,13 +396,15 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "frontend-design"
+        "frontend-design",
+        "bytedance/deer-flow/frontend-design-17b9c3"
       ],
       "candidateTop3": [
-        "frontend-design"
+        "frontend-design",
+        "bytedance/deer-flow/frontend-design-17b9c3"
       ],
-      "productionRecommendationCount": 1,
-      "candidateRecommendationCount": 1,
+      "productionRecommendationCount": 2,
+      "candidateRecommendationCount": 2,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -458,16 +460,14 @@
       "candidateSpecificityPass": true,
       "productionTop3": [
         "antfu/skills/nitro-4dd2bd",
-        "artokun/comfyui-mcp/comfyui-core-c840f7",
         "antfu/skills/pnpm-6f233e"
       ],
       "candidateTop3": [
         "antfu/skills/nitro-4dd2bd",
-        "artokun/comfyui-mcp/comfyui-core-c840f7",
         "antfu/skills/pnpm-6f233e"
       ],
-      "productionRecommendationCount": 3,
-      "candidateRecommendationCount": 3,
+      "productionRecommendationCount": 2,
+      "candidateRecommendationCount": 2,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -694,14 +694,10 @@
       "candidatePass": false,
       "productionSpecificityPass": false,
       "candidateSpecificityPass": false,
-      "productionTop3": [
-        "sickn33/agentic-awesome-skills/helm-chart-scaffolding"
-      ],
-      "candidateTop3": [
-        "sickn33/agentic-awesome-skills/helm-chart-scaffolding"
-      ],
-      "productionRecommendationCount": 1,
-      "candidateRecommendationCount": 1,
+      "productionTop3": [],
+      "candidateTop3": [],
+      "productionRecommendationCount": 0,
+      "candidateRecommendationCount": 0,
       "expectedHitDelta": 0,
       "signalHitDelta": 0,
       "anchorSignalHitDelta": 0,
@@ -868,12 +864,12 @@
       "productionTop3": [
         "openbot-hub/openbot/prototype-mobile-a49910",
         "callstackincubator/agent-skills/agent-device-f62531",
-        "openbot-hub/openbot/prototype-mobile-widgets-e3773a"
+        "nexu-io/open-design/mobile-app"
       ],
       "candidateTop3": [
         "openbot-hub/openbot/prototype-mobile-a49910",
         "callstackincubator/agent-skills/agent-device-f62531",
-        "openbot-hub/openbot/prototype-mobile-widgets-e3773a"
+        "nexu-io/open-design/mobile-app"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -913,12 +909,12 @@
       "candidateSpecificityPass": true,
       "productionTop3": [
         "github",
-        "nexu-io/open-design/github-dashboard-a45aef",
+        "nexu-io/open-design/orbit-github",
         "e2e-inc/e2e/pr-review-920c83"
       ],
       "candidateTop3": [
         "github",
-        "nexu-io/open-design/github-dashboard-a45aef",
+        "nexu-io/open-design/orbit-github",
         "e2e-inc/e2e/pr-review-920c83"
       ],
       "productionRecommendationCount": 3,
@@ -1034,12 +1030,12 @@
       "productionTop3": [
         "prisma/orm/write-architecture-docs-b497b7",
         "notion",
-        "flutter/agent-plugins/dart-write-documentation-4c8bb5"
+        "bytedance/deer-flow/code-documentation-cbf1c4"
       ],
       "candidateTop3": [
         "prisma/orm/write-architecture-docs-b497b7",
         "notion",
-        "flutter/agent-plugins/dart-write-documentation-4c8bb5"
+        "bytedance/deer-flow/code-documentation-cbf1c4"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -1057,12 +1053,12 @@
       "productionTop3": [
         "figma",
         "figma/mcp-server-guide/figma-design-to-code",
-        "figma/mcp-server-guide/figma-generate-design"
+        "nexu-io/open-design/token-map"
       ],
       "candidateTop3": [
         "figma",
         "figma/mcp-server-guide/figma-design-to-code",
-        "figma/mcp-server-guide/figma-generate-design"
+        "nexu-io/open-design/token-map"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -1080,12 +1076,12 @@
       "productionTop3": [
         "borghei/claude-skills/product-designer",
         "curiositech/some_claude_skills/ux-friction-analyzer",
-        "sickn33/agentic-awesome-skills/startup-financial-modeling"
+        "nexu-io/open-design/html-ppt-zhangzara-pink-script"
       ],
       "candidateTop3": [
         "borghei/claude-skills/product-designer",
         "curiositech/some_claude_skills/ux-friction-analyzer",
-        "sickn33/agentic-awesome-skills/startup-financial-modeling"
+        "nexu-io/open-design/html-ppt-zhangzara-pink-script"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
@@ -1101,11 +1097,11 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "nexu-io/open-design/magazine-poster-f52efe",
+        "bytedance/deer-flow/frontend-design-17b9c3",
         "vanducng/skills/marketing-design-678c70"
       ],
       "candidateTop3": [
-        "nexu-io/open-design/magazine-poster-f52efe",
+        "bytedance/deer-flow/frontend-design-17b9c3",
         "vanducng/skills/marketing-design-678c70"
       ],
       "productionRecommendationCount": 2,
@@ -1128,7 +1124,7 @@
       ],
       "candidateTop3": [
         "remotion-dev/skills/remotion-best-practices",
-        "sickn33/agentic-awesome-skills/blender-creature-artist",
+        "heygen-com/hyperframes/remotion-to-hyperframes-2b3c61",
         "remotion-dev/skills/remotion-multimedia"
       ],
       "productionRecommendationCount": 3,
@@ -1145,14 +1141,14 @@
       "productionSpecificityPass": true,
       "candidateSpecificityPass": true,
       "productionTop3": [
-        "sickn33/agentic-awesome-skills/partspec",
-        "sickn33/agentic-awesome-skills/algorithmic-art",
-        "sickn33/agentic-awesome-skills/startup-financial-modeling"
+        "nexu-io/open-design/x-research",
+        "mitsuhiko/agent-stuff/openscad",
+        "nexu-io/open-design/rewrite-plan"
       ],
       "candidateTop3": [
-        "sickn33/agentic-awesome-skills/partspec",
-        "sickn33/agentic-awesome-skills/algorithmic-art",
-        "sickn33/agentic-awesome-skills/startup-financial-modeling"
+        "nexu-io/open-design/x-research",
+        "mitsuhiko/agent-stuff/openscad",
+        "nexu-io/open-design/rewrite-plan"
       ],
       "productionRecommendationCount": 3,
       "candidateRecommendationCount": 3,
