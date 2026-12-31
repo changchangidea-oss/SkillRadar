@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:12:16.658Z",
+  "generatedAt": "2026-12-31T11:30:06.091Z",
   "benchmarkVersion": 1,
   "rankingVersion": "2.1",
   "cases": 7,
@@ -7,7 +7,7 @@
   "passRate": 1,
   "unsafeTop3": 0,
   "capabilityGapCases": 4,
-  "averageRecommendationCount": 1.86,
+  "averageRecommendationCount": 2,
   "averageTop1Score": 84.1,
   "projectContextFixture": "passed",
   "results": [
@@ -141,9 +141,10 @@
       "id": "frontend-polish",
       "pass": true,
       "top3": [
-        "frontend-design"
+        "frontend-design",
+        "bytedance/deer-flow/frontend-design-17b9c3"
       ],
-      "recommendation_count": 1,
+      "recommendation_count": 2,
       "capability_gap": true,
       "top1_score": 87,
       "expected_hits": 1,
@@ -154,7 +155,8 @@
         "polish",
         "react",
         "dashboard",
-        "interface"
+        "interface",
+        "quality"
       ],
       "context": {
         "mode": "task-only",
