@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T09:34:40.307Z",
+  "generatedAt": "2027-01-01T09:56:53.513Z",
   "evalVersion": 2,
   "specificityPolicyVersion": 5,
   "rankingVersion": "2.1",
@@ -1329,8 +1329,8 @@
       "pass": true,
       "top3": [
         "ModelEngine-Group/nexent/nexent-backend-936800",
-        "fastapi/fastapi/fastapi-5a4493",
-        "hookdeck/webhook-skills/webhook-handler-patterns-60609e"
+        "hookdeck/webhook-skills/webhook-handler-patterns-60609e",
+        "fastapi/fastapi/fastapi-5a4493"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -1362,8 +1362,8 @@
           ]
         },
         {
-          "id": "fastapi/fastapi/fastapi-5a4493",
-          "score": 64,
+          "id": "hookdeck/webhook-skills/webhook-handler-patterns-60609e",
+          "score": 65,
           "coverage": 0.6,
           "expected": false,
           "relevant": true,
@@ -1378,7 +1378,7 @@
           ]
         },
         {
-          "id": "hookdeck/webhook-skills/webhook-handler-patterns-60609e",
+          "id": "fastapi/fastapi/fastapi-5a4493",
           "score": 64,
           "coverage": 0.6,
           "expected": false,
@@ -1400,9 +1400,9 @@
         "api",
         "modelengine-group-nexent-nexent-backend-936800",
         "nexent-backend",
-        "fastapi-fastapi-fastapi-5a4493",
         "hookdeck-webhook-skills-webhook-handler-patterns-60609e",
-        "webhook-handler-patterns"
+        "webhook-handler-patterns",
+        "fastapi-fastapi-fastapi-5a4493"
       ]
     },
     {
@@ -3168,7 +3168,7 @@
       "top3": [
         "borghei/claude-skills/product-designer",
         "curiositech/some_claude_skills/ux-friction-analyzer",
-        "nexu-io/open-design/html-ppt-zhangzara-pink-script"
+        "curiositech/some_claude_skills/human-centered-design-fundamentals"
       ],
       "recommendation_count": 3,
       "capability_gap": false,
@@ -3216,8 +3216,8 @@
           ]
         },
         {
-          "id": "nexu-io/open-design/html-ppt-zhangzara-pink-script",
-          "score": 77,
+          "id": "curiositech/some_claude_skills/human-centered-design-fundamentals",
+          "score": 73,
           "coverage": 0.67,
           "expected": false,
           "relevant": true,
@@ -3239,8 +3239,8 @@
         "product-designer",
         "curiositech-some-claude-skills-ux-friction-analyzer",
         "ux-friction-analyzer",
-        "nexu-io-open-design-html-ppt-zhangzara-pink-script",
-        "html-ppt-zhangzara-pink-script"
+        "curiositech-some-claude-skills-human-centered-design-fundamentals",
+        "human-centered-design-fundamentals"
       ]
     },
     {
